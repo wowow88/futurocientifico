@@ -74,6 +74,7 @@ jobs:
         run: |
           set -euo pipefail
           test -f scripts/enrich-articles.js || (echo "❌ Falta scripts/enrich-articles.js" && exit 1)
+          cp public/articles_enriched.json "${RUNNER_TEMP}/futurocientifico-articles-previous.json"
           node scripts/enrich-articles.js
           test -s "public/articles_enriched.json" || (echo "❌ No se generó public/articles_enriched.json" && exit 1)
           echo "Total enriched: $(jq length public/articles_enriched.json)"
@@ -110,7 +111,7 @@ jobs:
         run: |
           set -euo pipefail
           test -f scripts/ensure-title-es-free.mjs || (echo "❌ Falta scripts/ensure-title-es-free.mjs" && exit 1)
-          node scripts/ensure-title-es-free.mjs
+          ARTICLES_PREVIOUS="${RUNNER_TEMP}/futurocientifico-articles-previous.json" node scripts/ensure-title-es-free.mjs
 
       - name: "Diagnóstico después (title_es faltante/igual)"
         working-directory: futurocientifico
