@@ -6,6 +6,7 @@ import path from 'path';
 // === CONFIG ===
 const IN_PATH  = process.env.ARTICLES_IN  || 'public/articles_enriched.json';
 const OUT_PATH = process.env.ARTICLES_OUT || IN_PATH;
+const PREVIOUS_PATH = process.env.ARTICLES_PREVIOUS;
 
 const TITLES_PER_RUN = Number(process.env.TITLES_PER_RUN || 200);
 const SLEEP_MS       = Number(process.env.SLEEP_MS || 800);
@@ -99,7 +100,7 @@ function isSuspiciousTranslation(original = '', translated = '', source = '') {
 function applyTranslation(item, text) {
   const cleaned = cleanText(text);
 
-  if (!cleaned || isBadTranslation(cleaned)) return false;
+  if (norm(cleaned) === norm(item.title) || isBadTranslation(cleaned)) return false;
   if (isSuspiciousTranslation(item.title, cleaned, item.source)) return false;
 
   item.title_es = cleaned;
@@ -192,9 +193,20 @@ if (!fs.existsSync(IN_PATH)) {
 }
 
 const items = JSON.parse(fs.readFileSync(IN_PATH, 'utf8'));
+const previousByUrl = new Map();
+
+if (PREVIOUS_PATH) {
+  const previous = JSON.parse(fs.readFileSync(PREVIOUS_PATH, 'utf8'));
+  for (const item of previous) {
+    if (item.url && !needsTranslation(item) && !isBadTranslation(item.title_es)) {
+      previousByUrl.set(item.url, item);
+    }
+  }
+}
 
 // === PROCESO ===
-let tried=0, translated=0, byMM=0, byLibre=0, unchanged=0, skipped=0;
+let tried = 0, translated = 0, unchanged = 0, reused = 0;
+let attemptedEnglish = false;
 const out=[];
 
 for (const it of items) {
@@ -204,7 +216,15 @@ for (const it of items) {
   item.title_es = cleanText(item.title_es);
 
   if (!needsTranslation(item)) {
-    skipped++; out.push(item); continue;
+    out.push(item); continue;
+  }
+
+  const previous = previousByUrl.get(item.url);
+  if (previous && norm(cleanText(previous.title)) === norm(item.title)) {
+    item.title_es = cleanText(previous.title_es);
+    reused++;
+    out.push(item);
+    continue;
   }
 
   if (tried >= TITLES_PER_RUN) {
@@ -215,6 +235,7 @@ for (const it of items) {
 
   const text = item.title;
   const mmFirst = isProbablyEnglish(text, item.source);
+  attemptedEnglish ||= mmFirst;
 
   let ok = false;
 
@@ -239,7 +260,6 @@ for (const it of items) {
   if (ok) {
     translated++;
   } else {
-    item.title_es = item.title;
     unchanged++;
   }
 
@@ -247,8 +267,13 @@ for (const it of items) {
   await sleep(SLEEP_MS);
 }
 
+console.log(`traducidos=${translated}, intentos=${tried}, fallback=${unchanged}, reutilizados=${reused}`);
+
+if (attemptedEnglish && translated === 0) {
+  console.error('Ningún título se tradujo. Se conserva el JSON publicado.');
+  process.exit(1);
+}
+
 // === GUARDADO ===
 fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
 fs.writeFileSync(OUT_PATH, JSON.stringify(out, null, 2), 'utf8');
-
-console.log(`traducidos=${translated}, intentos=${tried}, fallback=${unchanged}`);
