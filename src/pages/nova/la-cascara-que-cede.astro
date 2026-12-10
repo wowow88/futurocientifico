@@ -1,0 +1,43 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Seo from '../../components/Seo.astro';
+import FuentesNova from '../../components/FuentesNova.astro';
+
+const ficha = '/nova/la-cascara-que-cede';
+const titulo = 'La cáscara que cede';
+const descripcion = 'Cómo la cáscara y la membrana del huevo de emú lo mantienen unido tras una grieta y permiten que el polluelo salga.';
+---
+
+<Layout>
+  <Seo slot="head" title={titulo + ' | FuturoCientífico'} description={descripcion}
+    canonical={new URL(ficha, 'https://futurocientifico.es').href}
+    ogImage="/nova/emu/cascara.webp" />
+
+  <article class="mx-auto max-w-5xl space-y-8 rounded-2xl bg-slate-950 p-6 text-slate-100 md:p-10">
+    <header class="space-y-4">
+      <a href="/nova" class="inline-block font-semibold text-cyan-300 underline">Volver a NOVA</a>
+      <p class="font-medium text-cyan-300">Biomecánica</p>
+      <h1 class="text-3xl font-bold md:text-5xl">{titulo}</h1>
+      <p class="max-w-3xl text-lg leading-relaxed text-slate-200">Un huevo de emú puede agrietarse y seguir entero. ¿Cómo logra abrirlo un polluelo desde dentro?</p>
+    </header>
+
+    <div class="grid items-start gap-6 md:grid-cols-2">
+      <img src="/nova/emu/cascara.webp" width="1122" height="1402" decoding="async"
+        class="h-auto w-full rounded-xl" alt="Huevo de emú y corte esquemático. La capa mineral presenta una grieta y la membrana interior permanece intacta." />
+
+      <section aria-labelledby="estudio-emu" class="space-y-4">
+        <h2 id="estudio-emu" class="text-2xl font-bold">Qué mostró el estudio</h2>
+        <p>En fragmentos aislados de emú, la capa mineral se fracturó con mayor facilidad al aplicar la carga desde la cara externa. En el huevo intacto, la curvatura de la cáscara y la membrana fibrosa ayudan a evitar que una grieta provoque el colapso.</p>
+        <h2 class="text-2xl font-bold">Cómo se abre desde dentro</h2>
+        <p>Cerca de la eclosión, el pico del polluelo puede perforar la membrana. Una vez perforada, se desgarra con mayor facilidad y los picotazos pueden propagar la grieta por la capa mineral.</p>
+        <p>El emú fue el modelo principal. El equipo también hizo ensayos con huevos de gallina y comparó la estructura de cáscaras de otras aves.</p>
+      </section>
+    </div>
+
+    <section aria-labelledby="fuente-emu" class="space-y-3">
+      <h2 id="fuente-emu" class="text-2xl font-bold">Fuente científica</h2>
+      <p>Stoddard y colaboradores, <cite>Nature</cite> (2026).</p>
+      <FuentesNova {ficha} fuente="https://doi.org/10.1038/s41586-026-11323-8" textoFuente="Leer el estudio en Nature" />
+    </section>
+  </article>
+</Layout>
