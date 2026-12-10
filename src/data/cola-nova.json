@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "slug": "lo-que-una-mosca-deja-en-la-uva",
+    "titulo": "Lo que una mosca deja en la uva",
+    "categoria": "Microbiología",
+    "resumen": "Una uva puede parecer intacta y albergar muchas más levaduras si en ella se desarrollan larvas de drosófila.",
+    "parrafos": [
+      "Hübner y su equipo aplicaron a las uvas la misma mezcla de cinco especies de levadura. Al comparar uvas con y sin huevos de drosófila, observaron que las levaduras proliferaban más donde se desarrollaban larvas.",
+      "En una estimación comunicada por INRAE, el equipo calculó entre 100.000 y 1.000.000 de veces más células de levadura por uva infestada que por uva sana. A los ocho días de la puesta podían quedar pocas señales externas pese a la abundancia de levaduras.",
+      "Estos resultados ayudan a explicar cómo se amplifica la población de levaduras antes de la fermentación. El estudio se centró en las uvas y su microbiota."
+    ],
+    "fuente": "https://doi.org/10.1098/rspb.2026.1068",
+    "imagen": "/nova/uva/portada.webp",
+    "laminas": [
+      {
+        "src": "/nova/uva/levaduras.webp",
+        "alt": "Comparación entre uvas con y sin huevos de drosófila. Las levaduras proliferaron más cuando se desarrollaron larvas.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DgxjPkENbVg/",
+      "fecha": "2026-12-10"
+    }
+  }
+]
