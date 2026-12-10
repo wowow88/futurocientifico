@@ -3,10 +3,15 @@ import Layout from "../../layouts/Layout.astro";
 import Seo from "../../components/Seo.astro";
 import { destacadoNova } from "../../data/destacado-nova";
 
+import { piezasPublicadas } from "../../lib/cola-nova";
+
 const SITE = import.meta.env.PUBLIC_SITE;
 
 const contenidosNova = [
   destacadoNova,
+  ...piezasPublicadas.map(({ slug, titulo, categoria, imagen }) => ({
+    titulo, categoria, imagen, ficha: "/nova/" + slug,
+  })),
   {
     titulo: "La cáscara que cede",
     categoria: "Biomecánica",
