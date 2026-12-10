@@ -23,11 +23,19 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
     ]}
   />
 
+  <section class="mx-auto mb-8 max-w-5xl rounded-2xl border border-blue-100 bg-white px-6 py-6 shadow-sm md:px-10" aria-labelledby="presentacion">
+    <h1 id="presentacion" class="font-serif text-3xl font-bold text-blue-950 md:text-4xl">FuturoCientífico</h1>
+    <p class="mt-2 max-w-2xl leading-relaxed text-gray-700">
+      Divulgación científica y recursos para el aula. Descubre qué dicen los estudios, explora las infografías de NOVA y encuentra materiales gratuitos para aprender y enseñar ciencias.
+    </p>
+    <a href="/quienes-somos" class="mt-3 inline-block font-semibold text-blue-800 underline">Sobre FuturoCientífico</a>
+  </section>
+
   <section class="mx-auto mb-12 max-w-5xl overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm" aria-labelledby="titulo-destacado">
     <article class="grid items-center sm:grid-cols-[1fr_15rem]">
       <div class="space-y-4 p-6 md:p-10">
         <p class="font-semibold text-blue-800">Hoy en ciencia · NOVA</p>
-        <h1 id="titulo-destacado" class="font-serif text-3xl font-bold leading-tight text-blue-950 md:text-5xl">{destacadoNova.titulo}</h1>
+        <h2 id="titulo-destacado" class="font-serif text-3xl font-bold leading-tight text-blue-950 md:text-5xl">{destacadoNova.titulo}</h2>
         <p class="max-w-prose leading-relaxed text-gray-700">{destacadoNova.resumen}</p>
         <a href={destacadoNova.ficha}
           class="inline-block rounded-full bg-blue-700 px-5 py-3 font-semibold text-white hover:bg-blue-800 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-blue-700">
