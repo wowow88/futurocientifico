@@ -2,20 +2,20 @@
 import Layout from '../../layouts/Layout.astro';
 import Seo from '../../components/Seo.astro';
 import FuentesNova from '../../components/FuentesNova.astro';
-import { destacadoNova } from '../../data/destacado-nova';
+import { fichaPfas } from '../../data/destacado-nova';
 ---
 
 <Layout>
-  <Seo slot="head" title={destacadoNova.titulo + ' | FuturoCientífico'}
-    description={destacadoNova.resumen}
-    canonical={new URL(destacadoNova.ficha, 'https://futurocientifico.es').href}
+  <Seo slot="head" title={fichaPfas.titulo + ' | FuturoCientífico'}
+    description={fichaPfas.resumen}
+    canonical={new URL(fichaPfas.ficha, 'https://futurocientifico.es').href}
     ogImage="/nova/pfas/mecanismo.webp" />
 
   <article class="mx-auto max-w-5xl space-y-8 rounded-2xl bg-slate-950 p-6 text-slate-100 md:p-10">
     <header class="space-y-4">
       <a href="/nova" class="inline-block font-semibold text-cyan-300 underline">Volver a NOVA</a>
-      <p class="font-medium text-cyan-300">{destacadoNova.categoria}</p>
-      <h1 class="text-3xl font-bold md:text-5xl">{destacadoNova.titulo}</h1>
+      <p class="font-medium text-cyan-300">{fichaPfas.categoria}</p>
+      <h1 class="text-3xl font-bold md:text-5xl">{fichaPfas.titulo}</h1>
       <p class="max-w-3xl text-lg leading-relaxed text-slate-200">
         Una membrana puede retirar PFAS del agua al atraparlos. Para comprobar si también cambiaba su estructura química, el equipo de Min Long midió el fluoruro liberado durante el tratamiento con paladio e hidrógeno.
       </p>
@@ -43,7 +43,7 @@ import { destacadoNova } from '../../data/destacado-nova';
     <section aria-labelledby="fuente-pfas" class="space-y-3">
       <h2 id="fuente-pfas" class="text-2xl font-bold">Fuente científica</h2>
       <p>Long y colaboradores, <cite>Proceedings of the National Academy of Sciences</cite> (2026).</p>
-      <FuentesNova ficha={destacadoNova.ficha} fuente="https://doi.org/10.1073/pnas.2613985123" textoFuente="Leer el estudio en PNAS" />
+      <FuentesNova ficha={fichaPfas.ficha} fuente="https://doi.org/10.1073/pnas.2613985123" textoFuente="Leer el estudio en PNAS" />
     </section>
   </article>
 </Layout>
