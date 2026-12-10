@@ -1,0 +1,144 @@
+---
+import recursos from '../data/recursos-ciencias.json';
+
+const niveles = [...new Set(recursos.map(({ nivel }) => nivel))];
+const materias = [...new Set(recursos.map(({ materia }) => materia))]
+  .sort((a, b) => a.localeCompare(b, 'es'));
+const cursos = [...new Set(recursos.flatMap(({ cursos }) => cursos ?? []))].sort();
+---
+
+<section id="catalogo-ciencias" class="mb-12 space-y-5" aria-labelledby="titulo-catalogo">
+  <header>
+    <h2 id="titulo-catalogo" class="text-2xl font-bold text-blue-900">Encuentra recursos de ciencias</h2>
+    <p class="mt-2 text-gray-700">Materiales gratuitos en español, de Infantil a Universidad. Los enlaces abren la fuente original.</p>
+  </header>
+
+  <form hidden data-filtros aria-label="Filtros del catálogo" class="rounded-xl border border-blue-100 bg-white p-4">
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <label class="grid gap-1 font-medium text-blue-900">
+        Tema
+        <input name="tema" type="search" placeholder="Ej. circuitos o energía"
+          class="w-full rounded-md border border-gray-500 px-3 py-2 text-gray-900" />
+      </label>
+      <label class="grid gap-1 font-medium text-blue-900">
+        Nivel
+        <select name="nivel" class="w-full rounded-md border border-gray-500 bg-white px-3 py-2">
+          <option value="">Todos los niveles</option>
+          {niveles.map((nivel) => <option>{nivel}</option>)}
+        </select>
+      </label>
+      <label class="grid gap-1 font-medium text-blue-900" data-curso hidden>
+        Curso
+        <select name="curso" class="w-full rounded-md border border-gray-500 bg-white px-3 py-2">
+          <option value="">Todos los cursos</option>
+          {cursos.map((curso) => <option>{curso}</option>)}
+        </select>
+      </label>
+      <label class="grid gap-1 font-medium text-blue-900">
+        Materia
+        <select name="materia" class="w-full rounded-md border border-gray-500 bg-white px-3 py-2">
+          <option value="">Todas las materias</option>
+          {materias.map((materia) => <option>{materia}</option>)}
+        </select>
+      </label>
+    </div>
+    <button type="reset" class="mt-4 font-medium text-blue-800 underline">Limpiar filtros</button>
+  </form>
+
+  <p data-resultados role="status" aria-atomic="true" class="text-sm text-gray-700">
+    {recursos.length} recursos
+  </p>
+
+  <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {recursos.map((recurso) => (
+      <li data-recurso data-nivel={recurso.nivel} data-materia={recurso.materia}
+        data-cursos={recurso.cursos?.join('|') ?? ''}
+        data-tema={[recurso.titulo, recurso.descripcion, recurso.temas].join(' ')}>
+        <article class="flex h-full flex-col gap-2 rounded-xl border border-blue-100 bg-white p-4 shadow-sm">
+          <p class="text-sm font-medium text-blue-800">
+            {recurso.nivel}{recurso.cursos?.length ? ' · ' + recurso.cursos.join(', ') : ''} · {recurso.materia}
+          </p>
+          <h3 class="text-lg font-semibold text-blue-950">{recurso.titulo}</h3>
+          <p class="text-sm leading-relaxed text-gray-700">{recurso.descripcion}</p>
+          <p class="text-sm text-gray-700">
+            {recurso.tipo} · {recurso.fuente} · {recurso.acceso ?? 'Acceso libre'}
+          </p>
+          <a href={recurso.url} class="mt-auto self-start pt-2 font-semibold text-blue-800 underline"
+            aria-label={'Abrir recurso: ' + recurso.titulo}>Abrir recurso</a>
+        </article>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<script>
+  const catalogo = document.querySelector('#catalogo-ciencias');
+  const filtros = catalogo?.querySelector<HTMLFormElement>('[data-filtros]');
+  const tema = filtros?.querySelector<HTMLInputElement>('[name="tema"]');
+  const nivel = filtros?.querySelector<HTMLSelectElement>('[name="nivel"]');
+  const materia = filtros?.querySelector<HTMLSelectElement>('[name="materia"]');
+  const curso = filtros?.querySelector<HTMLSelectElement>('[name="curso"]');
+  const campoCurso = filtros?.querySelector<HTMLElement>('[data-curso]');
+  const resultados = catalogo?.querySelector('[data-resultados]');
+
+  if (catalogo && filtros && tema && nivel && materia && curso && campoCurso && resultados) {
+    const normalizar = (texto: string) => texto.toLocaleLowerCase('es')
+      .normalize('NFD').replace(/\p{Diacritic}/gu, '');
+
+    const tarjetas = Array.from(catalogo.querySelectorAll<HTMLElement>('[data-recurso]'), elemento => ({
+      elemento,
+      nivel: elemento.dataset.nivel ?? '',
+      materia: elemento.dataset.materia ?? '',
+      cursos: (elemento.dataset.cursos ?? '').split('|').filter(Boolean),
+      texto: normalizar(elemento.dataset.tema ?? ''),
+    }));
+
+    function actualizarOpciones(selector: HTMLSelectElement, disponibles: Set<string>) {
+      for (const opcion of selector.options) {
+        opcion.hidden = Boolean(opcion.value && !disponibles.has(opcion.value));
+        opcion.disabled = opcion.hidden;
+      }
+      if (!disponibles.has(selector.value)) selector.value = '';
+    }
+
+    const actualizar = () => {
+      const delNivel = tarjetas.filter(tarjeta => !nivel.value || tarjeta.nivel === nivel.value);
+      const cursosDisponibles = new Set(delNivel.flatMap(tarjeta => tarjeta.cursos));
+      campoCurso.hidden = !nivel.value || cursosDisponibles.size === 0;
+      curso.disabled = campoCurso.hidden;
+      if (curso.disabled) curso.value = '';
+      actualizarOpciones(curso, cursosDisponibles);
+
+      const delCurso = delNivel.filter(tarjeta => !curso.value || tarjeta.cursos.includes(curso.value));
+      actualizarOpciones(materia, new Set(delCurso.map(tarjeta => tarjeta.materia)));
+      const palabras = normalizar(tema.value).trim().split(/\s+/).filter(Boolean);
+      let total = 0;
+
+      for (const tarjeta of tarjetas) {
+        const coincide = (!nivel.value || tarjeta.nivel === nivel.value)
+          && (!curso.value || tarjeta.cursos.includes(curso.value))
+          && (!materia.value || tarjeta.materia === materia.value)
+          && palabras.every(palabra => tarjeta.texto.includes(palabra));
+        tarjeta.elemento.hidden = !coincide;
+        if (coincide) total++;
+      }
+
+      resultados.textContent = total === 0
+        ? 'No hay recursos con esos filtros. Prueba otro tema o limpia los filtros.'
+        : total === 1 ? '1 recurso' : total + ' recursos';
+    };
+
+    tema.addEventListener('input', actualizar);
+    filtros.addEventListener('change', actualizar);
+    filtros.addEventListener('submit', evento => evento.preventDefault());
+    filtros.addEventListener('reset', () => requestAnimationFrame(actualizar));
+    actualizar();
+    filtros.hidden = false;
+  }
+</script>
+
+<style>
+  [data-curso][hidden] {
+    display: none;
+  }
+</style>
