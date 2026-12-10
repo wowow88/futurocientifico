@@ -2,162 +2,84 @@
 import Layout from '../../layouts/Layout.astro';
 import Seo from '../../components/Seo.astro';
 
-import fs from "node:fs/promises";
-import path from "node:path";
+import { publicaciones, publicacionesPorPagina } from '../../lib/articulos';
 
-const PER_PAGE = 5;
-const JSON_PATH = path.join(process.cwd(), "public", "articles_enriched.json");
+const recientes = publicaciones.slice(0, publicacionesPorPagina);
+const fuentes = [...new Set(publicaciones.map(({ fuente }) => fuente))]
+  .sort((a, b) => a.localeCompare(b, 'es'));
+const formatoFecha = (fecha: string) => fecha.split('-').reverse().join('/');
 
-let allArticles = [];
-try {
-  const raw = await fs.readFile(JSON_PATH, "utf-8");
-  const parsed = JSON.parse(raw);
-  allArticles = Array.isArray(parsed) ? parsed : [];
-} catch {
-  allArticles = [];
-}
-
-allArticles = allArticles
-  .filter((article) => article?.category === "noticia")
-  .sort((a, b) => new Date(b?.date || 0) - new Date(a?.date || 0));
-
-const initialArticles = allArticles.slice(0, PER_PAGE);
-
-const formatDateES = (value) => {
-  if (!value) return "";
-  const iso = String(value).slice(0, 10);
-  const parts = iso.split("-");
-  if (parts.length === 3) {
-    const [y, m, d] = parts;
-    return `${d}/${m}/${y}`;
-  }
-  return "";
-};
 ---
 
 <Layout>
   <Seo
     slot="head"
-    title="Revistas Científicas | FuturoCientífico"
+    title="Artículos científicos | FuturoCientífico"
     description="Explora artículos científicos recientes, revistas populares, centros de investigación y cómo entender publicaciones científicas."
     canonical="https://futurocientifico.es/revistas"
     ogImage="/avatar-cientifico.webp"
   />
 
   <section class="bg-purple-50 p-6 rounded-xl shadow-sm text-center mb-8">
-    <h1 class="text-3xl font-bold text-purple-800">Revistas Científicas</h1>
+    <h1 class="text-3xl font-bold text-purple-800">Artículos científicos</h1>
     <p class="mt-2 text-purple-700 text-sm max-w-xl mx-auto">
-      Un espacio para descubrir artículos actualizados, explorar centros de investigación y aprender cómo se construye el conocimiento científico.
+      Explora las publicaciones recientes y filtra el archivo por título, fuente o fecha.
     </p>
   </section>
 
-  <section class="bg-purple-50 py-6 px-4 max-w-6xl mx-auto rounded-xl shadow-sm mb-8">
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start" id="articles-block">
-      <div id="article-info" class="space-y-4">
-        <h2 class="text-2xl font-bold text-purple-900">🧪 Artículos recientes</h2>
-        <p class="text-purple-700">
-          Esta sección presenta noticias científicas actualizadas a diario, recopiladas automáticamente de fuentes fiables como
-          <strong> arXiv</strong>, <strong>Nature</strong>, <strong>Science.org</strong>, <strong>PubMed</strong>, <strong>ScienceDaily</strong>, <strong>Phys.org</strong>, <strong>PNAS</strong>, <strong>PLOS ONE</strong>, <strong>Science News</strong>, <strong>Science News Explores</strong>, <strong>New Scientist</strong>, <strong>Live Science</strong>, <strong>Sci.News</strong>, <strong>Undark Magazine</strong>, <strong>SciPost</strong>, <strong>NASA</strong>, <strong>ESA</strong>, <strong>CERN</strong>, <strong>NIH</strong> y <strong>NCI</strong>, así como medios en español como
-          <strong> CNIO</strong>, <strong>CNIC</strong>, <strong>AEMET</strong>, <strong>IAC</strong>, <strong>ISCIII</strong> e <strong>IEO</strong>.
-        </p>
+  <section class="mx-auto mb-8 max-w-6xl space-y-4 rounded-xl bg-purple-50 p-4" aria-labelledby="articulos-recientes">
+    <h2 id="articulos-recientes" class="text-2xl font-bold text-purple-900">Buscar publicaciones</h2>
+    <form id="filtros-articulos" hidden role="search" aria-label="Buscar en el archivo de artículos">
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <label class="font-medium">Título o tema
+          <input name="tema" type="search" class="mt-1 block w-full rounded border border-gray-500 px-2 py-2" />
+        </label>
+        <label class="font-medium">Fuente
+          <select name="fuente" class="mt-1 block w-full rounded border border-gray-500 px-2 py-2">
+            <option value="">Todas las fuentes</option>
+            {fuentes.map(fuente => <option>{fuente}</option>)}
+          </select>
+        </label>
+        <label class="font-medium">Desde
+          <input name="desde" type="date" class="mt-1 block w-full rounded border border-gray-500 px-2 py-2" />
+        </label>
+        <label class="font-medium">Hasta
+          <input name="hasta" type="date" class="mt-1 block w-full rounded border border-gray-500 px-2 py-2" />
+        </label>
       </div>
+      <div class="mt-3 flex flex-wrap gap-3">
+        <button type="submit" class="rounded bg-purple-700 px-4 py-2 font-semibold text-white">Buscar</button>
+        <button type="reset" class="px-2 py-2 text-purple-900 underline">Limpiar filtros</button>
+      </div>
+    </form>
 
-      {initialArticles.map((article) => {
-        const title = article?.title_es ?? article?.title ?? "Artículo científico";
-        const source = article?.source ?? "Fuente";
-        const date = formatDateES(article?.date);
-        const href = article?.pdf || article?.url || "#";
-
-        return (
-          <div class="bg-white rounded-xl p-4 shadow-md">
-            <h3 class="text-xl font-semibold text-blue-900">{title}</h3>
-            <p class="text-gray-600 text-sm mb-2">{source}{date ? ` | ${date}` : ""}</p>
-
-            <a
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-blue-700 hover:underline block mt-2"
-            >
-              Abrir publicación
-            </a>
-          </div>
-        );
-      })}
+    <p id="estado-articulos" role="status" class="text-sm text-gray-700">Publicaciones recientes</p>
+    <div id="articles-block" class="grid gap-4 md:grid-cols-2">
+      {recientes.map(articulo => (
+        <article class="rounded-xl bg-white p-4 shadow-sm">
+          <h3 class="text-lg font-semibold text-blue-900">{articulo.titulo}</h3>
+          <p class="mb-2 text-sm text-gray-700">{articulo.fuente}{articulo.fecha && ' · ' + formatoFecha(articulo.fecha)}</p>
+          <a href={articulo.enlace} class="text-blue-800 underline" target="_blank" rel="noopener noreferrer">Abrir publicación</a>
+        </article>
+      ))}
     </div>
-
-    <div class="flex justify-center mt-6">
-      <button id="loadMore" class="bg-purple-700 text-white px-4 py-2 rounded hover:bg-purple-800 hidden">
-        Ver más noticias
-      </button>
-    </div>
-
-    <script type="module">
-      const grid = document.querySelector('#articles-block');
-      const button = document.querySelector('#loadMore');
-
-      const perPage = 5;
-      let currentPage = 2;
-      let allArticles = [];
-
-      function clearCardsKeepInfo() {
-        while (grid.children.length > 1) grid.removeChild(grid.lastElementChild);
-      }
-
-      function renderCard(article) {
-        const title = article.title_es || article.title || 'Artículo científico';
-        const date = article.date ? (() => {
-          const iso = String(article.date).slice(0, 10);
-          const [y, m, d] = iso.split("-");
-          return (y && m && d) ? `${d}/${m}/${y}` : '';
-        })() : '';
-        const href = article.pdf || article.url || '#';
-
-        const html = `
-          <div class='bg-white rounded-xl p-4 shadow-md'>
-            <h3 class='text-xl font-semibold text-blue-900'>${title}</h3>
-            <p class='text-gray-600 text-sm mb-2'>${article.source || 'Fuente'}${date ? ` | ${date}` : ''}</p>
-            <a href='${href}' target='_blank' rel='noopener noreferrer' class='text-blue-700 hover:underline block mt-2'>Abrir publicación</a>
-          </div>`;
-        grid.insertAdjacentHTML('beforeend', html);
-      }
-
-      function renderFirstPage() {
-        clearCardsKeepInfo();
-        allArticles.slice(0, perPage).forEach(renderCard);
-        currentPage = 2;
-      }
-
-      function renderPage() {
-        const start = (currentPage - 1) * perPage;
-        const end = start + perPage;
-        allArticles.slice(start, end).forEach(renderCard);
-
-        currentPage++;
-        if ((currentPage - 1) * perPage >= allArticles.length) button.classList.add('hidden');
-      }
-
-      fetch('/articles_enriched.json')
-        .then(res => res.json())
-        .then(data => {
-          allArticles = (Array.isArray(data) ? data : [])
-            .filter(article => article?.category === 'noticia')
-            .sort((a, b) => new Date(b?.date || 0) - new Date(a?.date || 0));
-
-          renderFirstPage();
-
-          if (allArticles.length > perPage) button.classList.remove('hidden');
-          else button.classList.add('hidden');
-        })
-        .catch(() => {
-          // Si falla el fetch, dejamos el SSR tal cual.
-        });
-
-      button.addEventListener('click', renderPage);
-    </script>
+    <button id="loadMore" hidden class="rounded bg-purple-700 px-4 py-2 font-semibold text-white">Ver más publicaciones</button>
+    <template id="plantilla-articulo">
+      <article class="rounded-xl bg-white p-4 shadow-sm">
+        <h3 class="text-lg font-semibold text-blue-900"></h3>
+        <p class="mb-2 text-sm text-gray-700"></p>
+        <a class="text-blue-800 underline" target="_blank" rel="noopener noreferrer">Abrir publicación</a>
+      </article>
+    </template>
+    <p class="text-sm text-gray-700">Consulta también el <a href="#directorio-fuentes" class="underline">directorio de fuentes</a> y la <a href="#leer-ciencia" class="underline">guía para leer ciencia</a>.</p>
   </section>
 
-  <section class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+  <script>
+    import '../../scripts/buscar-articulos';
+  </script>
+
+  <section id="directorio-fuentes" class="mx-auto mb-8 grid max-w-6xl scroll-mt-44 gap-8 md:grid-cols-2" aria-labelledby="titulo-directorio">
+    <h2 id="titulo-directorio" class="text-2xl font-bold text-purple-900 md:col-span-2">Directorio de fuentes</h2>
     <div class="bg-purple-50 py-6 px-4 rounded-xl shadow-sm">
       <h2 class="text-2xl font-bold text-purple-900 mb-4">
         📰 Revistas científicas en quioscos y bibliotecas
@@ -254,10 +176,14 @@ const formatDateES = (value) => {
       </ul>
     </div>
 
+  </section>
+
+  <section id="leer-ciencia" class="mx-auto grid max-w-6xl scroll-mt-44 gap-8 md:grid-cols-2" aria-labelledby="titulo-guia">
+    <h2 id="titulo-guia" class="text-2xl font-bold text-purple-900 md:col-span-2">Cómo leer ciencia</h2>
     <div class="bg-purple-50 py-6 px-4 rounded-xl shadow-sm">
-      <h2 class="text-2xl font-bold text-purple-900 mb-4">
+      <h3 class="text-2xl font-bold text-purple-900 mb-4">
         🔍 Cómo encontrar artículos científicos fiables
-      </h2>
+      </h3>
       <ul class="list-disc pl-6 text-purple-700 space-y-2">
         <li><a href="https://scholar.google.es" class="underline font-semibold" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
         <li><a href="https://pubmed.ncbi.nlm.nih.gov" class="underline font-semibold" target="_blank" rel="noopener noreferrer">PubMed</a></li>
