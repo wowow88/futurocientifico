@@ -13,6 +13,7 @@ export async function GET() {
     'revistas',
     'apoya',
     'preguntona',
+    'temas',
     'quienes-somos',
     'eduflash',
   ];
