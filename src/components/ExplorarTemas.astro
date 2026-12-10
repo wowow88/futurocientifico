@@ -1,0 +1,12 @@
+---
+import { temasCiencia } from '../data/temas';
+---
+<nav class="mx-auto mb-12 max-w-5xl" aria-labelledby="explorar-temas">
+  <h2 id="explorar-temas" class="text-2xl font-bold text-blue-900">Explora por temas</h2>
+  <p class="mt-2 text-gray-700">Encuentra explicaciones, ciencia visual y recursos para el aula.</p>
+  <ul class="mt-4 flex flex-wrap gap-3">
+    {temasCiencia.map(tema => (
+      <li><a href={'/temas#' + tema.id} class="inline-block rounded-full border border-blue-200 bg-white px-5 py-3 font-semibold text-blue-900 hover:bg-blue-50 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-blue-700">{tema.titulo}</a></li>
+    ))}
+  </ul>
+</nav>

@@ -13,9 +13,14 @@ import Seo from '../../components/Seo.astro';
   <section class="bg-gradient-to-r from-orange-50 to-white p-6 rounded-xl shadow-sm text-center mb-8">
     <h1 class="text-3xl font-bold text-orange-800">La Preguntona</h1>
     <p class="mt-2 text-orange-700 text-sm max-w-xl mx-auto">
-      Aquí respondemos las preguntas científicas más curiosas, raras o cotidianas que nos hacemos todos. Perfecto para mentes jóvenes e inquietas.
+      Aquí respondemos las preguntas científicas más curiosas, raras o cotidianas que nos hacemos todos. Para mentes inquietas de todas las edades.
     </p>
   </section>
+
+  <nav aria-label="Explorar La Preguntona" class="mx-auto mb-6 flex max-w-6xl flex-wrap gap-4 px-4 font-semibold text-orange-800">
+    <a class="underline" href="#ciencia-en-tu-vida">Ciencia en tu vida</a>
+    <a class="underline" href="/temas">Explorar por temas</a>
+  </nav>
 
   <!-- Bloques en grid -->
   <section class="grid md:grid-cols-2 gap-6 px-4 max-w-6xl mx-auto">
@@ -39,8 +44,9 @@ import Seo from '../../components/Seo.astro';
     <li><a href="/preguntona/curiosidades/pregunta-15" class="hover:underline">¿Qué hay dentro de un agujero negro?</a></li>
       </ul>
     </div>
-    <div class="bg-orange-50 px-6 py-6 rounded-xl shadow-sm">
-      <h2 class="text-2xl font-bold text-orange-900 mb-4">🏠 Preguntas cotidianas</h2>
+    <div id="ciencia-en-tu-vida" class="scroll-mt-44 bg-orange-50 px-6 py-6 rounded-xl shadow-sm">
+      <h2 class="text-2xl font-bold text-orange-900 mb-4">🏠 Ciencia en tu vida</h2>
+      <p class="mb-4 text-gray-700">La ciencia de los alimentos, los materiales y la tecnología que usas cada día. Empieza por una de estas preguntas cotidianas.</p>
       <ul class="list-disc pl-6 text-gray-700">
   <li><a href="/preguntona/preguntas-cotidianas/pregunta-1">¿Por qué lloramos cuando cortamos cebolla?</a></li>
   <li><a href="/preguntona/preguntas-cotidianas/pregunta-2">¿Cómo funciona el microondas?</a></li>
