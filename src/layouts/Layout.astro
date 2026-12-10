@@ -1,6 +1,13 @@
 ---
 import InlineSearch from "../components/InlineSearch.astro";
-const canonical = Astro.url?.href ?? "https://futurocientifico.es";
+const secciones = [
+  { href: "/nova", texto: "NOVA", icono: "🧠" },
+  { href: "/revistas", texto: "Artículos científicos", icono: "📚" },
+  { href: "/recursos", texto: "Recursos", icono: "🧰" },
+  { href: "/formacion", texto: "Formación", icono: "📘" },
+];
+const ruta = Astro.url.pathname.replace(/\/$/, "");
+const activa = (href: string) => ruta === href || ruta.startsWith(href + "/");
 const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
 ---
 <html lang="es">
@@ -11,7 +18,6 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
 
     {!disableTracking && (
       <>
-        <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
       </>
     )}
@@ -25,15 +31,6 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
     {!disableTracking && (
       <>
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2163450732409344" crossorigin="anonymous"></script>
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-CB9XQMQ9WY"></script>
-        <script>
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){ dataLayer.push(arguments); }
-            gtag('js', new Date());
-            gtag('config', 'G-CB9XQMQ9WY');
-          `}
-        </script>
       </>
     )}
 
@@ -76,17 +73,14 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
         </a>
 
         <nav class="hidden md:flex space-x-4" role="navigation" aria-label="Navegación principal">
-          <a href="/formacion" class="text-base text-blue-900 hover:underline">Formación</a>
-          <a href="/recursos" class="text-base text-blue-900 hover:underline">Recursos</a>
-          <a href="/eduflash" class="text-base text-blue-900 hover:underline">EduFlash</a>
-          <a href="/revistas" class="text-base text-blue-900 hover:underline">Revistas</a>
-          <a href="/preguntona" class="text-base text-blue-900 hover:underline">Preguntona</a>
-          <a href="/nova" class="text-base text-blue-900 hover:underline">Nova</a>
-          <a href="/quienes-somos" class="text-base text-blue-900 hover:underline">Quiénes Somos</a>
+          {secciones.map(({ href, texto }) => (
+            <a href={href} aria-current={activa(href) ? "page" : undefined}
+              class="text-base text-blue-900 hover:underline aria-[current=page]:font-semibold">{texto}</a>
+          ))}
         </nav>
 
         <div class="md:hidden">
-          <button id="menu-toggle" aria-label="Abrir menú" class="bg-white/90 border border-blue-100 rounded-full p-2 shadow-sm">
+          <button id="menu-toggle" aria-label="Menú" aria-expanded="false" aria-controls="mobile-menu" class="bg-white/90 border border-blue-100 rounded-full p-2 shadow-sm">
             <svg class="w-6 h-6 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -95,17 +89,14 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
       </div>
 
       <div class="max-w-7xl mx-auto px-4 pb-3">
-        <InlineSearch placeholder="Buscar en Revistas…" maxResults={0} />
+        <InlineSearch placeholder="Buscar artículos científicos…" />
       </div>
 
       <div id="mobile-menu" class="hidden md:hidden px-4 pb-4" role="navigation" aria-label="Navegación móvil">
-        <a href="/formacion" class="block py-1 text-blue-900">Formación</a>
-        <a href="/recursos" class="block py-1 text-blue-900">Recursos</a>
-        <a href="/eduflash" class="block py-1 text-blue-900">EduFlash</a>
-        <a href="/revistas" class="block py-1 text-blue-900">Revistas</a>
-        <a href="/preguntona" class="block py-1 text-blue-900">Preguntona</a>
-        <a href="/nova" class="block py-1 text-blue-900">Nova</a>
-        <a href="/quienes-somos" class="block py-1 text-blue-900">Quiénes Somos</a>
+        {secciones.map(({ href, texto }) => (
+          <a href={href} aria-current={activa(href) ? "page" : undefined}
+            class="block py-2 text-blue-900 aria-[current=page]:font-semibold">{texto}</a>
+        ))}
       </div>
     </header>
 
@@ -147,10 +138,15 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
             <li><a href="/formacion" class="hover:underline">Formación</a></li>
             <li><a href="/recursos" class="hover:underline">Recursos</a></li>
             <li><a href="/eduflash" class="hover:underline">EduFlash</a></li>
-            <li><a href="/revistas" class="hover:underline">Revistas</a></li>
-            <li><a href="/preguntona" class="hover:underline">Preguntona</a></li>
-            <li><a href="/nova" class="hover:underline">Nova</a></li>
-            <li><a href="/quienes-somos" class="hover:underline">Quiénes Somos</a></li>
+            <li><a href="/revistas" class="hover:underline">Artículos científicos</a></li>
+            <li><a href="/preguntona" class="hover:underline">La Preguntona</a></li>
+            <li><a href="/nova" class="hover:underline">NOVA</a></li>
+            <li><a href="/quienes-somos" class="hover:underline">Sobre FuturoCientífico</a></li>
+            <li><a href="/contacto" class="hover:underline">Contacto</a></li>
+            <li><a href="/legal/colabora" class="hover:underline">Colabora</a></li>
+            <li><a href="/apoya" class="hover:underline">Apóyanos</a></li>
+            <li><a href="/legal/aviso-legal" class="hover:underline">Aviso legal</a></li>
+            {!disableTracking && <li><button type="button" id="abrir-analitica" class="hover:underline">Preferencias de analítica</button></li>}
           </ul>
         </div>
 
@@ -168,31 +164,14 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
     </footer>
 
     <!-- Barra inferior móvil -->
-    <nav class="fixed bottom-0 left-0 right-0 bg-white shadow-inner md:hidden grid grid-cols-5 py-2 border-t z-50" role="navigation" aria-label="Navegación inferior">
-      <a href="/formacion" class="text-blue-900 text-[11px] text-center leading-tight px-1">
-        <div class="text-lg">📘</div>
-        <div>Formación</div>
-      </a>
-
-      <a href="/recursos" class="text-blue-900 text-[11px] text-center leading-tight px-1">
-        <div class="text-lg">🧰</div>
-        <div>Recursos</div>
-      </a>
-
-      <a href="/eduflash" class="text-blue-900 text-[11px] text-center leading-tight px-1">
-        <div class="text-lg">⚡</div>
-        <div>EduFlash</div>
-      </a>
-
-      <a href="/revistas" class="text-blue-900 text-[11px] text-center leading-tight px-1">
-        <div class="text-lg">📚</div>
-        <div>Revistas</div>
-      </a>
-
-      <a href="/nova" class="text-blue-900 text-[11px] text-center leading-tight px-1">
-        <div class="text-lg">🧠</div>
-        <div>Nova</div>
-      </a>
+    <nav class="fixed bottom-0 left-0 right-0 bg-white shadow-inner md:hidden grid grid-cols-4 py-2 border-t z-50" role="navigation" aria-label="Navegación inferior">
+      {secciones.map(({ href, texto, icono }) => (
+        <a href={href} aria-current={activa(href) ? "page" : undefined}
+          class="px-1 text-center text-[11px] leading-tight text-blue-900 aria-[current=page]:font-semibold">
+          <div class="text-lg" aria-hidden="true">{icono}</div>
+          <div>{texto}</div>
+        </a>
+      ))}
     </nav>
 
     <script>
@@ -201,9 +180,25 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
         const menu = document.getElementById('mobile-menu');
 
         toggle?.addEventListener('click', () => {
-          menu?.classList.toggle('hidden');
+          const cerrado = menu?.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', String(cerrado === false));
         });
       });
+    </script>
+    {!disableTracking && (
+      <>
+        <dialog id="opciones-analitica" class="max-w-sm rounded-xl border border-blue-100 bg-white p-5 text-gray-800 shadow-xl backdrop:bg-black/40" aria-labelledby="titulo-analitica">
+          <h2 id="titulo-analitica" class="text-xl font-bold text-blue-900">Analítica de FuturoCientífico</h2>
+          <p class="mt-2 text-sm">Puedes permitir que Google Analytics mida las visitas y los clics hacia los estudios originales.</p>
+          <form method="dialog" class="mt-4 flex flex-wrap gap-3">
+            <button value="si" class="rounded bg-blue-800 px-3 py-2 font-semibold text-white">Permitir</button>
+            <button value="no" class="rounded border border-gray-500 px-3 py-2 font-semibold">Rechazar</button>
+          </form>
+        </dialog>
+      </>
+    )}
+    <script>
+      import '../scripts/analitica';
     </script>
   </body>
 </html>

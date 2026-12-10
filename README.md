@@ -54,3 +54,13 @@ https://futurocientifico.vercel.app
 ## ☕ Apóyanos
 
 https://buymeacoffee.com/futurociene
+
+## Vincular una ficha NOVA con Instagram
+
+Cuando la ficha exista en `src/pages/nova/`, ejecuta desde la raíz:
+
+```bash
+node scripts/vincular-instagram-nova.mjs pfas-filtrar-no-es-destruir 'https://www.instagram.com/p/DgvB5q3DZCx/'
+```
+
+El comando guarda el enlace limpio para el componente `FuentesNova` y muestra la URL web etiquetada para compartir desde Instagram. El enlace queda disponible en producción tras el despliegue habitual. El componente registra `nova_source_click` si la persona ha permitido la analítica.

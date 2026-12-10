@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Seo from '../../components/Seo.astro';
+import FuentesNova from '../../components/FuentesNova.astro';
 import { destacadoNova } from '../../data/destacado-nova';
 ---
 
@@ -42,12 +43,7 @@ import { destacadoNova } from '../../data/destacado-nova';
     <section aria-labelledby="fuente-pfas" class="space-y-3">
       <h2 id="fuente-pfas" class="text-2xl font-bold">Fuente científica</h2>
       <p>Long y colaboradores, <cite>Proceedings of the National Academy of Sciences</cite> (2026).</p>
-      <div class="flex flex-wrap gap-3">
-        <a href="https://doi.org/10.1073/pnas.2613985123"
-          class="rounded-lg bg-cyan-300 px-4 py-2 font-semibold text-slate-950 hover:bg-cyan-200">Leer el estudio en PNAS</a>
-        <a href="https://www.instagram.com/p/DgvB5q3DZCx/"
-          class="rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">Ver el carrusel en Instagram</a>
-      </div>
+      <FuentesNova ficha={destacadoNova.ficha} fuente="https://doi.org/10.1073/pnas.2613985123" textoFuente="Leer el estudio en PNAS" />
     </section>
   </article>
 </Layout>

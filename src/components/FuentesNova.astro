@@ -1,0 +1,28 @@
+---
+import { enlacesNova } from '../lib/nova';
+
+const { ficha, fuente, textoFuente = 'Leer el estudio original' } = Astro.props;
+const { slug, instagram } = enlacesNova(ficha);
+---
+
+<div class="flex flex-wrap gap-3">
+  <a href={fuente} data-fuente-nova={slug}
+    class="rounded-lg bg-cyan-300 px-4 py-2 font-semibold text-slate-950 hover:bg-cyan-200">{textoFuente}</a>
+  {instagram && (
+    <a href={instagram}
+      class="rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">Ver la publicación en Instagram</a>
+  )}
+</div>
+
+<script>
+  type Analitica = Window & { gtag?: (accion: string, evento: string, datos: Record<string, string>) => void };
+  for (const enlace of document.querySelectorAll<HTMLAnchorElement>('[data-fuente-nova]')) {
+    const medir = () => {
+      (window as Analitica).gtag?.('event', 'nova_source_click', { nova_slug: enlace.dataset.fuenteNova || '' });
+    };
+    enlace.addEventListener('click', medir);
+    enlace.addEventListener('auxclick', evento => {
+      if (evento.button === 1) medir();
+    });
+  }
+</script>
