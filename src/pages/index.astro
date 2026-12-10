@@ -2,11 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 import Seo from "../components/Seo.astro";
 import articles from "../../public/articles_enriched.json";
+import { destacadoNova } from "../data/destacado-nova";
 
 const SITE = import.meta.env.PUBLIC_SITE;
 
-const latestArticle = articles?.[0];
-const latestArticles = articles?.slice(1, 5);
+const latestArticles = articles.slice(0, 3);
 ---
 
 <Layout>
@@ -21,124 +21,22 @@ const latestArticles = articles?.slice(1, 5);
     ]}
   />
 
-  <!-- HERO PRINCIPAL -->
-  <section class="max-w-5xl mx-auto mb-10" aria-labelledby="titulo-inicio">
-    <div class="overflow-hidden rounded-2xl shadow-lg bg-white border border-blue-100">
-      <img
-        src="/whatsapp-futurocientifico.webp"
-        alt="Banner de FuturoCientífico, ciencia fácil para mentes curiosas"
-        class="w-full h-auto block"
-        loading="eager"
-        decoding="async"
-        fetchpriority="high"
-      />
-
-      <div class="text-center px-6 py-8 bg-white">
-        <h1 id="titulo-inicio" class="text-3xl md:text-4xl font-bold text-blue-900">
-          Bienvenidos a FuturoCientífico
-        </h1>
-
-        <p class="mt-4 text-blue-800 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-          Un proyecto de divulgación y educación científica abierto,
-          automatizado y pensado para estudiantes, familias, docentes y mentes curiosas.
-        </p>
-
-        <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
-          <a
-            href="/revistas"
-            class="inline-block px-6 py-3 bg-blue-700 text-white rounded-full shadow hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 transition"
-          >
-            Ver revistas científicas
-          </a>
-
-          <a
-            href="/eduflash"
-            class="inline-block px-6 py-3 bg-yellow-500 text-white rounded-full shadow hover:bg-yellow-600 focus:outline-none focus:ring-4 focus:ring-yellow-300 transition"
-          >
-            Ver EduFlash
-          </a>
-        </div>
+  <section class="mx-auto mb-12 max-w-5xl overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm" aria-labelledby="titulo-destacado">
+    <article class="grid items-center sm:grid-cols-[1fr_15rem]">
+      <div class="space-y-4 p-6 md:p-10">
+        <p class="font-semibold text-blue-800">Hoy en ciencia · NOVA</p>
+        <h1 id="titulo-destacado" class="font-serif text-3xl font-bold leading-tight text-blue-950 md:text-5xl">{destacadoNova.titulo}</h1>
+        <p class="max-w-prose leading-relaxed text-gray-700">{destacadoNova.resumen}</p>
+        <a href={destacadoNova.ficha}
+          class="inline-block rounded-full bg-blue-700 px-5 py-3 font-semibold text-white hover:bg-blue-800 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+          Ver la explicación
+        </a>
       </div>
-    </div>
-  </section>
-
-  <!-- INTRODUCCIÓN VISUAL -->
-  <section class="max-w-5xl mx-auto mb-12" aria-labelledby="contenido-inicio">
-    <div class="bg-white rounded-2xl shadow-sm border border-blue-100 p-6 md:p-8">
-      <h2 id="contenido-inicio" class="text-2xl font-bold text-blue-900 text-center">
-        Ciencia accesible para mentes curiosas
-      </h2>
-
-      <p class="mt-4 text-center text-gray-700 leading-relaxed max-w-3xl mx-auto">
-        FuturoCientífico acerca la ciencia a estudiantes, docentes, familias y
-        personas curiosas mediante contenidos educativos, noticias científicas,
-        recursos y divulgación explicada de forma clara y visual.
-      </p>
-    </div>
-  </section>
-
-  <!-- HOY EN CIENCIA DINÁMICO -->
-  <section class="max-w-5xl mx-auto mb-12" aria-labelledby="hoy-ciencia">
-    <div class="bg-gradient-to-br from-blue-50 to-cyan-50 border border-blue-100 rounded-2xl p-6 shadow-sm">
-      <div class="flex items-center gap-2 mb-5">
-        <span class="text-2xl">🔬</span>
-
-        <h2 id="hoy-ciencia" class="text-2xl font-bold text-blue-900">
-          Hoy en ciencia
-        </h2>
+      <div class="bg-blue-950 p-4">
+        <img src={destacadoNova.imagen} width="384" height="480" alt="" decoding="async" fetchpriority="high"
+          class="mx-auto h-auto w-full max-w-48 rounded-lg" />
       </div>
-
-      {latestArticle && (
-        <article class="space-y-5">
-          <div class="flex justify-center">
-            <img
-              src="/favicon.webp"
-              alt="FuturoCientífico"
-              class="w-24 h-24 md:w-28 md:h-28 object-contain rounded-2xl shadow-sm bg-white p-2 border border-blue-100"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-
-          <div class="flex flex-wrap items-center gap-2 text-sm">
-            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-medium">
-              {latestArticle.source}
-            </span>
-
-            <span class="text-gray-500">
-              {latestArticle.date}
-            </span>
-          </div>
-
-          <h3 class="text-2xl font-bold text-blue-900 leading-tight">
-            {latestArticle.title_es || latestArticle.title}
-          </h3>
-
-          <p class="text-gray-700 leading-relaxed">
-            Descubre una de las últimas novedades científicas seleccionadas
-            automáticamente desde fuentes científicas internacionales.
-          </p>
-
-          <div class="flex flex-col sm:flex-row gap-3 pt-2">
-            <a
-              href={latestArticle.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-blue-700 text-white hover:bg-blue-800 transition shadow"
-            >
-              Leer publicación
-            </a>
-
-            <a
-              href="/revistas"
-              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white border border-blue-200 text-blue-900 hover:bg-blue-50 transition shadow-sm"
-            >
-              Ver más noticias
-            </a>
-          </div>
-        </article>
-      )}
-    </div>
+    </article>
   </section>
 
   <!-- ÚLTIMAS PUBLICACIONES -->
@@ -151,7 +49,7 @@ const latestArticles = articles?.slice(1, 5);
       </h2>
     </div>
 
-    <div class="grid gap-5 md:grid-cols-2">
+    <div class="grid gap-5 md:grid-cols-3">
       {latestArticles?.map((article) => (
         <article class="bg-white rounded-2xl border border-blue-100 shadow-sm overflow-hidden hover:shadow-md transition">
           <div class="p-5 flex flex-col h-full">
@@ -168,11 +66,6 @@ const latestArticles = articles?.slice(1, 5);
             <h3 class="text-lg font-bold text-blue-900 leading-snug mb-3 line-clamp-3">
               {article.title_es || article.title}
             </h3>
-
-            <p class="text-sm text-gray-700 leading-relaxed flex-grow">
-              Publicación científica seleccionada automáticamente desde fuentes
-              internacionales de divulgación e investigación.
-            </p>
 
             <div class="pt-5">
               <a

@@ -1,10 +1,12 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Seo from "../../components/Seo.astro";
+import { destacadoNova } from "../../data/destacado-nova";
 
 const SITE = import.meta.env.PUBLIC_SITE;
 
 const contenidosNova = [
+  destacadoNova,
   {
     titulo: "El agujero que empezamos a cerrar",
     categoria: "Medio ambiente",
@@ -312,12 +314,12 @@ const contenidosNova = [
 
             <div class="mt-5 flex items-center justify-between gap-4">
               <a
-                href={item.infografia || item.imagen}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={item.ficha || item.infografia || item.imagen}
+                target={item.ficha ? undefined : "_blank"}
+                rel={item.ficha ? undefined : "noopener noreferrer"}
                 class="text-cyan-300 hover:text-cyan-200 font-medium text-sm"
               >
-                Ver infografía
+                {item.ficha ? "Ver la explicación" : "Ver infografía"}
               </a>
 
               {item.video ? (
