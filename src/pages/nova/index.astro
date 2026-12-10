@@ -1,23 +1,21 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Seo from "../../components/Seo.astro";
-import { destacadoNova } from "../../data/destacado-nova";
-
-import { piezasPublicadas } from "../../lib/cola-nova";
+import { fichasNova } from "../../lib/fichas-nova";
 
 const SITE = import.meta.env.PUBLIC_SITE;
 
-const contenidosNova = [
-  destacadoNova,
-  ...piezasPublicadas.map(({ slug, titulo, categoria, imagen }) => ({
-    titulo, categoria, imagen, ficha: "/nova/" + slug,
-  })),
-  {
-    titulo: "La cáscara que cede",
-    categoria: "Biomecánica",
-    imagen: "/nova/emu/portada.webp",
-    ficha: "/nova/la-cascara-que-cede",
-  },
+interface ContenidoNova {
+  titulo: string;
+  categoria: string;
+  imagen: string;
+  ficha?: string;
+  infografia?: string;
+  video?: string;
+}
+
+const contenidosNova: ContenidoNova[] = [
+  ...fichasNova,
   {
     titulo: "El agujero que empezamos a cerrar",
     categoria: "Medio ambiente",
@@ -54,12 +52,6 @@ const contenidosNova = [
     video: "/nova/videos/planeta-sentido-contrario-nova.mp4",
   },
 
-  {
-    titulo: "La ciencia de volver a clase",
-    categoria: "Educación",
-    imagen: "/nova/infografias/volver-a-clase.webp",
-    video: "/nova/videos/volver-a-clase.mp4",
-  },
   {
     titulo: "La ciencia de volver a clase",
     categoria: "Educación",
@@ -203,6 +195,8 @@ const contenidosNova = [
     video: "/nova-presentacion.mp4",
   },
 ];
+const temas = [...new Set(contenidosNova.map(item => item.categoria))].sort((a, b) => a.localeCompare(b, 'es'));
+const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
 ---
 
 <Layout>
@@ -247,7 +241,7 @@ const contenidosNova = [
               href="/revistas"
               class="px-6 py-3 rounded-full border border-cyan-300/20 bg-white/10 text-cyan-100 hover:bg-white/20 transition"
             >
-              Revistas científicas
+              Artículos científicos
             </a>
           </div>
         </div>
@@ -278,7 +272,7 @@ const contenidosNova = [
     </div>
   </section>
 
-  <section id="contenido-nova" class="max-w-7xl mx-auto mb-20">
+  <section id="contenido-nova" class="max-w-7xl mx-auto mb-20 scroll-mt-44">
     <div class="mb-8">
       <h2 class="text-3xl md:text-4xl font-bold text-blue-950">
         🚀 Contenido de Nova
@@ -289,9 +283,38 @@ const contenidosNova = [
       </p>
     </div>
 
+    <form hidden data-filtros-nova role="search" aria-label="Buscar en NOVA"
+      class="mb-4 grid gap-3 rounded-xl border border-blue-100 bg-white p-4 sm:grid-cols-2 lg:grid-cols-3">
+      <label class="font-medium text-blue-900">Título o tema
+        <input type="search" name="texto" placeholder="Ej. uvas o química"
+          class="mt-1 block w-full rounded-lg border border-gray-500 px-3 py-2 text-gray-900" />
+      </label>
+      <label class="font-medium text-blue-900">Tema
+        <select name="tema" class="mt-1 block w-full rounded-lg border border-gray-500 bg-white px-3 py-2">
+          <option value="">Todos los temas</option>
+          {temas.map(tema => <option>{tema}</option>)}
+        </select>
+      </label>
+      <label class="font-medium text-blue-900">Formato
+        <select name="formato" class="mt-1 block w-full rounded-lg border border-gray-500 bg-white px-3 py-2">
+          <option value="">Todos los formatos</option>
+          <option value="ficha">Explicaciones</option>
+          <option value="infografia">Infografías</option>
+          <option value="video">Vídeos</option>
+        </select>
+      </label>
+      <button type="reset" class="justify-self-start text-sm font-medium text-blue-800 underline">Limpiar filtros</button>
+    </form>
+    <p class="mb-4 text-sm text-gray-700" role="status" data-estado-nova>{contenidosNova.length} piezas</p>
+
     <div class="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
-      {contenidosNova.map((item) => (
-        <article class="group overflow-hidden rounded-3xl bg-slate-950 border border-cyan-500/10 shadow-xl hover:shadow-cyan-500/20 transition">
+      {contenidosNova.map((item) => {
+        const recurso = item.infografia || item.imagen;
+        const animado = esVideo(recurso);
+        const formatos = item.ficha ? 'ficha' : [animado ? 'video' : 'infografia', item.video ? 'video' : ''].join(' ');
+        return (
+        <article data-pieza-nova data-titulo={item.titulo} data-tema={item.categoria} data-formatos={formatos}
+          class="group overflow-hidden rounded-3xl bg-slate-950 border border-cyan-500/10 shadow-xl hover:shadow-cyan-500/20 transition">
           <div class="relative overflow-hidden bg-black">
             <img
               src={item.imagen}
@@ -307,15 +330,6 @@ const contenidosNova = [
               {item.categoria}
             </span>
 
-            {item.video && (
-              <button
-                type="button"
-                class="video-open absolute inset-0 m-auto h-fit w-fit px-6 py-3 rounded-full bg-white/95 text-slate-950 font-bold shadow-xl opacity-0 group-hover:opacity-100 transition"
-                data-video={item.video}
-              >
-                ▶ Ver vídeo
-              </button>
-            )}
           </div>
 
           <div class="p-6">
@@ -323,33 +337,38 @@ const contenidosNova = [
               {item.titulo}
             </h3>
 
-            <div class="mt-5 flex items-center justify-between gap-4">
-              <a
-                href={item.ficha || item.infografia || item.imagen}
-                target={item.ficha ? undefined : "_blank"}
-                rel={item.ficha ? undefined : "noopener noreferrer"}
-                class="text-cyan-300 hover:text-cyan-200 font-medium text-sm"
-              >
-                {item.ficha ? "Ver la explicación" : "Ver infografía"}
-              </a>
-
-              {item.video ? (
-                <button
-                  type="button"
-                  class="video-open text-white text-sm font-semibold hover:text-cyan-300 transition"
-                  data-video={item.video}
-                >
-                  Vídeo Nova →
-                </button>
+            <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+              {item.ficha ? (
+                <a href={item.ficha} class="text-sm font-semibold text-cyan-300 underline">Leer explicación</a>
               ) : (
-                <span class="text-slate-400 text-sm">Infografía</span>
+                <>
+                  {recurso !== item.video && (
+                    <a href={recurso} target="_blank" rel="noopener noreferrer"
+                      class="text-sm font-medium text-cyan-300 underline">
+                      {animado ? (item.video ? 'Ver infografía animada' : 'Ver vídeo') : 'Ver infografía'}
+                    </a>
+                  )}
+                  {item.video && (
+                    <button type="button" class="video-open text-sm font-semibold text-white underline"
+                      data-video={item.video}>Ver vídeo</button>
+                  )}
+                </>
               )}
             </div>
           </div>
         </article>
-      ))}
+        );
+      })}
     </div>
   </section>
+
+  <script>
+    import '../../scripts/filtrar-nova';
+  </script>
+
+  <style>
+    [data-filtros-nova][hidden] { display: none; }
+  </style>
 
   <section class="max-w-6xl mx-auto mb-20">
     <div class="rounded-3xl bg-gradient-to-br from-slate-950 via-blue-950 to-cyan-950 border border-cyan-500/20 shadow-2xl p-8 md:p-12">
