@@ -1,0 +1,53 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Seo from '../../components/Seo.astro';
+import { destacadoNova } from '../../data/destacado-nova';
+---
+
+<Layout>
+  <Seo slot="head" title={destacadoNova.titulo + ' | FuturoCientífico'}
+    description={destacadoNova.resumen}
+    canonical={new URL(destacadoNova.ficha, 'https://futurocientifico.es').href}
+    ogImage="/nova/pfas/mecanismo.webp" />
+
+  <article class="mx-auto max-w-5xl space-y-8 rounded-2xl bg-slate-950 p-6 text-slate-100 md:p-10">
+    <header class="space-y-4">
+      <a href="/nova" class="inline-block font-semibold text-cyan-300 underline">Volver a NOVA</a>
+      <p class="font-medium text-cyan-300">{destacadoNova.categoria}</p>
+      <h1 class="text-3xl font-bold md:text-5xl">{destacadoNova.titulo}</h1>
+      <p class="max-w-3xl text-lg leading-relaxed text-slate-200">
+        Una membrana puede retirar PFAS del agua al atraparlos. Para comprobar si también cambiaba su estructura química, el equipo de Min Long midió el fluoruro liberado durante el tratamiento con paladio e hidrógeno.
+      </p>
+    </header>
+
+    <section aria-labelledby="resultado-pfas" class="max-w-3xl space-y-3">
+      <h2 id="resultado-pfas" class="text-2xl font-bold">Qué midió el equipo</h2>
+      <p>En un ensayo de flujo continuo de 58 días con seis PFAS, la eliminación de los compuestos originales fue del 93 al 99 % según el compuesto, alrededor del 96 % en conjunto. El fluoruro liberado correspondió a una desfluoración global del 83 %.</p>
+      <p>La primera cifra describe cuánto disminuyeron los compuestos originales en el agua. La segunda compara el fluoruro liberado con el flúor contenido en los PFAS de partida. La desfluoración parcial puede dejar productos de transformación que aún contienen flúor.</p>
+    </section>
+
+    <section aria-labelledby="mecanismo-pfas" class="max-w-3xl space-y-3">
+      <h2 id="mecanismo-pfas" class="text-2xl font-bold">Cómo interviene el paladio</h2>
+      <p>Los PFAS se adhieren a la superficie catalítica. El paladio activa el hidrógeno, que participa en la sustitución progresiva de átomos de flúor por hidrógeno. Este proceso libera fluoruro.</p>
+      <p>El estudio probó el método a escala de laboratorio. Su rendimiento a escala industrial queda por comprobar.</p>
+    </section>
+
+    <div class="grid gap-5 md:grid-cols-2">
+      <img src="/nova/pfas/resultados.webp" width="1122" height="1402" loading="lazy" decoding="async"
+        class="h-auto w-full rounded-xl" alt="Resultados del ensayo. Seis PFAS, 58 días, cerca del 96 % de eliminación de los compuestos originales y 83 % de desfluoración global." />
+      <img src="/nova/pfas/mecanismo.webp" width="1122" height="1402" loading="lazy" decoding="async"
+        class="h-auto w-full rounded-xl" alt="Esquema de captura de PFAS en paladio, activación del hidrógeno y liberación de fluoruro. El PFOA ilustra cómo un hidrógeno sustituye a un flúor." />
+    </div>
+
+    <section aria-labelledby="fuente-pfas" class="space-y-3">
+      <h2 id="fuente-pfas" class="text-2xl font-bold">Fuente científica</h2>
+      <p>Long y colaboradores, <cite>Proceedings of the National Academy of Sciences</cite> (2026).</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="https://doi.org/10.1073/pnas.2613985123"
+          class="rounded-lg bg-cyan-300 px-4 py-2 font-semibold text-slate-950 hover:bg-cyan-200">Leer el estudio en PNAS</a>
+        <a href="https://www.instagram.com/p/DgvB5q3DZCx/"
+          class="rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">Ver el carrusel en Instagram</a>
+      </div>
+    </section>
+  </article>
+</Layout>
