@@ -1,0 +1,150 @@
+---
+import type { Reto } from '../lib/retos-nova';
+const { reto } = Astro.props as { reto: Reto };
+---
+<section id="juego-nova" class="juego mx-auto max-w-3xl rounded-3xl bg-slate-950 p-5 text-slate-100 shadow-xl md:p-9" aria-label="Juego Reto NOVA">
+  <script id="datos-reto" type="application/json" set:html={JSON.stringify(reto).replace(/</g, '\\u003c')} />
+  <div id="inicio-reto">
+    <p class="font-semibold text-cyan-300">RETO NOVA · {new Date(reto.fecha + 'T12:00:00').toLocaleDateString('es-ES')}</p>
+    <h2 class="mt-3 text-3xl font-bold">{reto.titulo}</h2>
+    <p class="mt-4 text-slate-300">{reto.descripcion} Cuatro opciones y 20 segundos por pregunta. Hasta 700 puntos por acertar y 300 por rapidez.</p>
+    <p class="mt-3 text-sm text-slate-300">Después de cada respuesta podrás leer la explicación a tu ritmo. Sin registro. Récord guardado solo en este dispositivo.</p>
+    <label class="mt-5 flex items-center gap-3"><input id="modo-practica" type="checkbox" class="h-5 w-5" /> Practicar sin cronómetro (700 puntos por acierto)</label>
+    <button id="empezar-reto" type="button" class="accion mt-6">Empezar el reto →</button>
+    <p id="record-inicial" class="mt-4 text-sm text-cyan-200"></p>
+  </div>
+  <div id="partida-reto" hidden>
+    <div class="flex flex-wrap justify-between gap-3 text-sm font-semibold text-cyan-200">
+      <span id="avance-reto"></span><span id="puntos-reto"></span><span id="tiempo-reto" role="timer" aria-live="off"></span>
+    </div>
+    <progress id="barra-tiempo" max="20" value="20" class="mt-4 h-2 w-full accent-cyan-300" aria-label="Tiempo restante"></progress>
+    <h2 id="pregunta-reto" tabindex="-1" class="mt-6 text-2xl font-bold leading-snug"></h2>
+    <div id="opciones-reto" class="mt-6 grid gap-3"></div>
+    <div id="respuesta-reto" hidden class="mt-6 rounded-xl border border-slate-600 bg-slate-900 p-5">
+      <h3 id="veredicto-reto" tabindex="-1" class="text-xl font-bold" aria-live="polite"></h3>
+      <p id="explicacion-reto" class="mt-3 leading-relaxed text-slate-200"></p>
+      <div class="mt-4 flex flex-wrap gap-4"><a id="ficha-reto" target="_blank" rel="noopener" class="text-cyan-300 underline">Ver publicación NOVA ↗</a><a id="fuente-reto" target="_blank" rel="noopener" class="text-cyan-300 underline">Estudio original ↗</a></div>
+      <button id="siguiente-reto" type="button" class="accion mt-5">Siguiente pregunta →</button>
+    </div>
+  </div>
+  <div id="final-reto" hidden>
+    <p class="font-semibold text-cyan-300">RETO COMPLETADO</p>
+    <h2 id="titulo-resultado" tabindex="-1" class="mt-3 text-3xl font-bold">Tu resultado</h2>
+    <p id="resultado-reto" class="mt-5 text-2xl font-bold"></p>
+    <p id="record-reto" class="mt-3 text-cyan-200"></p>
+    <p class="mt-4 text-slate-300">Cada explicación cuenta. Vuelve a las publicaciones para descubrir lo que hay detrás de las respuestas.</p>
+    <div class="mt-6 flex flex-wrap gap-3"><button id="compartir-reto" type="button" class="accion">Compartir resultado</button><button id="tarjeta-reto" type="button" class="secundaria">Descargar tarjeta</button><button id="repetir-reto" type="button" class="secundaria">Volver a jugar</button></div>
+    <p id="mensaje-compartir" role="status" class="mt-3 text-sm"></p>
+    <a href="/nova" class="mt-6 inline-block text-cyan-300 underline">Seguir explorando NOVA →</a>
+  </div>
+  <noscript><p class="mt-5">Activa JavaScript para jugar. Puedes seguir leyendo las <a href="/nova" class="underline">publicaciones NOVA</a>.</p></noscript>
+</section>
+<style>
+  .juego [hidden] { display: none !important; }
+  .accion { border-radius: .8rem; background: #67e8f9; color: #020617; padding: .85rem 1.2rem; font-weight: 700; }
+  .secundaria { border: 1px solid #94a3b8; border-radius: .8rem; padding: .85rem 1.2rem; font-weight: 600; }
+  .juego :global(button:focus-visible), .juego a:focus-visible { outline: 3px solid #fbbf24; outline-offset: 4px; }
+  .juego :global(.opcion) { width: 100%; text-align: left; padding: 1rem; border: 1px solid #64748b; border-radius: .8rem; background: #1e293b; color: #f8fafc; font-size: 1rem; }
+  .juego :global(.opcion:hover:not(:disabled)) { border-color: #67e8f9; background: #334155; }
+  .juego :global(.opcion.correcta) { border: 2px solid #6ee7b7; background: #064e3b; }
+  .juego :global(.opcion.incorrecta) { border: 2px solid #fda4af; background: #881337; }
+  .juego :global(.opcion:disabled) { cursor: default; }
+</style>
+<script>
+  import { puntosRespuesta } from '../lib/reto-nova.mjs';
+  import type { Reto } from '../lib/retos-nova';
+  const root = document.getElementById('juego-nova');
+  if (root) {
+    const el = <T extends HTMLElement = HTMLElement>(id: string) => root.querySelector<T>('#' + id)!;
+    const reto: Reto = JSON.parse(el('datos-reto').textContent!);
+    let indice = 0, puntos = 0, aciertos = 0, cerrado = true, practica = false, limite = 0;
+    let reloj: ReturnType<typeof setInterval> | undefined;
+    const key = () => `reto-nova:${reto.id}:${practica ? 'practica' : 'tiempo'}`;
+    const leerRecord = () => { try { const n = Number(localStorage.getItem(key())); return Number.isFinite(n) && n >= 0 ? n : 0; } catch { return 0; } };
+    function recordInicial() { practica = el<HTMLInputElement>('modo-practica').checked; const r = leerRecord(); el('record-inicial').textContent = r ? `Tu récord en este modo: ${r.toLocaleString('es-ES')} puntos.` : ''; }
+    function limpiarReloj() { if (reloj) clearInterval(reloj); reloj = undefined; }
+    function mostrarPregunta() {
+      limpiarReloj(); cerrado = false;
+      const p = reto.preguntas[indice];
+      el('avance-reto').textContent = `Pregunta ${indice + 1} de 10`;
+      el('puntos-reto').textContent = `${puntos.toLocaleString('es-ES')} puntos`;
+      el('pregunta-reto').textContent = p.pregunta;
+      el('respuesta-reto').hidden = true;
+      el('opciones-reto').replaceChildren();
+      const opciones = p.opciones.map((texto, original) => ({ texto, original }));
+      for (let i = opciones.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [opciones[i], opciones[j]] = [opciones[j], opciones[i]]; }
+      opciones.forEach(({ texto, original }) => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'opcion'; b.textContent = texto; b.dataset.original = String(original);
+        b.addEventListener('click', () => responder(original)); el('opciones-reto').append(b);
+      });
+      el<HTMLProgressElement>('barra-tiempo').hidden = practica;
+      limite = performance.now() + 20000;
+      actualizarTiempo();
+      if (!practica) reloj = setInterval(actualizarTiempo, 100);
+      el('pregunta-reto').focus();
+    }
+    function actualizarTiempo() {
+      if (practica) { el('tiempo-reto').textContent = 'Sin cronómetro'; return; }
+      const ms = Math.max(0, limite - performance.now());
+      el('tiempo-reto').textContent = `${Math.ceil(ms / 1000)} s`;
+      el<HTMLProgressElement>('barra-tiempo').value = ms / 1000;
+      if (ms <= 0 && !cerrado) responder(null);
+    }
+    function responder(elegida: number | null) {
+      if (cerrado) return;
+      const restante = limite - performance.now();
+      if (!practica && restante <= 0) elegida = null;
+      cerrado = true; limpiarReloj();
+      const p = reto.preguntas[indice], bien = elegida === p.correcta;
+      const suma = puntosRespuesta(bien, restante, 20000, practica);
+      puntos += suma; if (bien) aciertos++;
+      for (const b of el('opciones-reto').querySelectorAll<HTMLButtonElement>('button')) {
+        b.disabled = true; const n = Number(b.dataset.original);
+        if (n === p.correcta) { b.classList.add('correcta'); b.textContent = '✓ ' + b.textContent; }
+        else if (n === elegida) { b.classList.add('incorrecta'); b.textContent = '✕ ' + b.textContent; }
+      }
+      el('puntos-reto').textContent = `${puntos.toLocaleString('es-ES')} puntos`;
+      el('veredicto-reto').textContent = bien ? `¡Correcto! +${suma} puntos` : elegida === null ? 'Tiempo agotado · 0 puntos' : 'Esta vez no · 0 puntos';
+      el('explicacion-reto').textContent = `Respuesta: ${p.opciones[p.correcta]}. ${p.explicacion}`;
+      el<HTMLAnchorElement>('ficha-reto').href = p.ficha; el<HTMLAnchorElement>('fuente-reto').href = p.fuente;
+      el('siguiente-reto').textContent = indice === 9 ? 'Ver mi resultado →' : 'Siguiente pregunta →';
+      el('respuesta-reto').hidden = false; el('veredicto-reto').focus();
+    }
+    function empezar() {
+      practica = el<HTMLInputElement>('modo-practica').checked; indice = puntos = aciertos = 0;
+      el('inicio-reto').hidden = true; el('final-reto').hidden = true; el('partida-reto').hidden = false; mostrarPregunta();
+    }
+    function terminar() {
+      limpiarReloj(); el('partida-reto').hidden = true; el('final-reto').hidden = false;
+      const anterior = leerRecord(), record = Math.max(anterior, puntos); let guardado = true;
+      try { localStorage.setItem(key(), String(record)); } catch { guardado = false; }
+      el('resultado-reto').textContent = `${aciertos}/10 aciertos · ${puntos.toLocaleString('es-ES')} puntos${practica ? ' · Práctica' : ''}`;
+      el('record-reto').textContent = !guardado ? 'El navegador no permite guardar tu récord.' : puntos > anterior ? '¡Nuevo récord personal en esta edición y modo!' : `Tu récord en este modo: ${record.toLocaleString('es-ES')} puntos.`;
+      el('mensaje-compartir').textContent = ''; el('titulo-resultado').focus();
+    }
+    el('empezar-reto').addEventListener('click', empezar);
+    el('modo-practica').addEventListener('change', recordInicial); recordInicial();
+    el('siguiente-reto').addEventListener('click', () => { if (!cerrado) return; indice++; if (indice < 10) mostrarPregunta(); else terminar(); });
+    el('repetir-reto').addEventListener('click', () => { el('final-reto').hidden = true; el('inicio-reto').hidden = false; recordInicial(); el('empezar-reto').focus(); });
+    const url = new URL(`/reto-nova/${reto.id}`, window.location.origin).href;
+    const textoCompartir = () => `🧠 Reto NOVA · ${reto.titulo}: ${aciertos}/10 y ${puntos} puntos${practica ? ' (sin cronómetro)' : ''}. ¿Te atreves?`;
+    el('compartir-reto').addEventListener('click', async () => {
+      try {
+        if (navigator.share) await navigator.share({ title: 'Reto NOVA', text: textoCompartir(), url });
+        else { await navigator.clipboard.writeText(textoCompartir() + ' ' + url); el('mensaje-compartir').textContent = 'Resultado y enlace copiados.'; }
+      } catch (e) { if ((e as Error).name !== 'AbortError') el('mensaje-compartir').textContent = textoCompartir() + ' ' + url; }
+    });
+    el('tarjeta-reto').addEventListener('click', () => {
+      const c = document.createElement('canvas'); c.width = c.height = 1080; const ctx = c.getContext('2d'); if (!ctx) return;
+      const g = ctx.createLinearGradient(0, 0, 1080, 1080); g.addColorStop(0, '#020617'); g.addColorStop(1, '#164e63'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1080);
+      ctx.fillStyle = '#67e8f9'; ctx.font = 'bold 70px sans-serif'; ctx.fillText('RETO NOVA', 80, 170);
+      ctx.fillStyle = '#f8fafc'; ctx.font = 'bold 150px sans-serif'; ctx.fillText(`${aciertos}/10`, 80, 420);
+      ctx.font = '42px sans-serif'; ctx.fillText('aciertos', 80, 490); ctx.font = 'bold 65px sans-serif'; ctx.fillText(`${puntos.toLocaleString('es-ES')} puntos`, 80, 620);
+      ctx.font = '32px sans-serif'; ctx.fillText(practica ? 'Modo práctica · sin cronómetro' : 'Conocimiento + rapidez', 80, 700);
+      ctx.fillStyle = '#a5f3fc'; ctx.fillText(`Edición ${reto.id}`, 80, 810); ctx.fillText('futurocientifico.es/reto-nova', 80, 940);
+      const a = document.createElement('a'); a.download = `reto-nova-${reto.id}.png`; a.href = c.toDataURL('image/png'); a.click();
+    });
+    window.addEventListener('pagehide', limpiarReloj);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && !cerrado && !practica) actualizarTiempo(); });
+  }
+</script>
