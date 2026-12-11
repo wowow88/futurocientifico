@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Seo from '../../components/Seo.astro';
+import JuegoNova from '../../components/JuegoNova.astro';
+import { retos } from '../../lib/retos-nova';
+export function getStaticPaths() { return retos.map(reto => ({ params: { edicion: reto.id }, props: { reto } })); }
+const { reto } = Astro.props;
+---
+<Layout>
+  <Seo slot="head" title={reto.titulo + ' | Reto NOVA'} description={reto.descripcion} canonical={'https://futurocientifico.es/reto-nova/' + reto.id} />
+  <header class="mx-auto mb-7 max-w-3xl"><a href="/reto-nova" class="font-semibold text-blue-800 underline">← Ver el reto actual y todas las ediciones</a><h1 class="mt-4 text-3xl font-bold text-blue-950">Reto NOVA · {reto.fecha}</h1></header>
+  <JuegoNova {reto} />
+</Layout>

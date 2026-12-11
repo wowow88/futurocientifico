@@ -1,0 +1,31 @@
+name: Validar Reto NOVA
+on:
+  pull_request:
+    paths:
+      - 'src/data/retos/**'
+      - 'src/lib/reto-nova.mjs'
+      - 'scripts/validar-retos.mjs'
+      - 'src/data/cola-nova.json'
+      - 'src/pages/nova/**'
+      - '.github/workflows/validar-retos.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'src/data/retos/**'
+      - 'src/lib/reto-nova.mjs'
+      - 'scripts/validar-retos.mjs'
+      - 'src/data/cola-nova.json'
+      - 'src/pages/nova/**'
+      - '.github/workflows/validar-retos.yml'
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/validar-retos.mjs
+      - run: node --test tests/reto-nova.test.mjs

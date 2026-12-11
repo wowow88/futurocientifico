@@ -1,4 +1,5 @@
 ---
+import InvitacionReto from '../components/InvitacionReto.astro';
 import Layout from '../layouts/Layout.astro';
 import ExplorarTemas from '../components/ExplorarTemas.astro';
 import Seo from "../components/Seo.astro";
@@ -71,6 +72,8 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
       ))}
     </div>
   </section>
+
+  <InvitacionReto />
 
   <ExplorarTemas />
 

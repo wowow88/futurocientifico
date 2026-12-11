@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { retos } from '../lib/retos-nova';
 
 export async function GET() {
   // Dominio base, limpio (sin barra final)
@@ -14,6 +15,8 @@ export async function GET() {
     'apoya',
     'preguntona',
     'temas',
+    'reto-nova',
+    ...retos.map(reto => 'reto-nova/' + reto.id),
     'quienes-somos',
   ];
 

@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-11",
+  "titulo": "Uvas, huevos y química del agua",
+  "fecha": "2026-12-11",
+  "descripcion": "Primera edición: diez preguntas sobre tres publicaciones de NOVA.",
+  "preguntas": [
+    {
+      "id": "nova-01-01",
+      "pregunta": "¿Atrapar PFAS con un filtro demuestra que se han destruido?",
+      "opciones": [
+        "No: pueden quedar retenidos sin transformarse",
+        "Sí: todo filtrado rompe sus enlaces",
+        "Sí: si el agua sale transparente",
+        "Solo si el filtro es muy fino"
+      ],
+      "correcta": 0,
+      "explicacion": "Retirar un compuesto del agua y transformar su estructura química son procesos diferentes. Por eso el estudio midió también el fluoruro liberado.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    },
+    {
+      "id": "nova-01-02",
+      "pregunta": "¿Qué ayuda a mantener unido un huevo de emú cuando se agrieta?",
+      "opciones": [
+        "La curvatura de la cáscara y su membrana interna",
+        "Solo el color de la cáscara",
+        "Una cáscara completamente flexible",
+        "La ausencia de una capa mineral"
+      ],
+      "correcta": 0,
+      "explicacion": "En el huevo intacto, la curvatura de la cáscara y la membrana fibrosa ayudan a evitar que una grieta provoque el colapso.",
+      "ficha": "/nova/la-cascara-que-cede",
+      "fuente": "https://doi.org/10.1038/s41586-026-11323-8"
+    },
+    {
+      "id": "nova-01-03",
+      "pregunta": "En el experimento con uvas, ¿qué ocurrió donde se desarrollaban larvas de drosófila?",
+      "opciones": [
+        "Proliferaron más las levaduras",
+        "Desaparecieron todas las levaduras",
+        "Las levaduras se convirtieron en bacterias",
+        "No pudo crecer ningún microorganismo"
+      ],
+      "correcta": 0,
+      "explicacion": "El equipo aplicó la misma mezcla de cinco especies de levadura a las uvas. La proliferación fue mayor donde se desarrollaron larvas.",
+      "ficha": "/nova/lo-que-una-mosca-deja-en-la-uva",
+      "fuente": "https://doi.org/10.1098/rspb.2026.1068"
+    },
+    {
+      "id": "nova-01-04",
+      "pregunta": "¿Qué permite evaluar el fluoruro liberado durante el tratamiento de PFAS?",
+      "opciones": [
+        "La retirada de átomos de flúor de los compuestos",
+        "El color final del agua",
+        "La cantidad de oxígeno del aire",
+        "El tamaño de los poros sin analizar sustancias"
+      ],
+      "correcta": 0,
+      "explicacion": "El fluoruro liberado aporta información sobre la desfluoración. No equivale simplemente a medir cuánto compuesto original desaparece del agua.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    },
+    {
+      "id": "nova-01-05",
+      "pregunta": "¿Qué facilita la salida del polluelo una vez perforada la membrana interna?",
+      "opciones": [
+        "La membrana se desgarra con mayor facilidad",
+        "La membrana se convierte en calcio",
+        "La cáscara se disuelve por completo",
+        "El huevo pierde su capa mineral antes del primer picotazo"
+      ],
+      "correcta": 0,
+      "explicacion": "Tras perforar la membrana, esta se desgarra con mayor facilidad y los picotazos pueden propagar la grieta por la capa mineral.",
+      "ficha": "/nova/la-cascara-que-cede",
+      "fuente": "https://doi.org/10.1038/s41586-026-11323-8"
+    },
+    {
+      "id": "nova-01-06",
+      "pregunta": "¿Basta el aspecto exterior de una uva para saber cuántas levaduras contiene?",
+      "opciones": [
+        "No: puede haber muchas con pocas señales externas",
+        "Sí: todas las levaduras se ven a simple vista",
+        "Sí: una uva intacta siempre es estéril",
+        "Solo hay levaduras cuando cambia el color"
+      ],
+      "correcta": 0,
+      "explicacion": "A los ocho días de la puesta podían quedar pocas señales externas pese a la abundancia de levaduras. La apariencia no sustituye al análisis microbiológico.",
+      "ficha": "/nova/lo-que-una-mosca-deja-en-la-uva",
+      "fuente": "https://doi.org/10.1098/rspb.2026.1068"
+    },
+    {
+      "id": "nova-01-07",
+      "pregunta": "Si la desfluoración de PFAS es parcial, ¿qué puede ocurrir?",
+      "opciones": [
+        "Quedan productos de transformación que aún contienen flúor",
+        "Todo el flúor desaparece necesariamente",
+        "Todos los productos son agua pura",
+        "Ya no hace falta analizar los productos"
+      ],
+      "correcta": 0,
+      "explicacion": "Una desfluoración parcial puede dejar moléculas que todavía contienen flúor. Eliminar el compuesto de partida no demuestra por sí solo una destrucción completa.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    },
+    {
+      "id": "nova-01-08",
+      "pregunta": "¿Por qué hay que distinguir un fragmento de cáscara de un huevo completo?",
+      "opciones": [
+        "La geometría y la membrana cambian cómo resiste el conjunto",
+        "Porque el mineral deja de existir en el huevo entero",
+        "Porque los fragmentos nunca pueden agrietarse",
+        "Porque la curvatura no influye en la resistencia"
+      ],
+      "correcta": 0,
+      "explicacion": "En fragmentos aislados de emú, la capa mineral se fracturó con mayor facilidad al cargar desde fuera. El huevo intacto incorpora curvatura y membrana: no son ensayos equivalentes.",
+      "ficha": "/nova/la-cascara-que-cede",
+      "fuente": "https://doi.org/10.1038/s41586-026-11323-8"
+    },
+    {
+      "id": "nova-01-09",
+      "pregunta": "¿Para qué se aplicó la misma mezcla de levaduras a las uvas comparadas?",
+      "opciones": [
+        "Para comparar su proliferación partiendo de una mezcla común",
+        "Para garantizar que todas producirían el mismo vino",
+        "Para eliminar cualquier influencia de las larvas",
+        "Para demostrar que las uvas no tenían microorganismos"
+      ],
+      "correcta": 0,
+      "explicacion": "Aplicar una mezcla común permite comparar la proliferación en uvas con y sin huevos de drosófila. El ensayo estudió las uvas y su microbiota, no la calidad final de un vino.",
+      "ficha": "/nova/lo-que-una-mosca-deja-en-la-uva",
+      "fuente": "https://doi.org/10.1098/rspb.2026.1068"
+    },
+    {
+      "id": "nova-01-10",
+      "pregunta": "¿Qué falta por comprobar antes de trasladar el método de PFAS a la industria?",
+      "opciones": [
+        "Su rendimiento a escala industrial",
+        "Que el agua puede atravesar cualquier material",
+        "Que el flúor es un elemento químico",
+        "Que capturar una molécula siempre la destruye"
+      ],
+      "correcta": 0,
+      "explicacion": "La ficha NOVA describe un estudio a escala de laboratorio. Sus resultados no garantizan por sí solos el mismo rendimiento a escala industrial.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    }
+  ]
+}

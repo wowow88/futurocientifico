@@ -77,3 +77,29 @@ Cuando Metricool confirma un único post con ese gancho y fecha, la tarea
 añade `instagram: { url, fecha }`. El despliegue crea la ficha y su acceso
 desde NOVA. Una entrada sin ese campo queda fuera de la web. El repositorio
 es público: solo se deben preparar aquí contenidos aptos para ese entorno.
+
+## Reto NOVA semanal
+
+`/reto-nova` carga la edición más reciente de `src/data/retos/`. Cada JSON fechado
+contiene exactamente diez preguntas con cuatro opciones, índice correcto,
+explicación, ficha NOVA publicada y fuente científica. Las ediciones son
+inmutables: añadir un archivo nuevo conserva los enlaces y los récords anteriores.
+
+Antes de publicar una edición:
+
+```bash
+node scripts/validar-retos.mjs
+node --test tests/reto-nova.test.mjs
+npm run build
+```
+
+La tarea semanal prepara preguntas de las publicaciones nuevas y completa con
+repaso si es necesario. Debe revisar fidelidad a las fichas y fuentes, claridad,
+una única respuesta correcta y ausencia de duplicados antes de fusionar. Si no
+puede validar una edición, conserva la actual y comunica el bloqueo. La validación
+estructural de CI no sustituye la revisión científica.
+
+El juego puntúa hasta 700 por acertar y 300 por tiempo restante. El modo práctica
+no tiene cronómetro ni bonus. Los récords son locales por edición y modo; no existe
+clasificación pública. El código y las respuestas son públicos: no es un sistema
+para evaluaciones oficiales ni competiciones con premios.
