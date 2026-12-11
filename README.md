@@ -35,11 +35,9 @@ pnpm build      # Compilación para producción
 
 ## 🔄 Automatizaciones destacadas
 
-scripts/eduflash_pipeline.py → Noticias educativas automáticas (eduflash.json)
-
 scripts/enrich-articles.js → Mejora de artículos científicos (articles_enriched.json)
 
-Workflows: daily-update.yml, eduflash.yml
+Workflow: articles.yml (actualización y traducción de artículos científicos)
 
 ## 📄 Licencias
 
