@@ -15,7 +15,6 @@ export async function GET() {
     'preguntona',
     'temas',
     'quienes-somos',
-    'eduflash',
   ];
 
   // URLs estáticas

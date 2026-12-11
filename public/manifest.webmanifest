@@ -24,7 +24,6 @@
     { "name": "Formación", "short_name": "Formación", "url": "/formacion" },
     { "name": "Recursos", "short_name": "Recursos", "url": "/recursos" },
     { "name": "Revistas", "short_name": "Revistas", "url": "/revistas" },
-    { "name": "EduFlash", "short_name": "EduFlash", "url": "/eduflash" },
     { "name": "Preguntona", "short_name": "Preguntona", "url": "/preguntona" }
   ],
   "prefer_related_applications": false

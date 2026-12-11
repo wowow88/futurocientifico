@@ -6,15 +6,14 @@
  * - JSON & static assets: stale-while-revalidate
  */
 
-const CACHE_VERSION = "v3-2026-02-06";
+const CACHE_VERSION = "v4-2026-12-11";
 const STATIC_CACHE = `fc-static-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `fc-runtime-${CACHE_VERSION}`;
 
-// Ajusta/añade rutas si cambian tus JSON (estos 2 ya existen en tu proyecto)
+// Rutas esenciales para el acceso sin conexión.
 const PRECACHE_URLS = [
   "/",
   "/manifest.webmanifest",
-  "/eduflash.json",
   // "/articles_enriched.json", // no precache; se gestiona en runtime
   // Opcionales (si existen en tu public):
   // "/favicon.svg",
@@ -80,7 +79,6 @@ self.addEventListener("fetch", (event) => {
   // 2) JSON: stale-while-revalidate (rápido y se actualiza)
   if (
     pathname.endsWith(".json") ||
-    pathname === "/eduflash.json" ||
     pathname === "/articles_enriched.json" ||
     pathname === "/articles.json"
   ) {
