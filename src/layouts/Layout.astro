@@ -9,6 +9,7 @@ const secciones = [
 const ruta = Astro.url.pathname.replace(/\/$/, "");
 const activa = (href: string) => ruta === href || ruta.startsWith(href + "/");
 const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
+const disableAds = disableTracking || Astro.props.sinPublicidad === true;
 ---
 <html lang="es">
   <head>
@@ -16,7 +17,7 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
 
     <slot name="head" />
 
-    {!disableTracking && (
+    {!disableAds && (
       <>
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
       </>
@@ -28,7 +29,7 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
       @keyframes bounce { 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(-10px);} }
     </style>
 
-    {!disableTracking && (
+    {!disableAds && (
       <>
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2163450732409344" crossorigin="anonymous"></script>
       </>
@@ -101,7 +102,7 @@ const disableTracking = import.meta.env.PUBLIC_DISABLE_TRACKING === 'true';
     </header>
 
     <main id="contenido" class="max-w-7xl mx-auto px-4 py-8 min-h-[60vh] flex flex-col md:flex-row gap-4" role="main">
-      {!disableTracking && (
+      {!disableAds && (
         <aside class="w-full md:w-1/6">
           <ins
             class="adsbygoogle"
