@@ -119,7 +119,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       )}
 
       <div class="flex-1 order-first md:order-none">
-        <CompaniaCientifica {ruta} />
+        {ruta !== "" && <CompaniaCientifica {ruta} />}
         <slot />
       </div>
     </main>

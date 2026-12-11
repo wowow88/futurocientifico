@@ -7,7 +7,7 @@ const mensajes = ruta.startsWith('/recursos') ? ['¡Manos a la ciencia!', 'Explo
 ---
 {esInicio ? (
 <section class="pandilla-inicio" aria-labelledby="pandilla-titulo">
-  <div><p class="etiqueta">LA CURIOSIDAD NO VA SOLA ✨</p><h2 id="pandilla-titulo">¡Menuda pandilla de ideas!</h2><p>NOVA y un equipo de personajes con mucha ciencia te acompañan. Elige un tema, descubre algo y ponte a prueba.</p><a href="/reto-nova">🧠 ¡Acepto el reto! →</a></div>
+  <div><p class="etiqueta">LA CURIOSIDAD NO VA SOLA ✨</p><h2 id="pandilla-titulo">¡Menuda pandilla de ideas!</h2><p>NOVA y un equipo de personajes con mucha ciencia te acompañan. Responde diez preguntas y ponte a prueba.</p><a href="/reto-nova">🧠 ¡Acepto el reto! →</a></div>
   <div class="pandilla" aria-label="Personajes de la ciencia"><span class="nova-pandilla"><img src="/nova.webp" alt="NOVA" width="110" height="165" loading="lazy" /></span>{[0,1,2,3,4,5].map(i => <PersonajeCiencia indice={i} />)}</div>
 </section>
 ) : (
