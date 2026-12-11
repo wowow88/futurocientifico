@@ -1,4 +1,6 @@
 ---
+import CompaniaCientifica from "../components/CompaniaCientifica.astro";
+import PersonajeCiencia from "../components/PersonajeCiencia.astro";
 import InlineSearch from "../components/InlineSearch.astro";
 const secciones = [
   { href: "/nova", texto: "NOVA", icono: "🧠" },
@@ -70,6 +72,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
     <header class="border-b sticky top-0 z-50 bg-gradient-to-r from-blue-50 via-white to-cyan-50" role="banner">
       <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
         <a href="/" class="flex items-center space-x-2">
+          <img src="/nova.webp" alt="" width="38" height="38" class="h-10 w-10 rounded-full object-cover" />
           <span class="font-bold text-lg text-blue-900">FuturoCientífico</span>
         </a>
 
@@ -116,11 +119,16 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       )}
 
       <div class="flex-1 order-first md:order-none">
+        <CompaniaCientifica {ruta} />
         <slot />
       </div>
     </main>
 
     <footer class="bg-gray-100 text-base text-gray-700 px-4 py-12 mt-12" role="contentinfo">
+      <div class="max-w-7xl mx-auto mb-8 flex flex-wrap items-center justify-center gap-3" aria-label="Nuestra pandilla científica">
+        {[0,1,2,3,4,5].map(indice => <PersonajeCiencia {indice} pequeno />)}
+        <p class="text-sm text-violet-900">¡Que no se te apague la curiosidad! <span class="block text-xs text-gray-600">Caricaturas artísticas de personajes históricos.</span></p>
+      </div>
       <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-6">
         <div class="col-span-1 col-start-1">
           <h3 class="font-semibold text-blue-900 mb-2">FuturoCientífico</h3>

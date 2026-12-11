@@ -1,0 +1,11 @@
+---
+const nombres = ['Albert Einstein', 'Marie Curie', 'Isaac Newton', 'Katherine Johnson', 'Charles Darwin', 'Ada Lovelace'];
+const { indice = 0, pequeno = false, decorativo = false } = Astro.props;
+const i = Math.max(0, Math.min(5, indice));
+---
+<span class:list={['personaje-ciencia', { pequeno }]} role={decorativo ? undefined : 'img'} aria-label={decorativo ? undefined : 'Caricatura de ' + nombres[i]} aria-hidden={decorativo ? 'true' : undefined} style={`--x:${(i % 3) * 50}%;--y:${i < 3 ? 0 : 100}%`} title={nombres[i]}></span>
+<style is:global>
+.personaje-ciencia { display:inline-block; flex-shrink:0; width:clamp(5rem,12vw,8rem); aspect-ratio:2/3; background-image:url('/personajes/cientificos.webp'); background-size:300% 200%; background-position:var(--x) var(--y); border-radius:1.5rem; border:2px solid #fff; box-shadow:0 6px 0 #ddd6fe; vertical-align:middle; }
+.personaje-ciencia.pequeno { width:2.5rem; border-radius:.8rem; box-shadow:0 3px 0 #ddd6fe; }
+@media (prefers-reduced-motion:no-preference) { .personaje-ciencia { transition:transform .2s ease; } .personaje-ciencia:hover { transform:rotate(-4deg) translateY(-3px); } }
+</style>

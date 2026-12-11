@@ -1,10 +1,12 @@
 ---
+import PersonajeCiencia from './PersonajeCiencia.astro';
 import type { Reto } from '../lib/retos-nova';
 const { reto } = Astro.props as { reto: Reto };
 ---
 <section id="juego-nova" class="juego mx-auto max-w-3xl rounded-3xl bg-slate-950 p-5 text-slate-100 shadow-xl md:p-9" aria-label="Juego Reto NOVA">
   <script id="datos-reto" type="application/json" set:html={JSON.stringify(reto).replace(/</g, '\\u003c')} />
   <div id="inicio-reto">
+    <div class="mb-5 flex items-center justify-center gap-4"><PersonajeCiencia indice={0} /><img src="/nova.webp" alt="NOVA te invita a jugar" width="130" height="160" class="h-40 w-32 object-contain" /><PersonajeCiencia indice={1} /></div>
     <p class="font-semibold text-cyan-300">RETO NOVA · {new Date(reto.fecha + 'T12:00:00').toLocaleDateString('es-ES')}</p>
     <h2 class="mt-3 text-3xl font-bold">{reto.titulo}</h2>
     <p class="mt-4 text-slate-300">{reto.descripcion} Cuatro opciones y 20 segundos por pregunta. Hasta 700 puntos por acertar y 300 por rapidez.</p>
@@ -18,6 +20,7 @@ const { reto } = Astro.props as { reto: Reto };
       <span id="avance-reto"></span><span id="puntos-reto"></span><span id="tiempo-reto" role="timer" aria-live="off"></span>
     </div>
     <progress id="barra-tiempo" max="20" value="20" class="mt-4 h-2 w-full accent-cyan-300" aria-label="Tiempo restante"></progress>
+    <div class="mt-5 flex items-center gap-4"><span id="cientifico-pregunta" class="personaje-ciencia pequeno" role="img" aria-label="Caricatura científica" style="--x:0%;--y:0%"></span><p class="text-sm font-bold text-cyan-200">¡Tu turno de investigar! 🔎</p></div>
     <h2 id="pregunta-reto" tabindex="-1" class="mt-6 text-2xl font-bold leading-snug"></h2>
     <div id="opciones-reto" class="mt-6 grid gap-3"></div>
     <div id="respuesta-reto" hidden class="mt-6 rounded-xl border border-slate-600 bg-slate-900 p-5">
@@ -28,7 +31,8 @@ const { reto } = Astro.props as { reto: Reto };
     </div>
   </div>
   <div id="final-reto" hidden>
-    <p class="font-semibold text-cyan-300">RETO COMPLETADO</p>
+    <div class="mb-5 flex items-center justify-center gap-4"><PersonajeCiencia indice={3} /><img src="/nova.webp" alt="NOVA celebra tu resultado" width="130" height="160" class="h-40 w-32 object-contain" /><PersonajeCiencia indice={5} /></div>
+    <p class="font-semibold text-cyan-300">🏅 RETO COMPLETADO</p>
     <h2 id="titulo-resultado" tabindex="-1" class="mt-3 text-3xl font-bold">Tu resultado</h2>
     <p id="resultado-reto" class="mt-5 text-2xl font-bold"></p>
     <p id="record-reto" class="mt-3 text-cyan-200"></p>
@@ -46,6 +50,10 @@ const { reto } = Astro.props as { reto: Reto };
   .secundaria { border: 1px solid #94a3b8; border-radius: .8rem; padding: .85rem 1.2rem; font-weight: 600; }
   .juego :global(button:focus-visible), .juego a:focus-visible { outline: 3px solid #fbbf24; outline-offset: 4px; }
   .juego :global(.opcion) { width: 100%; text-align: left; padding: 1rem; border: 1px solid #64748b; border-radius: .8rem; background: #1e293b; color: #f8fafc; font-size: 1rem; }
+  .juego :global(.opcion:nth-child(1)) { border-left:6px solid #c4b5fd; }
+  .juego :global(.opcion:nth-child(2)) { border-left:6px solid #67e8f9; }
+  .juego :global(.opcion:nth-child(3)) { border-left:6px solid #fcd34d; }
+  .juego :global(.opcion:nth-child(4)) { border-left:6px solid #fda4af; }
   .juego :global(.opcion:hover:not(:disabled)) { border-color: #67e8f9; background: #334155; }
   .juego :global(.opcion.correcta) { border: 2px solid #6ee7b7; background: #064e3b; }
   .juego :global(.opcion.incorrecta) { border: 2px solid #fda4af; background: #881337; }
@@ -67,6 +75,10 @@ const { reto } = Astro.props as { reto: Reto };
     function mostrarPregunta() {
       limpiarReloj(); cerrado = false;
       const p = reto.preguntas[indice];
+      const personaje = indice % 6;
+      el('cientifico-pregunta').style.setProperty('--x', `${(personaje % 3) * 50}%`);
+      el('cientifico-pregunta').style.setProperty('--y', personaje < 3 ? '0%' : '100%');
+      el('cientifico-pregunta').setAttribute('aria-label', 'Caricatura de ' + ['Albert Einstein','Marie Curie','Isaac Newton','Katherine Johnson','Charles Darwin','Ada Lovelace'][personaje]);
       el('avance-reto').textContent = `Pregunta ${indice + 1} de 10`;
       el('puntos-reto').textContent = `${puntos.toLocaleString('es-ES')} puntos`;
       el('pregunta-reto').textContent = p.pregunta;
@@ -74,8 +86,8 @@ const { reto } = Astro.props as { reto: Reto };
       el('opciones-reto').replaceChildren();
       const opciones = p.opciones.map((texto, original) => ({ texto, original }));
       for (let i = opciones.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [opciones[i], opciones[j]] = [opciones[j], opciones[i]]; }
-      opciones.forEach(({ texto, original }) => {
-        const b = document.createElement('button'); b.type = 'button'; b.className = 'opcion'; b.textContent = texto; b.dataset.original = String(original);
+      opciones.forEach(({ texto, original }, posicion) => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'opcion'; b.textContent = ['◆ A · ', '● B · ', '▲ C · ', '■ D · '][posicion] + texto; b.dataset.original = String(original);
         b.addEventListener('click', () => responder(original)); el('opciones-reto').append(b);
       });
       el<HTMLProgressElement>('barra-tiempo').hidden = practica;
@@ -105,7 +117,7 @@ const { reto } = Astro.props as { reto: Reto };
         else if (n === elegida) { b.classList.add('incorrecta'); b.textContent = '✕ ' + b.textContent; }
       }
       el('puntos-reto').textContent = `${puntos.toLocaleString('es-ES')} puntos`;
-      el('veredicto-reto').textContent = bien ? `¡Correcto! +${suma} puntos` : elegida === null ? 'Tiempo agotado · 0 puntos' : 'Esta vez no · 0 puntos';
+      el('veredicto-reto').textContent = bien ? `🧠 ¡Esa neurona está en forma! +${suma} puntos` : elegida === null ? '⏳ ¡El tiempo voló! · 0 puntos' : '🔬 ¡Hipótesis descartada! · 0 puntos';
       el('explicacion-reto').textContent = `Respuesta: ${p.opciones[p.correcta]}. ${p.explicacion}`;
       el<HTMLAnchorElement>('ficha-reto').href = p.ficha; el<HTMLAnchorElement>('fuente-reto').href = p.fuente;
       el('siguiente-reto').textContent = indice === 9 ? 'Ver mi resultado →' : 'Siguiente pregunta →';
@@ -135,15 +147,22 @@ const { reto } = Astro.props as { reto: Reto };
         else { await navigator.clipboard.writeText(textoCompartir() + ' ' + url); el('mensaje-compartir').textContent = 'Resultado y enlace copiados.'; }
       } catch (e) { if ((e as Error).name !== 'AbortError') el('mensaje-compartir').textContent = textoCompartir() + ' ' + url; }
     });
-    el('tarjeta-reto').addEventListener('click', () => {
+    el('tarjeta-reto').addEventListener('click', async () => {
       const c = document.createElement('canvas'); c.width = c.height = 1080; const ctx = c.getContext('2d'); if (!ctx) return;
       const g = ctx.createLinearGradient(0, 0, 1080, 1080); g.addColorStop(0, '#020617'); g.addColorStop(1, '#164e63'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1080);
       ctx.fillStyle = '#67e8f9'; ctx.font = 'bold 70px sans-serif'; ctx.fillText('RETO NOVA', 80, 170);
+      const cargar = (src: string): Promise<HTMLImageElement> => new Promise((resolve, reject) => { const i = new Image(); i.onload = () => resolve(i); i.onerror = reject; i.src = src; });
+      try {
+        const [atlas, nova] = await Promise.all([cargar('/personajes/cientificos.webp'), cargar('/nova.webp')]);
+        const w = atlas.naturalWidth / 3, h = atlas.naturalHeight / 2;
+        ctx.save(); ctx.beginPath(); ctx.roundRect(710, 245, 270, 405, 30); ctx.clip(); ctx.drawImage(atlas, 0, 0, w, h, 710, 245, 270, 405); ctx.restore();
+        ctx.drawImage(nova, 710, 690, 170, 170 * nova.naturalHeight / nova.naturalWidth);
+      } catch { /* El resultado sigue disponible si no cargan las ilustraciones. */ }
       ctx.fillStyle = '#f8fafc'; ctx.font = 'bold 150px sans-serif'; ctx.fillText(`${aciertos}/10`, 80, 420);
       ctx.font = '42px sans-serif'; ctx.fillText('aciertos', 80, 490); ctx.font = 'bold 65px sans-serif'; ctx.fillText(`${puntos.toLocaleString('es-ES')} puntos`, 80, 620);
-      ctx.font = '32px sans-serif'; ctx.fillText(practica ? 'Modo práctica · sin cronómetro' : 'Conocimiento + rapidez', 80, 700);
-      ctx.fillStyle = '#a5f3fc'; ctx.fillText(`Edición ${reto.id}`, 80, 810); ctx.fillText('futurocientifico.es/reto-nova', 80, 940);
-      const a = document.createElement('a'); a.download = `reto-nova-${reto.id}.png`; a.href = c.toDataURL('image/png'); a.click();
+      ctx.font = '30px sans-serif'; ctx.fillText(practica ? 'Modo práctica · sin cronómetro' : 'Conocimiento + rapidez', 80, 700);
+      ctx.fillStyle = '#a5f3fc'; ctx.fillText(`Edición ${reto.id}`, 80, 810); ctx.fillText('¿Puedes superarme?', 80, 885); ctx.fillText('futurocientifico.es/reto-nova', 80, 970);
+      const a = document.createElement('a'); a.download = `reto-nova-${reto.id}.png`; a.href = c.toDataURL('image/png'); document.body.append(a); a.click(); a.remove();
     });
     window.addEventListener('pagehide', limpiarReloj);
     document.addEventListener('visibilitychange', () => { if (!document.hidden && !cerrado && !practica) actualizarTiempo(); });

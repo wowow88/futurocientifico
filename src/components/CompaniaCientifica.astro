@@ -1,0 +1,25 @@
+---
+import PersonajeCiencia from './PersonajeCiencia.astro';
+const { ruta = '' } = Astro.props;
+const esInicio = ruta === '';
+const indice = ruta.startsWith('/recursos') ? 2 : ruta.startsWith('/formacion') ? 3 : ruta.startsWith('/revistas') || ruta.startsWith('/articulos') ? 1 : ruta.startsWith('/preguntona') ? 4 : ruta.startsWith('/reto-nova') ? 0 : ruta.startsWith('/nova') ? 5 : 1;
+const mensajes = ruta.startsWith('/recursos') ? ['¡Manos a la ciencia!', 'Explora, prueba y encuentra tu próximo experimento.'] : ruta.startsWith('/formacion') ? ['Tu próxima gran idea empieza aquí.', 'Hay muchos caminos para acercarte a la ciencia.'] : ruta.startsWith('/revistas') || ruta.startsWith('/articulos') ? ['¡Hay descubrimientos en marcha!', 'Curiosidad encendida. Vamos a las fuentes.'] : ruta.startsWith('/preguntona') ? ['Las buenas preguntas dan mucha vida.', 'Atrévete a preguntar lo que todo el mundo da por hecho.'] : ruta.startsWith('/reto-nova') ? ['¡Neuronas a la pista!', 'NOVA y compañía te esperan. Tú pones la curiosidad.'] : ruta.startsWith('/nova') ? ['Ciencia con mucho carácter.', 'NOVA te trae historias para mirar el mundo con otros ojos.'] : ['La curiosidad tiene buena compañía.', 'Ciencia para descubrir, aprender y compartir.'];
+---
+{esInicio ? (
+<section class="pandilla-inicio" aria-labelledby="pandilla-titulo">
+  <div><p class="etiqueta">LA CURIOSIDAD NO VA SOLA ✨</p><h2 id="pandilla-titulo">¡Menuda pandilla de ideas!</h2><p>NOVA y un equipo de personajes con mucha ciencia te acompañan. Elige un tema, descubre algo y ponte a prueba.</p><a href="/reto-nova">🧠 ¡Acepto el reto! →</a></div>
+  <div class="pandilla" aria-label="Personajes de la ciencia"><img src="/nova.webp" alt="NOVA" width="110" height="140" loading="lazy" />{[0,1,2,3,4,5].map(i => <PersonajeCiencia indice={i} />)}</div>
+</section>
+) : (
+<aside class="compania-cientifica" aria-label="La ciencia tiene buena compañía">
+  <PersonajeCiencia {indice} />
+  <div><p class="etiqueta">CIENCIA CON PERSONALIDAD ✨</p><p class="mensaje">{mensajes[0]}</p><p class="detalle">{mensajes[1]}</p></div>
+  <img src="/nova.webp" alt="" aria-hidden="true" width="80" height="100" loading="lazy" class="nova-compania" />
+</aside>
+)}
+<style>
+.compania-cientifica {display:flex;align-items:center;gap:1.2rem;background:linear-gradient(115deg,#f5f3ff,#ecfeff 75%,#fef3c7);border:2px solid #ddd6fe;border-radius:1.6rem;padding:1rem 1.4rem;margin:0 auto 2rem;max-width:64rem;box-shadow:0 5px 0 #ede9fe;}
+.etiqueta{font-size:.7rem;letter-spacing:.1em;font-weight:800;color:#6d28d9}.mensaje{font-weight:800;font-size:clamp(1.2rem,3vw,1.8rem);line-height:1.2;color:#172554;margin:.4rem 0}.detalle{font-size:.95rem;color:#475569}.nova-compania{margin-left:auto;max-height:7rem;object-fit:contain;}
+.pandilla-inicio{max-width:64rem;margin:0 auto 2rem;border-radius:2rem;padding:1.5rem 2rem;background:linear-gradient(130deg,#ede9fe,#ecfeff 60%,#fef3c7);border:2px solid #ddd6fe;box-shadow:0 6px 0 #ddd6fe}.pandilla-inicio h2{color:#172554;font-size:clamp(1.7rem,4vw,2.6rem);font-weight:900;margin:.4rem 0}.pandilla-inicio p:not(.etiqueta){max-width:42rem;color:#475569}.pandilla-inicio a{display:inline-block;margin-top:1rem;background:#6d28d9;color:white;font-weight:800;border-radius:3rem;padding:.8rem 1.3rem}.pandilla{display:flex;align-items:end;justify-content:center;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}.pandilla img{object-fit:contain;max-height:9rem;width:6rem;}.pandilla :global(.personaje-ciencia){width:clamp(3.5rem,9vw,6.7rem)}
+@media(max-width:600px){.compania-cientifica{padding:.8rem;gap:.8rem}.compania-cientifica :global(.personaje-ciencia){width:4.5rem}.nova-compania{display:none}.detalle{font-size:.85rem}.pandilla-inicio{padding:1.2rem}.pandilla{gap:.4rem}}
+</style>
