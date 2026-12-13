@@ -103,3 +103,21 @@ El juego puntúa hasta 700 por acertar y 300 por tiempo restante. El modo práct
 no tiene cronómetro ni bonus. Los récords son locales por edición y modo; no existe
 clasificación pública. El código y las respuestas son públicos: no es un sistema
 para evaluaciones oficiales ni competiciones con premios.
+
+## Misiones NOVA y avatar común
+
+`/misiones-nova` reúne recorridos de lectura, actividad y minirreto de tres
+preguntas. Los datos están en `src/data/misiones-nova.json`. La insignia requiere
+los tres pasos: lectura y actividad autodeclaradas y tres aciertos. El progreso
+se guarda solo en localStorage, por misión y versión; no acredita formación ni
+se sincroniza entre dispositivos. Incrementar `version` al cambiar una misión
+que requiera reiniciar su progreso. Las preguntas iniciales proceden del banco
+NOVA publicado, con la misma explicación y fuente.
+
+`AvatarNova.astro` es el componente único para NOVA: proporción 2:3, borde curvo,
+sombra y fondo compartidos con los personajes científicos. El icono de marca en
+la cabecera sigue siendo FuturoCientífico. La tarjeta PNG del reto aplica el mismo
+marco mediante recorte de canvas. No utilizar imágenes de NOVA sueltas en nuevas
+páginas; reutilizar el componente.
+
+Comprobar también `node --test tests/misiones-nova.test.mjs` antes de publicar.

@@ -1,4 +1,6 @@
 ---
+import InvitacionMisiones from '../components/InvitacionMisiones.astro';
+import AvatarNova from '../components/AvatarNova.astro';
 import CompaniaCientifica from '../components/CompaniaCientifica.astro';
 import InvitacionReto from '../components/InvitacionReto.astro';
 import Layout from '../layouts/Layout.astro';
@@ -77,6 +79,7 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
   </section>
 
   <InvitacionReto />
+  <InvitacionMisiones />
 
   <ExplorarTemas />
 
@@ -179,13 +182,7 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
           <div class="relative">
             <div class="absolute inset-0 bg-cyan-200 blur-3xl opacity-30 rounded-full"></div>
 
-            <img
-              src="/nova.webp?v=2"
-              alt="Nova, avatar científico de FuturoCientífico"
-              class="relative w-64 sm:w-72 md:w-96 object-contain drop-shadow-xl rounded-3xl"
-              loading="lazy"
-              decoding="async"
-            />
+            <AvatarNova grande alt="NOVA, avatar científico de FuturoCientífico" />
           </div>
         </div>
 

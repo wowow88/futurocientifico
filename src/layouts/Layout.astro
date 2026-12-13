@@ -1,4 +1,5 @@
 ---
+import AvatarNova from '../components/AvatarNova.astro';
 import CompaniaCientifica from "../components/CompaniaCientifica.astro";
 import PersonajeCiencia from "../components/PersonajeCiencia.astro";
 import InlineSearch from "../components/InlineSearch.astro";
@@ -126,6 +127,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
 
     <footer class="bg-gray-100 text-base text-gray-700 px-4 py-12 mt-12" role="contentinfo">
       <div class="max-w-7xl mx-auto mb-8 flex flex-wrap items-center justify-center gap-3" aria-label="Nuestra pandilla científica">
+        <AvatarNova pequeno />
         {[0,1,2,3,4,5].map(indice => <PersonajeCiencia {indice} pequeno />)}
         <p class="text-sm text-violet-900">¡Que no se te apague la curiosidad! <span class="block text-xs text-gray-600">Caricaturas artísticas de personajes históricos.</span></p>
       </div>
@@ -150,6 +152,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
             <li><a href="/preguntona" class="hover:underline">La Preguntona</a></li>
             <li><a href="/nova" class="hover:underline">NOVA</a></li>
             <li><a href="/reto-nova" class="hover:underline">Reto NOVA</a></li>
+            <li><a href="/misiones-nova" class="hover:underline">Misiones NOVA</a></li>
             <li><a href="/quienes-somos" class="hover:underline">Sobre FuturoCientífico</a></li>
             <li><a href="/contacto" class="hover:underline">Contacto</a></li>
             <li><a href="/legal/colabora" class="hover:underline">Colabora</a></li>

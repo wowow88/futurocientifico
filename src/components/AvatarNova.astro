@@ -1,0 +1,13 @@
+---
+const { pequeno = false, grande = false, alt = 'NOVA', decorativo = false, class: clase = '' } = Astro.props;
+---
+<span class:list={['avatar-nova', { pequeno, grande }, clase]} aria-hidden={decorativo ? 'true' : undefined}>
+  <img src="/nova.webp" alt={decorativo ? '' : alt} width="128" height="192" loading="lazy" decoding="async" />
+</span>
+<style is:global>
+.avatar-nova{display:inline-block;flex-shrink:0;width:clamp(5rem,12vw,8rem);aspect-ratio:2/3;overflow:hidden;border-radius:1.5rem;border:2px solid #fff;box-shadow:0 6px 0 #ddd6fe;background:#f4f0ff;vertical-align:middle;}
+.avatar-nova img{display:block;width:100%;height:100%;object-fit:contain;}
+.avatar-nova.pequeno{width:2.5rem;border-radius:.8rem;box-shadow:0 3px 0 #ddd6fe;}
+.avatar-nova.grande{width:clamp(10rem,23vw,16rem);}
+@media(prefers-reduced-motion:no-preference){.avatar-nova{transition:transform .2s ease}.avatar-nova:hover{transform:rotate(3deg) translateY(-3px)}}
+</style>

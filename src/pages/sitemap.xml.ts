@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { misiones } from '../lib/misiones';
 import { retos } from '../lib/retos-nova';
 
 export async function GET() {
@@ -16,6 +17,8 @@ export async function GET() {
     'preguntona',
     'temas',
     'reto-nova',
+    'misiones-nova',
+    ...misiones.map(m => 'misiones-nova/' + m.id),
     ...retos.map(reto => 'reto-nova/' + reto.id),
     'quienes-somos',
   ];

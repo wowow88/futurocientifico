@@ -1,4 +1,6 @@
 ---
+import InvitacionMisiones from '../../components/InvitacionMisiones.astro';
+import AvatarNova from '../../components/AvatarNova.astro';
 import InvitacionReto from '../../components/InvitacionReto.astro';
 import Layout from "../../layouts/Layout.astro";
 import Seo from "../../components/Seo.astro";
@@ -248,14 +250,7 @@ const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
         </div>
 
         <div class="relative group overflow-hidden rounded-3xl border border-cyan-500/20 shadow-2xl bg-black aspect-video">
-          <img
-            src="/nova.webp"
-            alt="Nova, universo visual de FuturoCientífico"
-            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            loading="eager"
-            decoding="async"
-            fetchpriority="high"
-          />
+          <div class="absolute inset-0 flex items-center justify-center"><AvatarNova alt="NOVA, universo visual de FuturoCientífico" /></div>
 
           <div class="absolute inset-0 bg-black/20 group-hover:bg-black/35 transition"></div>
 
@@ -317,6 +312,9 @@ const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
         <article data-pieza-nova data-titulo={item.titulo} data-tema={item.categoria} data-formatos={formatos}
           class="group overflow-hidden rounded-3xl bg-slate-950 border border-cyan-500/10 shadow-xl hover:shadow-cyan-500/20 transition">
           <div class="relative overflow-hidden bg-black">
+            {item.imagen === '/nova.webp' ? (
+              <div class="flex aspect-[4/5] items-center justify-center"><AvatarNova grande alt={item.titulo} /></div>
+            ) : (
             <img
               src={item.imagen}
               alt={item.titulo}
@@ -324,6 +322,7 @@ const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
               loading="lazy"
               decoding="async"
             />
+            )}
 
             <div class="absolute inset-0 bg-black/10 group-hover:bg-black/35 transition"></div>
 
@@ -517,4 +516,5 @@ const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
     });
   </script>
   <InvitacionReto />
+  <InvitacionMisiones />
 </Layout>
