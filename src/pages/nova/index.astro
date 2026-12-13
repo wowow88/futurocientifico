@@ -1,4 +1,5 @@
 ---
+import { miniatura } from '../../lib/miniaturas.mjs';
 import InvitacionMisiones from '../../components/InvitacionMisiones.astro';
 import AvatarNova from '../../components/AvatarNova.astro';
 import InvitacionReto from '../../components/InvitacionReto.astro';
@@ -315,7 +316,8 @@ const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
               <div class="flex aspect-[4/5] items-center justify-center"><AvatarNova grande alt={item.titulo} /></div>
             ) : (
             <img
-              src={item.imagen}
+              src={miniatura(item.imagen)}
+              width="480" height="600"
               alt={item.titulo}
               class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"

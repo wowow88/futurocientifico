@@ -59,7 +59,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       class="fixed inset-0 w-full h-full object-cover z-[-1] opacity-30 pointer-events-none select-none"
     />
 
-    <a href="#contenido" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-blue-900 text-white px-3 py-1 rounded">
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:z-[60] focus:absolute focus:top-2 focus:left-2 bg-blue-900 text-white px-3 py-1 rounded">
       Saltar al contenido
     </a>
 
@@ -98,7 +98,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       </div>
     </header>
 
-    <main id="contenido" class="max-w-7xl mx-auto px-4 py-8 min-h-[60vh] flex flex-col md:flex-row gap-4" role="main">
+    <main id="contenido" tabindex="-1" class="max-w-7xl mx-auto px-4 py-8 min-h-[60vh] flex flex-col md:flex-row gap-4" role="main">
       {!disableAds && (
         <aside class="w-full md:w-1/6">
           <AdsenseBanner adSlot="6134548917" />
@@ -177,6 +177,14 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
         const toggle = document.getElementById('menu-toggle');
         const menu = document.getElementById('mobile-menu');
 
+        document.addEventListener('keydown', evento => {
+          if (evento.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') {
+            menu?.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.focus();
+          }
+        });
+
         toggle?.addEventListener('click', () => {
           const cerrado = menu?.classList.toggle('hidden');
           toggle.setAttribute('aria-expanded', String(cerrado === false));
@@ -200,3 +208,13 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
     </script>
   </body>
 </html>
+
+<style>
+  footer ul a, footer ul button {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding-block: 6px;
+  }
+</style>

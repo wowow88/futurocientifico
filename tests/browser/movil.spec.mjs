@@ -69,3 +69,16 @@ test('rechazar la analítica no añade Google Analytics y la elección persiste'
   expect(await page.locator('script[src*="googletagmanager.com"]').count()).toBe(0);
   expect(await page.evaluate(() => localStorage.getItem('fc-analitica'))).toBe('no');
 });
+
+test('el teclado alcanza el contenido y Escape cierra la navegación móvil', async ({ page }) => {
+  await page.goto('/');
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('link', { name: 'Saltar al contenido', exact: true })).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#contenido')).toBeFocused();
+  const toggle = page.getByRole('button', { name: 'Menú', exact: true });
+  await toggle.click();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#mobile-menu')).toBeHidden();
+  await expect(toggle).toBeFocused();
+});
