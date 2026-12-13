@@ -145,6 +145,10 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
             <li><a href="/apoya" class="hover:underline">Apóyanos</a></li>
             <li><a href="/legal/aviso-legal" class="hover:underline">Aviso legal</a></li>
             {!disableTracking && <li><button type="button" id="abrir-analitica" class="hover:underline">Preferencias de analítica</button></li>}
+            {!disableTracking && <li>
+              <button type="button" id="abrir-publicidad" class="hover:underline" aria-describedby="estado-publicidad">Privacidad y publicidad</button>
+              <p id="estado-publicidad" role="status" aria-atomic="true" class="max-w-xs text-sm text-gray-700"></p>
+            </li>}
           </ul>
         </div>
 
@@ -205,6 +209,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
     )}
     <script>
       import '../scripts/analitica';
+      import '../scripts/privacidad-publicidad';
     </script>
   </body>
 </html>
