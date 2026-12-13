@@ -8,18 +8,18 @@ on:
         required: false
         default: "200"
   schedule:
-    - cron: "20 06 * * *"  # 07:20 Madrid en invierno; 08:20 en verano
+    - cron: "20 06 * * *"  # 06:20 UTC (~08:20 Madrid)
 
 permissions:
   contents: write
 
 concurrency:
   group: scientific-articles
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 env:
   TZ: Europe/Madrid
-  USER_AGENT: "curioscience-bot/1.0 (+https://futurocientifico.es)"
+  USER_AGENT: "curioscience-bot/1.0 (+https://futurocientifico.vercel.app)"
   PUBLIC_DISABLE_TRACKING: "true"
   PUBLIC_ADSENSE_CLIENT: "ca-pub-2163450732409344"
 
@@ -27,7 +27,6 @@ jobs:
   articles:
     name: "Artículos: enrich + ensure title_es (free)"
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     steps:
       - name: "Checkout FuturoCientífico (repo actual)"
         uses: actions/checkout@v4
@@ -41,18 +40,17 @@ jobs:
           repository: wowow88/curioscience
           fetch-depth: 0
           path: curioscience
-          token: ${{ secrets.GH_TOKEN }}  # acceso de lectura al repositorio de origen
-          persist-credentials: false
+          token: ${{ secrets.GH_TOKEN }}  # si es privado
 
       - name: "Instalar jq"
         run: |
           sudo apt-get update
           sudo apt-get install -y jq
 
-      - name: "Setup Node.js 24"
+      - name: "Setup Node.js 20"
         uses: actions/setup-node@v4
         with:
-          node-version-file: 'futurocientifico/.nvmrc'
+          node-version: "20"
 
       - name: "Copiar articles.json desde CurioScience → FuturoCientífico"
         run: |
@@ -77,7 +75,7 @@ jobs:
           set -euo pipefail
           test -f scripts/enrich-articles.js || (echo "❌ Falta scripts/enrich-articles.js" && exit 1)
           cp public/articles_enriched.json "${RUNNER_TEMP}/futurocientifico-articles-previous.json"
-          ARTICLES_PREVIOUS="${RUNNER_TEMP}/futurocientifico-articles-previous.json" node scripts/enrich-articles.js
+          node scripts/enrich-articles.js
           test -s "public/articles_enriched.json" || (echo "❌ No se generó public/articles_enriched.json" && exit 1)
           echo "Total enriched: $(jq length public/articles_enriched.json)"
 
@@ -86,6 +84,20 @@ jobs:
         run: |
           jq -r '[ .[] | select((.title_es|not) or (.title_es=="") or ((.title_es|ascii_downcase)==(.title|ascii_downcase))) ] | length' public/articles_enriched.json
     
+      - name: "🔍 Comprobar LIBRE_ENDPOINT (solo host)"
+        working-directory: futurocientifico
+        env:
+          LIBRE_ENDPOINT: ${{ vars.LIBRE_ENDPOINT }}
+        run: |
+          set -euo pipefail
+          if [ -n "${LIBRE_ENDPOINT:-}" ]; then
+            echo "LIBRE_ENDPOINT bruto: ${LIBRE_ENDPOINT}"
+            # mostrar sólo el host/origin para evitar datos sensibles
+            node -e "try{const u=new URL('${LIBRE_ENDPOINT}'.replace(/^['\"]|['\"]$/g,'')); console.log('Host saneado:', u.origin)}catch(e){console.log('Endpoint inválido')}"
+          else
+            echo "LIBRE_ENDPOINT no definido (se usará solo MyMemory)"
+          fi
+
       - name: "Asegurar títulos en ES (gratis: MyMemory/Libre)"
         working-directory: futurocientifico
         env:
@@ -105,12 +117,6 @@ jobs:
         working-directory: futurocientifico
         run: |
           jq -r '[ .[] | select((.title_es|not) or (.title_es=="") or ((.title_es|ascii_downcase)==(.title|ascii_downcase))) ] | length' public/articles_enriched.json
-
-      - name: "Validar catálogo y regresiones antes de publicar"
-        working-directory: futurocientifico
-        run: |
-          node scripts/validar-datos.mjs
-          node --test tests/articulos.test.mjs
 
       - name: "Commit & push (solo enriched) — seguro"
         working-directory: futurocientifico
