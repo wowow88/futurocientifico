@@ -13,3 +13,4 @@ astro.config.mjs.LCK
 pnpm-lock.yaml
 test-results/
 playwright-report/
+public/miniaturas/
