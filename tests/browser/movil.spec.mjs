@@ -33,7 +33,7 @@ test('el menú móvil abre, cierra y permite navegar', async ({ page }) => {
 
 test('el buscador de artículos filtra y carga más sin perder los filtros', async ({ page }) => {
   await page.goto('/revistas');
-  await page.locator('[name="tema"]').fill('Mars');
+  await page.locator('#filtros-articulos [name="tema"]').fill('Mars');
   await page.locator('#filtros-articulos').getByRole('button', { name: 'Buscar', exact: true }).click();
   await expect(page.locator('#estado-articulos')).toContainText('Mostrando');
   expect(await page.locator('#articles-block article').count()).toBeGreaterThan(0);
