@@ -1,16 +1,16 @@
 ---
+import AdsenseBanner from '../../../components/AdsenseBanner.astro';
 import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
 <Layout>
-  <Seo
-    slot="head"
+  <Seo canonical="https://futurocientifico.es/formacion/certificados" slot="head"
     title="Formación · Certificados de Profesionalidad Científica | FuturoCientífico"
     description="Todo sobre los certificados científicos: requisitos, salidas, centros, ventajas y más. Información accesible para jóvenes y familias."
-    canonical="https://futurocientifico.es/formacion/certificados"
     ogImage="/avatar-cientifico.webp"
   />
+
 
   <section class="mt-8 px-4 max-w-3xl mx-auto">
     <h1 class="text-3xl font-bold text-pink-800 mb-4">Certificados de Profesionalidad Científica</h1>
@@ -369,28 +369,5 @@ import Seo from '../../../components/Seo.astro';
     </div>
   </section>
 
- <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        setTimeout(() => {
-          window.adsbygoogle.push({});
-        }, 1000);
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            setTimeout(() => {
-              window.adsbygoogle.push({});
-            }, 1000);
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
+ <AdsenseBanner adSlot="6134548917" />
 </Layout>

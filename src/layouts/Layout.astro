@@ -1,4 +1,5 @@
 ---
+import AdsenseBanner from '../components/AdsenseBanner.astro';
 import AvatarNova from '../components/AvatarNova.astro';
 import CompaniaCientifica from "../components/CompaniaCientifica.astro";
 import PersonajeCiencia from "../components/PersonajeCiencia.astro";
@@ -26,11 +27,6 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       </>
     )}
 
-    <style>
-      #splash { position: fixed; inset: 0; background: white; display: flex; justify-content: center; align-items: center; z-index: 1000; }
-      #splash img { width: 120px; animation: bounce 1s infinite; }
-      @keyframes bounce { 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(-10px);} }
-    </style>
 
     {!disableAds && (
       <>
@@ -43,19 +39,16 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
     <link rel="apple-touch-icon" href="/icons/icon-192.png" />
 
     {!disableTracking && (
-      <script>
-        {`
-          if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-              navigator.serviceWorker.register('/sw.js');
-            });
-          }
-        `}
+      <script is:inline>
+        if ('serviceWorker' in navigator) {
+          const activarModoOffline = () => navigator.serviceWorker
+            .register('/sw.js', { updateViaCache: 'none' })
+            .catch(error => console.warn('No se pudo activar el modo sin conexión.', error));
+          if (document.readyState === 'complete') activarModoOffline();
+          else window.addEventListener('load', activarModoOffline, { once: true });
+        }
       </script>
     )}
-
-    <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" defer></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
   </head>
 
   <body class="bg-[url('/fondo.webp')] text-[#111111] pb-20 md:pb-0">
@@ -108,14 +101,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
     <main id="contenido" class="max-w-7xl mx-auto px-4 py-8 min-h-[60vh] flex flex-col md:flex-row gap-4" role="main">
       {!disableAds && (
         <aside class="w-full md:w-1/6">
-          <ins
-            class="adsbygoogle"
-            style="display:block"
-            data-ad-client="ca-pub-2163450732409344"
-            data-ad-slot="6134548917"
-            data-ad-format="auto"
-            data-full-width-responsive="true"
-          ></ins>
+          <AdsenseBanner adSlot="6134548917" />
         </aside>
       )}
 

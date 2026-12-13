@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="¿Por qué los metales brillan? | La Preguntona"
-  description="Los metales brillan por algo más que apariencia. Descubre la razón física que los hace relucir cuando les da la luz."
-  site="https://futurocientifico.es/preguntona"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/curiosidades/pregunta-6" slot="head"
+  title="¿Por qué los metales brillan? | La Preguntona"
+  description="Los metales brillan por algo más que apariencia. Descubre la razón física que los hace relucir cuando les da la luz."
+/>
   <!-- Intro y título -->
   <section class="bg-yellow-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h1 class="text-3xl font-bold text-yellow-900">✨ ¿Por qué los metales brillan?</h1>
@@ -64,14 +65,6 @@ import Seo from '../../../../components/Seo.astro';
 
   <!-- Adsense -->
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

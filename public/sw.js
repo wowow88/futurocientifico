@@ -6,7 +6,7 @@
  * - JSON & static assets: stale-while-revalidate
  */
 
-const CACHE_VERSION = "v4-2026-12-11";
+const CACHE_VERSION = "v5-2026-12-13";
 const STATIC_CACHE = `fc-static-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `fc-runtime-${CACHE_VERSION}`;
 
@@ -61,7 +61,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const req = event.request;
 
-  if (req.method !== "GET") return;
+  if (req.method !== "GET" || req.headers.has("range") || req.destination === "video") return;
 
   const url = new URL(req.url);
 
@@ -82,7 +82,7 @@ self.addEventListener("fetch", (event) => {
     pathname === "/articles_enriched.json" ||
     pathname === "/articles.json"
   ) {
-    event.respondWith(staleWhileRevalidate(req));
+    event.respondWith(staleWhileRevalidate(req, event));
     return;
   }
 
@@ -94,7 +94,7 @@ self.addEventListener("fetch", (event) => {
     );
 
   if (isStatic) {
-    event.respondWith(staleWhileRevalidate(req));
+    event.respondWith(staleWhileRevalidate(req, event));
     return;
   }
 
@@ -124,7 +124,7 @@ async function networkFirst(request) {
   }
 }
 
-async function staleWhileRevalidate(request) {
+async function staleWhileRevalidate(request, event) {
   const cache = await caches.open(RUNTIME_CACHE);
   const cached = await cache.match(request);
 
@@ -137,6 +137,9 @@ async function staleWhileRevalidate(request) {
       return null;
     }
   })();
+
+  // Keep the worker alive until the background cache update completes.
+  event.waitUntil(fetchPromise);
 
   // Devuelve cache inmediatamente si existe; si no, espera a red.
   return cached || (await fetchPromise) || fetch(request);

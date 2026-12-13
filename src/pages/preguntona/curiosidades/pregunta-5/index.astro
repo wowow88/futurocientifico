@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="¿Por qué no sentimos la rotación de la Tierra? | La Preguntona"
-  description="La Tierra gira rapidísimo, pero no lo notamos. Descubre por qué no sentimos su movimiento aunque vayamos a 1600 km/h."
-  site="https://futurocientifico.es/preguntona"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/curiosidades/pregunta-5" slot="head"
+  title="¿Por qué no sentimos la rotación de la Tierra? | La Preguntona"
+  description="La Tierra gira rapidísimo, pero no lo notamos. Descubre por qué no sentimos su movimiento aunque vayamos a 1600 km/h."
+/>
   <!-- Intro y título -->
   <section class="bg-green-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h1 class="text-3xl font-bold text-green-900">🌍 ¿Por qué no sentimos la rotación de la Tierra?</h1>
@@ -64,14 +65,6 @@ import Seo from '../../../../components/Seo.astro';
 
   <!-- Adsense -->
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

@@ -1,6 +1,7 @@
 // scripts/ensure-title-es-free.mjs
 
 import fs from 'fs';
+import { identidadArticulo } from '../src/lib/identidad-articulos.mjs';
 import path from 'path';
 
 // === CONFIG ===
@@ -63,6 +64,7 @@ function isBadTranslation(text = '') {
   if (t.includes('server error')) return true;
   if (t.includes('try again later')) return true;
   if (t.includes('too many requests')) return true;
+  if (/mymemory|quota|limit exceeded|invalid language|query length|maximum allowed|request limit/i.test(t)) return true;
 
   if (t.includes('<a') || t.includes('href=')) return true;
 
@@ -114,6 +116,7 @@ const EN_SOURCES = new Set([
 ]);
 
 function isProbablyEnglish(text, source) {
+  if (['IAC', 'CNIC', 'CNIO', 'ISCIII', 'Newton (Derivada)'].includes((source || '').trim())) return false;
   if (EN_SOURCES.has((source || '').trim())) return true;
 
   const t = ` ${text.toLowerCase()} `;
@@ -126,7 +129,7 @@ function isProbablyEnglish(text, source) {
 function needsTranslation(item) {
   const t  = cleanText(item.title || '');
   const te = cleanText(item.title_es || '');
-  if (!t) return false;
+  if (!t || !isProbablyEnglish(t, item.source)) return false;
   if (!te) return true;
   return norm(te) === norm(t);
 }
@@ -157,6 +160,7 @@ async function translateWithMyMemory(text) {
     if (!res.ok) return { ok:false, text:'', same:false };
 
     const data = await res.json().catch(() => ({}));
+    if (Number(data?.responseStatus) !== 200 || data?.quotaFinished) return { ok:false, text:'', same:false };
     const out = cleanText(data?.responseData?.translatedText || '');
 
     return { ok: !!out, text: out, same: norm(out) === norm(text) };
@@ -199,7 +203,7 @@ if (PREVIOUS_PATH) {
   const previous = JSON.parse(fs.readFileSync(PREVIOUS_PATH, 'utf8'));
   for (const item of previous) {
     if (item.url && !needsTranslation(item) && !isBadTranslation(item.title_es)) {
-      previousByUrl.set(item.url, item);
+      previousByUrl.set(identidadArticulo(item), item);
     }
   }
 }
@@ -219,7 +223,7 @@ for (const it of items) {
     out.push(item); continue;
   }
 
-  const previous = previousByUrl.get(item.url);
+  const previous = previousByUrl.get(identidadArticulo(item));
   if (previous && norm(cleanText(previous.title)) === norm(item.title)) {
     item.title_es = cleanText(previous.title_es);
     reused++;
@@ -270,9 +274,10 @@ for (const it of items) {
 console.log(`traducidos=${translated}, intentos=${tried}, fallback=${unchanged}, reutilizados=${reused}`);
 
 if (attemptedEnglish && translated === 0) {
-  console.error('Ningún título se tradujo. Se conserva el JSON publicado.');
-  process.exit(1);
+  console.warn('::warning::Traductor no disponible o sin cuota: se conservan las traducciones anteriores y los títulos originales pendientes.');
 }
+
+console.log('Pendientes de traducción:', out.filter(needsTranslation).length);
 
 // === GUARDADO ===
 fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });

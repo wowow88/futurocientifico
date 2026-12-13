@@ -23,35 +23,35 @@ const contenidosNova: ContenidoNova[] = [
     titulo: "El agujero que empezamos a cerrar",
     categoria: "Medio ambiente",
     imagen: "/nova/infografias/agujero-capa-ozono.webp",
-    infografia: "/nova/infografias/agujero-capa-ozono-nova.mp4",
+    infografia: "/nova/videos/agujero-capa-ozono-nova.mp4",
     video: "/nova/videos/agujero-capa-ozono-nova.mp4",
   },
   {
     titulo: "El corazón contra el cáncer",
     categoria: "Salud",
     imagen: "/nova/infografias/corazon-contra-cancer.webp",
-    infografia: "/nova/infografias/corazon-contra-cancer-nova.mp4",
+    infografia: "/nova/videos/corazon-contra-cancer-nova.mp4",
     video: "/nova/videos/corazon-contra-cancer-nova.mp4",
   },
   {
     titulo: "El calor del T. rex",
     categoria: "Paleontología",
     imagen: "/nova/infografias/calor-t-rex.webp",
-    infografia: "/nova/infografias/calor-t-rex.mp4",
+    infografia: "/nova/videos/calor-t-rex.mp4",
     video: "/nova/videos/calor-t-rex-nova.mp4",
   },
   {
     titulo: "El rostro de hace 315.000 años",
     categoria: "Paleoantropología",
     imagen: "/nova/infografias/rostro-315000-anos.webp",
-    infografia: "/nova/infografias/rostro-315000-anos-nova.mp4",
+    infografia: "/nova/videos/rostro-315000-anos-nova.mp4",
     video: "/nova/videos/rostro-315000-anos-nova.mp4",
   },
   {
     titulo: "Un planeta orbita en sentido contrario al giro de su estrella",
     categoria: "Astronomía",
     imagen: "/nova/infografias/planeta-sentido-contrario.webp",
-    infografia: "/nova/infografias/planeta-sentido-contrario.mp4",
+    infografia: "/nova/videos/planeta-sentido-contrario.mp4",
     video: "/nova/videos/planeta-sentido-contrario-nova.mp4",
   },
 
@@ -84,7 +84,7 @@ const contenidosNova: ContenidoNova[] = [
     titulo: "Eclipse solar",
     categoria: "Astronomía",
     imagen: "/nova/infografias/eclipse-solar.webp",
-    infografia: "/nova/infografias/eclipse-solar.mp4",
+    infografia: "/nova/videos/eclipse-solar.mp4",
     video: "/nova/videos/eclipse-solar-nova.mp4",
   },
   {
@@ -109,22 +109,22 @@ const contenidosNova: ContenidoNova[] = [
     titulo: "La IA que descifró la vida",
     categoria: "IA y biología",
     imagen: "/nova/infografias/alphafold.webp",
-    infografia: "/nova/infografias/alphafold.mp4",
+    infografia: "/nova/videos/alphafold.mp4",
     video: "/nova/videos/alphafold_nova.mp4",
   },
   {
     titulo: "¿La luz azul realmente roba el sueño?",
     categoria: "Neurociencia",
     imagen: "/nova/infografias/luz-azul.webp",
-    infografia: "/nova/infografias/luz-azul.mp4",
-    video: "/nova/infografias/luz-azul.mp4",
+    infografia: "/nova/videos/luz-azul.mp4",
+    video: "/nova/videos/luz-azul.mp4",
   },
   {
     titulo: "¿Por qué hay tantas alergias ahora?",
     categoria: "Salud",
     imagen: "/nova/infografias/alergias.webp",
-    infografia: "/nova/infografias/alergias.mp4",
-    video: "/nova/infografias/alergias.mp4",
+    infografia: "/nova/videos/alergias.mp4",
+    video: "/nova/videos/alergias.mp4",
   },
   {
     titulo: "Artemis II: humanos rumbo a la Luna otra vez",
@@ -203,17 +203,16 @@ const esVideo = (url: string) => /\.(mp4|webm|mov)(?:[?#]|$)/i.test(url);
 ---
 
 <Layout>
-  <Seo
-    slot="head"
+  <Seo canonical="https://futurocientifico.es/nova" slot="head"
     title="Nova | FuturoCientífico"
     description="Nova es el universo visual de FuturoCientífico: vídeos, infografías y ciencia moderna explicada de forma clara, atractiva y accesible."
     site={SITE}
-    canonical="https://futurocientifico.es/nova"
     ogImage="/nova.webp"
     alternates={[
       { hreflang: "es", href: "https://futurocientifico.es/nova" },
     ]}
   />
+
 
   <section class="max-w-7xl mx-auto mb-16" aria-labelledby="nova-title">
     <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-950 via-blue-950 to-cyan-950 border border-cyan-500/20 shadow-2xl">

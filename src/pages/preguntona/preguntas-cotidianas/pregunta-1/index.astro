@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="¿Por qué lloramos cuando cortamos cebolla? | Preguntona"
-  description="Descubre la ciencia detrás de las lágrimas al cortar cebolla. Explicación clara, ejemplos y video recomendado para aprender más."
-  site="https://futurocientifico.es/preguntona"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/preguntas-cotidianas/pregunta-1" slot="head"
+  title="¿Por qué lloramos cuando cortamos cebolla? | Preguntona"
+  description="Descubre la ciencia detrás de las lágrimas al cortar cebolla. Explicación clara, ejemplos y video recomendado para aprender más."
+/>
   <!-- Intro y título -->
   <section class="bg-yellow-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h1 class="text-3xl font-bold text-yellow-900">🧅 ¿Por qué lloramos cuando cortamos cebolla?</h1>
@@ -78,14 +79,6 @@ import Seo from '../../../../components/Seo.astro';
   </section>
 
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

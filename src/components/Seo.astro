@@ -4,7 +4,6 @@ type Alternate = { hreflang: string; href: string };
 const {
   title = "FuturoCientífico",
   description = "Divulgación científica para todas las edades.",
-  site,
   canonical,
   lang = "es",
   robots = "index,follow",
@@ -20,7 +19,8 @@ const {
   tags = [],
 } = Astro.props;
 
-const canonicalUrl = canonical ?? site ?? Astro.url.href;
+// Omit query parameters and keep canonical URLs on the production origin.
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, 'https://futurocientifico.es').href;
 const origin = new URL(canonicalUrl).origin;
 
 const defaultImage = "/avatar-cientifico.webp";

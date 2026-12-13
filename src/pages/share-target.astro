@@ -1,8 +1,10 @@
 ---
+import Seo from '../components/Seo.astro';
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
+  <Seo slot="head" title="Contenido compartido | FuturoCientífico" description="Información sobre contenido compartido." robots="noindex,follow" />
   <section class="max-w-2xl mx-auto px-4 py-10 text-center">
     <h1 class="text-2xl font-bold text-blue-900 mb-4">📤 Contenido recibido</h1>
     <p class="text-gray-700">Gracias por compartir contenido con FuturoCientífico. Si es relevante para la divulgación científica, lo revisaremos.</p>

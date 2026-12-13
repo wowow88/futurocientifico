@@ -1,14 +1,15 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
+
+<Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/curiosidades/pregunta-14" slot="head"
   title="¿Por qué se apagan las estrellas? | La Preguntona"
   description="Descubre el ciclo de vida de las estrellas, desde su nacimiento hasta convertirse en supernovas o agujeros negros."
-  site="https://futurocientifico.es/preguntona"
 />
-<Layout>
 <!-- Pregunta 14 -->
   <section class="bg-purple-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h2 class="text-3xl font-bold text-purple-900">⭐ ¿Por qué se apagan las estrellas?</h2>
@@ -41,14 +42,6 @@ import Seo from '../../../../components/Seo.astro';
     </a>
   </section>
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

@@ -3,13 +3,13 @@ import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="Seguridad | FuturoCientífico"
-  description="Cómo reportar vulnerabilidades o fallos técnicos en el sitio FuturoCientífico."
-  site="https://futurocientifico.es/legal/seguridad"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/legal/seguridad" slot="head"
+  title="Seguridad | FuturoCientífico"
+  description="Cómo reportar vulnerabilidades o fallos técnicos en el sitio FuturoCientífico."
+/>
   <article class="prose lg:prose-lg mx-auto px-4 py-10">
     <h1 class="text-3xl font-bold text-gray-800 mb-6">🔐 Seguridad y vulnerabilidades</h1>
     <p>Nos tomamos muy en serio la seguridad del sitio FuturoCientífico. Si has detectado una vulnerabilidad o un problema técnico, te agradecemos que lo reportes de forma responsable.</p>

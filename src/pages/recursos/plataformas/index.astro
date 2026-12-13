@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../components/AdsenseBanner.astro';
 import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="Plataformas educativas | FuturoCientífico"
-  description="Descubre las mejores plataformas online para aprender ciencia: Khan Academy, Coursera, UNED Abierta, edX y más. Recomendaciones por nivel educativo."
-  site="https://futurocientifico.es/recursos/plataformas"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/recursos/plataformas" slot="head"
+  title="Plataformas educativas | FuturoCientífico"
+  description="Descubre las mejores plataformas online para aprender ciencia: Khan Academy, Coursera, UNED Abierta, edX y más. Recomendaciones por nivel educativo."
+/>
   <section class="bg-gradient-to-r from-blue-50 to-white p-6 rounded-xl shadow-sm text-center mb-10">
     <h1 class="text-3xl font-bold text-blue-900">Plataformas educativas</h1>
     <p class="mt-2 text-blue-800 text-base max-w-2xl mx-auto">
@@ -247,24 +248,5 @@ import Seo from '../../../components/Seo.astro';
   </div>
 </section>
   <!-- Adsense -->
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        window.adsbygoogle.push({});
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            window.adsbygoogle.push({});
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
+  <AdsenseBanner adSlot="6134548917" />
 </Layout>

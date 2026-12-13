@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="¿Qué hace el bicarbonato en una receta? | La Preguntona"
-  description="Explicación científica sencilla sobre: ¿Qué hace el bicarbonato en una receta?"
-  site="https://futurocientifico.es/preguntona"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/preguntas-cotidianas/pregunta-10" slot="head"
+  title="¿Qué hace el bicarbonato en una receta? | La Preguntona"
+  description="Explicación científica sencilla sobre: ¿Qué hace el bicarbonato en una receta?"
+/>
   <!-- Intro y título -->
   <section class="bg-yellow-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h1 class="text-3xl font-bold text-yellow-900">🔍 ¿Qué hace el bicarbonato en una receta?</h1>
@@ -82,14 +83,6 @@ NaHCO₃ (bicarbonato) + ácido → CO₂ (gas) + agua + sal
   </section>
 
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

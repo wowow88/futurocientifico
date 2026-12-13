@@ -1,4 +1,5 @@
 ---
+import AdsenseBanner from '../components/AdsenseBanner.astro';
 import InvitacionMisiones from '../components/InvitacionMisiones.astro';
 import AvatarNova from '../components/AvatarNova.astro';
 import CompaniaCientifica from '../components/CompaniaCientifica.astro';
@@ -6,19 +7,18 @@ import InvitacionReto from '../components/InvitacionReto.astro';
 import Layout from '../layouts/Layout.astro';
 import ExplorarTemas from '../components/ExplorarTemas.astro';
 import Seo from "../components/Seo.astro";
-import articles from "../../public/articles_enriched.json";
+import { publicaciones } from '../lib/articulos';
 import { destacadoNova } from "../data/destacado-nova";
 import { fichasNova } from "../lib/fichas-nova";
 
 const SITE = import.meta.env.PUBLIC_SITE;
 
-const latestArticles = articles.slice(0, 3);
+const latestArticles = publicaciones.slice(0, 3);
 const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.ficha).slice(0, 3);
 ---
 
 <Layout>
-  <Seo
-    slot="head"
+  <Seo canonical="https://futurocientifico.es/" slot="head"
     title="Inicio | FuturoCientífico"
     description="Plataforma educativa y de divulgación científica gratuita, con contenidos diarios para todas las edades."
     site={SITE}
@@ -27,6 +27,7 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
       { hreflang: "es", href: "https://futurocientifico.es/" },
     ]}
   />
+
 
   <section class="mx-auto mb-8 max-w-5xl rounded-2xl border border-blue-100 bg-white px-6 py-6 shadow-sm md:px-10" aria-labelledby="presentacion">
     <h1 id="presentacion" class="font-serif text-3xl font-bold text-blue-950 md:text-4xl">FuturoCientífico</h1>
@@ -99,21 +100,21 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
           <div class="p-5 flex flex-col h-full">
             <div class="flex items-center gap-2 text-xs mb-3">
               <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full font-medium">
-                {article.source}
+                {article.fuente}
               </span>
 
               <span class="text-gray-500">
-                {article.date}
+                {article.fecha}
               </span>
             </div>
 
             <h3 class="text-lg font-bold text-blue-900 leading-snug mb-3 line-clamp-3">
-              {article.title_es || article.title}
+              {article.titulo}
             </h3>
 
             <div class="pt-5">
               <a
-                href={article.url}
+                href={article.enlace}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 text-blue-700 font-semibold hover:text-blue-900 transition"
@@ -233,27 +234,5 @@ const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.f
   </section>
 
   <!-- ADSENSE -->
-  <ins
-    class="adsbygoogle"
-    style="display:block"
-    data-ad-client="ca-pub-2163450732409344"
-    data-ad-slot="6134548917"
-    data-ad-format="auto"
-    data-full-width-responsive="true"
-  ></ins>
-
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        window.adsbygoogle.push({});
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            window.adsbygoogle.push({});
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
+  <AdsenseBanner adSlot="6134548917" />
 </Layout>

@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../components/AdsenseBanner.astro';
 import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="Aplicaciones Científicas | FuturoCientífico"
-  description="Explora apps educativas para aprender ciencia de forma interactiva: biología, química, astronomía y más, desde tu móvil o tablet."
-  site="https://futurocientifico.es/recursos/apps"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/recursos/apps" slot="head"
+  title="Aplicaciones Científicas | FuturoCientífico"
+  description="Explora apps educativas para aprender ciencia de forma interactiva: biología, química, astronomía y más, desde tu móvil o tablet."
+/>
   <section class="bg-gradient-to-r from-green-50 to-white p-6 rounded-xl shadow-sm text-center mb-8">
     <h1 class="text-3xl font-bold text-green-800">Aplicaciones Científicas</h1>
     <p class="mt-2 text-green-700 text-sm max-w-xl mx-auto">
@@ -267,26 +268,7 @@ import Seo from '../../../components/Seo.astro';
 
 
   <!-- Adsense -->
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        window.adsbygoogle.push({});
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            window.adsbygoogle.push({});
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
+  <AdsenseBanner adSlot="6134548917" />
 
   <section class="mt-12 bg-purple-50 py-6 rounded-xl shadow-sm">
     <div class="max-w-6xl mx-auto px-4">

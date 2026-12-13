@@ -1,16 +1,16 @@
 ---
+import AdsenseBanner from '../../components/AdsenseBanner.astro';
 import Layout from '../../layouts/Layout.astro';
 import Seo from '../../components/Seo.astro';
 ---
 
 <Layout>
-  <Seo
-    slot="head"
+  <Seo canonical="https://futurocientifico.es/apoya" slot="head"
     title="Apóyanos | FuturoCientífico"
     description="Descubre cómo puedes apoyar este proyecto educativo y gratuito a través de donaciones, difusión o colaboración en contenido."
-    canonical="https://futurocientifico.es/apoya"
     ogImage="/avatar-cientifico.webp"
   />
+
 
   <section class="bg-gradient-to-r from-pink-50 to-white p-6 rounded-xl shadow-sm text-center mb-8">
     <h1 class="text-3xl font-bold text-pink-800">Apóyanos</h1>
@@ -46,26 +46,7 @@ import Seo from '../../components/Seo.astro';
     </div>
   </section>
 <!-- BannerIndex -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-  if (typeof window !== "undefined") {
-    if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-      window.adsbygoogle.push({});
-    } else {
-      const interval = setInterval(() => {
-        if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-          window.adsbygoogle.push({});
-          clearInterval(interval);
-        }
-      }, 300);
-    }
-  }
-</script>
+<AdsenseBanner adSlot="6134548917" />
 <section class="mt-12 bg-purple-50 py-6 rounded-xl shadow-sm">
   <div class="max-w-7xl mx-auto px-4">
     <h2 class="text-xl font-bold text-purple-800 mb-4 text-center">Explora más contenido</h2>

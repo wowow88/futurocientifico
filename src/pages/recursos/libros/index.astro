@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../components/AdsenseBanner.astro';
 import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="Libros y Lecturas Científicas | FuturoCientífico"
-  description="Selección de libros, cuentos, novelas y ensayos científicos para fomentar el gusto por la ciencia desde todas las edades. Ideal para familias, docentes y jóvenes lectores."
-  site="https://futurocientifico.es/recursos/libros"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/recursos/libros" slot="head"
+  title="Libros y Lecturas Científicas | FuturoCientífico"
+  description="Selección de libros, cuentos, novelas y ensayos científicos para fomentar el gusto por la ciencia desde todas las edades. Ideal para familias, docentes y jóvenes lectores."
+/>
   <section class="bg-gradient-to-r from-emerald-50 to-white p-6 rounded-xl shadow-sm text-center mb-8">
     <h1 class="text-3xl font-bold text-emerald-800">Libros y Lecturas Científicas</h1>
     <p class="mt-2 text-emerald-700 text-sm max-w-xl mx-auto">
@@ -164,25 +165,6 @@ import Seo from '../../../components/Seo.astro';
 
 
   <!-- Adsense -->
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        window.adsbygoogle.push({});
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            window.adsbygoogle.push({});
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
+  <AdsenseBanner adSlot="6134548917" />
 </Layout>
 

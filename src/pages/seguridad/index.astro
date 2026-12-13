@@ -3,13 +3,12 @@ import Layout from '../../layouts/Layout.astro';
 import Seo from '../../components/Seo.astro';
 ---
 <Layout>
-<Seo
-  slot="head"
+  <Seo canonical="https://futurocientifico.es/seguridad" slot="head"
   title="Seguridad | FuturoCientífico"
   description="Cómo reportar vulnerabilidades, errores o problemas de seguridad en la plataforma FuturoCientífico."
-  canonical="https://futurocientifico.es/legal/seguridad"
   ogImage="/avatar-cientifico.webp"
 />
+
 
   <article class="prose lg:prose-lg mx-auto px-4 py-10">
     <h1 class="text-3xl font-bold text-gray-800 mb-6">🔐 Seguridad y vulnerabilidades</h1>

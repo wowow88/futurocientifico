@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="¿Los peces tienen memoria de 3 segundos? | Preguntona"
-  description="¿Tienen los peces una memoria tan corta como dicen? Descubre qué dice la ciencia sobre su inteligencia."
-  site="https://futurocientifico.es/preguntona/mitos/mito-9"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/mitos/mito-9" slot="head"
+  title="¿Los peces tienen memoria de 3 segundos? | Preguntona"
+  description="¿Tienen los peces una memoria tan corta como dicen? Descubre qué dice la ciencia sobre su inteligencia."
+/>
   <section class="bg-yellow-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h1 class="text-3xl font-bold text-yellow-900">🐟 ¿Los peces tienen memoria de 3 segundos?</h1>
     <p class="text-yellow-800 mt-2 max-w-2xl mx-auto text-sm">
@@ -60,27 +61,8 @@ import Seo from '../../../../components/Seo.astro';
   </section>
 
   <section class="my-8 px-4">
-    <!-- Adsense --> 
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-2163450732409344"
-         data-ad-slot="6134548917"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>
-      if (typeof window !== "undefined") {
-        if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-          window.adsbygoogle.push({});
-        } else {
-          const interval = setInterval(() => {
-            if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-              window.adsbygoogle.push({});
-              clearInterval(interval);
-            }
-          }, 300);
-        }
-      }
-    </script>
+    <!-- Adsense -->
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>
 
