@@ -63,7 +63,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       Saltar al contenido
     </a>
 
-    <header class="border-b sticky top-0 z-50 bg-gradient-to-r from-blue-50 via-white to-cyan-50" role="banner">
+    <header class="google-anno-skip border-b sticky top-0 z-50 bg-gradient-to-r from-blue-50 via-white to-cyan-50" role="banner">
       <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
         <a href="/" class="flex items-center space-x-2">
           <img src="/avatar-cientifico.webp" alt="" width="40" height="40" class="h-10 w-10 rounded-full object-cover" />
@@ -111,27 +111,27 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
       </div>
     </main>
 
-    <footer class="bg-gray-100 text-base text-gray-700 px-4 py-12 mt-12" role="contentinfo">
-      <div class="max-w-7xl mx-auto mb-8 flex flex-wrap items-center justify-center gap-3" aria-label="Nuestra pandilla científica">
+    <footer id="pie-web" class="google-anno-skip bg-gray-100 text-base text-gray-700 px-4 py-8 md:py-12 mt-12" role="contentinfo">
+      <div class="max-w-7xl mx-auto mb-8 flex flex-wrap items-center justify-center gap-2 md:gap-3" aria-label="Nuestra pandilla científica">
         <AvatarNova pequeno />
         {[0,1,2,3,4,5].map(indice => <PersonajeCiencia {indice} pequeno />)}
         <p class="text-sm text-violet-900">¡Que no se te apague la curiosidad! <span class="block text-xs text-gray-600">Caricaturas artísticas de personajes históricos.</span></p>
       </div>
-      <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-6">
-        <div class="col-span-1 col-start-1">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
+        <div data-footer-contacto class="min-w-0">
           <h3 class="font-semibold text-blue-900 mb-2">FuturoCientífico</h3>
           <p>Divulgación científica para todas las edades.</p>
           <p class="mt-2">
             Contacto:
-            <a href="mailto:futurocientifico2025@gmail.com" class="text-blue-900 hover:underline">
+            <a href="mailto:futurocientifico2025@gmail.com" class="block break-all text-blue-900 hover:underline">
               futurocientifico2025@gmail.com
             </a>
           </p>
         </div>
 
-        <div class="col-span-1">
+        <div data-footer-enlaces class="min-w-0">
           <h4 class="font-semibold text-blue-900 mb-2">Enlaces</h4>
-          <ul class="space-y-1">
+          <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm md:block md:space-y-1 md:text-base">
             <li><a href="/formacion" class="hover:underline">Formación</a></li>
             <li><a href="/recursos" class="hover:underline">Recursos</a></li>
             <li><a href="/revistas" class="hover:underline">Artículos científicos</a></li>
@@ -152,12 +152,14 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
           </ul>
         </div>
 
-        <div class="col-span-1">
+        <div data-footer-social class="min-w-0">
           <h4 class="font-semibold text-blue-900 mb-2">Síguenos</h4>
-          <a href="https://www.instagram.com/futurocientifico2025" class="text-blue-900 hover:underline block">Instagram</a>
-          <a href="https://www.tiktok.com/@futurocientifico" class="text-blue-900 hover:underline block mt-2">TikTok</a>
-          <a href="https://www.youtube.com/@FuturoCientifico" class="text-blue-900 hover:underline block mt-2">YouTube</a>
-          <a href="https://x.com/Futuro100tfco" class="text-blue-900 hover:underline block mt-2">X</a>
+          <ul class="flex flex-wrap gap-x-4 gap-y-1 md:block">
+            <li><a href="https://www.instagram.com/futurocientifico2025" class="text-blue-900 hover:underline">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@futurocientifico" class="text-blue-900 hover:underline">TikTok</a></li>
+            <li><a href="https://www.youtube.com/@FuturoCientifico" class="text-blue-900 hover:underline">YouTube</a></li>
+            <li><a href="https://x.com/Futuro100tfco" class="text-blue-900 hover:underline">X</a></li>
+          </ul>
           <a href="https://buymeacoffee.com/futurociene" title="Invítanos a un café" class="inline-block mt-3">
             <img src="/buymeacoffee.svg" alt="Buy Me a Coffee" class="h-8" />
           </a>
@@ -166,7 +168,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
     </footer>
 
     <!-- Barra inferior móvil -->
-    <nav class="fixed bottom-0 left-0 right-0 bg-white shadow-inner md:hidden grid grid-cols-4 py-2 border-t z-50" role="navigation" aria-label="Navegación inferior">
+    <nav class="google-anno-skip fixed bottom-0 left-0 right-0 bg-white shadow-inner md:hidden grid grid-cols-4 py-2 border-t z-50" role="navigation" aria-label="Navegación inferior">
       {secciones.map(({ href, texto, icono }) => (
         <a href={href} aria-current={activa(href) ? "page" : undefined}
           class="px-1 text-center text-[11px] leading-tight text-blue-900 aria-[current=page]:font-semibold">
@@ -215,6 +217,7 @@ const disableAds = disableTracking || Astro.props.sinPublicidad === true;
 </html>
 
 <style>
+  footer ul button { text-align: left; }
   footer ul a, footer ul button {
     display: flex;
     align-items: center;
