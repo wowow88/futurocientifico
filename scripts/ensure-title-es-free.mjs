@@ -16,6 +16,8 @@ const FETCH_TIMEOUT  = Number(process.env.FETCH_TIMEOUT_MS || 15000);
 const PUBLIC_SITE = process.env.PUBLIC_SITE || 'https://futurocientifico.es';
 const USER_AGENT  = process.env.USER_AGENT || `curioscience-bot/1.0 (+${PUBLIC_SITE})`;
 
+let cuotaAgotada = false;
+
 const MYMEMORY_EMAIL = process.env.MYMEMORY_EMAIL || '';
 const RAW_LIBRE      = (process.env.LIBRE_ENDPOINT || '').toString().trim();
 
@@ -157,9 +159,11 @@ async function translateWithMyMemory(text) {
       headers: { 'User-Agent': USER_AGENT }
     });
 
+    if (res.status === 429) cuotaAgotada = true;
     if (!res.ok) return { ok:false, text:'', same:false };
 
     const data = await res.json().catch(() => ({}));
+    if (data?.quotaFinished || Number(data?.responseStatus) === 429) cuotaAgotada = true;
     if (Number(data?.responseStatus) !== 200 || data?.quotaFinished) return { ok:false, text:'', same:false };
     const out = cleanText(data?.responseData?.translatedText || '');
 
@@ -231,7 +235,7 @@ for (const it of items) {
     continue;
   }
 
-  if (tried >= TITLES_PER_RUN) {
+  if (tried >= TITLES_PER_RUN || cuotaAgotada) {
     out.push(item); continue;
   }
 

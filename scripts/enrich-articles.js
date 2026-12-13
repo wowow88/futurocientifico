@@ -70,6 +70,7 @@ const detectCategory = (title = '') => {
   const t = norm(title);
 
   if (!t) return 'noticia';
+  if (/^saltar al contenido(?: principal)?$/.test(t)) return 'navegacion';
   if (/journal|revista/.test(t)) return 'revista';
   if (/study|discovery|research|noticia|ciencia|scientist|science|investigaci/.test(t)) return 'noticia';
 
@@ -126,7 +127,14 @@ if (!fs.existsSync(IN_PATH)) {
 }
 
 const raw = fs.readFileSync(IN_PATH, 'utf-8');
-const articles = JSON.parse(raw);
+const incoming = JSON.parse(raw);
+if (!Array.isArray(incoming) || !incoming.length) throw new Error('El catálogo de origen está vacío o no es una lista.');
+const previousPath = process.env.ARTICLES_PREVIOUS;
+const previous = previousPath && fs.existsSync(previousPath)
+  ? JSON.parse(fs.readFileSync(previousPath, 'utf8')) : [];
+if (!Array.isArray(previous)) throw new Error('El archivo histórico no es una lista.');
+// An RSS window is not a replacement for the complete historical archive.
+const articles = [...incoming, ...previous];
 
 // === Transformación ===
 const cleaned = articles.map((a) => {

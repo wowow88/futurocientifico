@@ -11,3 +11,5 @@ src/env.d.ts
 *.log
 astro.config.mjs.LCK
 pnpm-lock.yaml
+test-results/
+playwright-report/

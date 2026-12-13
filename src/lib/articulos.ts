@@ -12,7 +12,7 @@ export function urlPublicacion(valor: unknown) {
 }
 
 export const publicaciones = deduplicarArticulos(datos)
-  .filter(articulo => articulo.category === 'noticia')
+  .filter(articulo => articulo.category === 'noticia' && !/^saltar al contenido(?: principal)?$/i.test(articulo.title.trim()))
   .map(articulo => ({
     titulo: articulo.title_es?.trim() || articulo.title || 'Artículo científico',
     original: articulo.title || '',
