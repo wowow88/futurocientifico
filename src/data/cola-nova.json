@@ -24,5 +24,31 @@
       "url": "https://www.instagram.com/p/DgxjPkENbVg/",
       "fecha": "2026-12-10"
     }
+  },
+  {
+    "slug": "palomas-miradas-detectar-peligro",
+    "titulo": "Las palomas siguen miradas para detectar peligro",
+    "categoria": "Comportamiento animal",
+    "resumen": "Seguir la orientación de otra paloma puede ayudar a localizar una amenaza antes de huir.",
+    "parrafos": [
+      "Delacoux, Chimento y Kano estudiaron 20 palomas domésticas en grupos de diez durante 24 eventos de depredación simulada. Registraron los movimientos de cabeza y cuerpo para reconstruir sus campos visuales y la orientación de la mirada.",
+      "El modelo principal atribuyó el 28,1 % de las detecciones a transmisión social de información. Los análisis sugieren que las aves captaban la orientación de sus compañeras principalmente mediante visión periférica.",
+      "El porcentaje es una estimación del modelo, no una proporción de animales salvados. El experimento no demuestra aviso intencionado ni un aumento de supervivencia en libertad. La infografía representa una secuencia esquemática apoyada por el análisis del experimento."
+    ],
+    "fuente": "https://doi.org/10.1371/journal.pbio.3004106",
+    "imagen": "/nova/palomas/miradas.webp",
+    "laminas": [
+      {
+        "src": "/nova/palomas/miradas.webp",
+        "alt": "Infografía: una paloma detecta una amenaza simulada y otra sigue su orientación. El modelo atribuye el 28,1 % de las detecciones a información social. Secuencia esquemática, sin evidencia de aviso intencionado.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/Dg4mWbCtvf2/",
+      "fecha": "2026-12-13"
+    }
   }
 ]
