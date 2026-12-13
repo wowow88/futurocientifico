@@ -74,5 +74,11 @@ test('una ventana RSS corta no borra el histórico ni su traducción', async () 
     assert.equal(saved.length, 2);
     assert.equal(saved.find(item => item.url.endsWith('id=2')).title_es, 'El segundo estudio');
     assert.equal(saved.find(item => item.url.endsWith('id=1')).title_es, 'El primer estudio');
+    const automatic = spawnSync(process.execPath, ['scripts/enrich-articles.js'], {
+      encoding: 'utf8', env: { ...process.env, ARTICLES_IN: input, ARTICLES_OUT: output, ARTICLES_PREVIOUS: '' },
+    });
+    assert.equal(automatic.status, 0, automatic.stderr);
+    assert.equal(JSON.parse(fs.readFileSync(output, 'utf8')).length, 2);
+
   } finally { fs.rmSync(directory, { recursive: true, force: true }); }
 });

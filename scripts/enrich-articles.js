@@ -129,7 +129,7 @@ if (!fs.existsSync(IN_PATH)) {
 const raw = fs.readFileSync(IN_PATH, 'utf-8');
 const incoming = JSON.parse(raw);
 if (!Array.isArray(incoming) || !incoming.length) throw new Error('El catálogo de origen está vacío o no es una lista.');
-const previousPath = process.env.ARTICLES_PREVIOUS;
+const previousPath = process.env.ARTICLES_PREVIOUS || OUT_PATH;
 const previous = previousPath && fs.existsSync(previousPath)
   ? JSON.parse(fs.readFileSync(previousPath, 'utf8')) : [];
 if (!Array.isArray(previous)) throw new Error('El archivo histórico no es una lista.');
