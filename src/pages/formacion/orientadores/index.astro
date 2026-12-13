@@ -1,16 +1,16 @@
 ---
+import AdsenseBanner from '../../../components/AdsenseBanner.astro';
 import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
 <Layout>
-  <Seo
-    slot="head"
+  <Seo canonical="https://futurocientifico.es/formacion/orientadores" slot="head"
     title="Formación · Orientadores de Estudio | FuturoCientífico"
     description="Guías y materiales para acompañar a jóvenes con vocación científica desde la orientación educativa."
-    canonical="https://futurocientifico.es/formacion/orientadores"
     ogImage="/avatar-cientifico.webp"
   />
+
   <section class="mt-8 px-4 max-w-3xl mx-auto">
     <h1 class="text-3xl font-bold text-blue-800 mb-4">Orientadores de Estudio</h1>
     <p class="text-lg text-gray-700 mb-6">
@@ -402,28 +402,5 @@ import Seo from '../../../components/Seo.astro';
 </section>
 
   <!-- Adsense -->
-  <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        setTimeout(() => {
-          window.adsbygoogle.push({});
-        }, 1000);
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            setTimeout(() => {
-              window.adsbygoogle.push({});
-            }, 1000);
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
+  <AdsenseBanner adSlot="6134548917" />
 </Layout>

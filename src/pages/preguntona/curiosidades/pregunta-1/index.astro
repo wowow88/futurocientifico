@@ -1,15 +1,16 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="¿Por qué el cielo es azul? | La Preguntona"
-  description="Respuesta clara y entretenida a la pregunta: ¿Por qué el cielo es azul? Incluye explicaciones, curiosidades, y video recomendado."
-  site="https://futurocientifico.es/preguntona"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/curiosidades/pregunta-1" slot="head"
+  title="¿Por qué el cielo es azul? | La Preguntona"
+  description="Respuesta clara y entretenida a la pregunta: ¿Por qué el cielo es azul? Incluye explicaciones, curiosidades, y video recomendado."
+/>
   <!-- Intro y título -->
   <section class="bg-yellow-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h1 class="text-3xl font-bold text-yellow-900">🌈 ¿Por qué el cielo es azul?</h1>
@@ -32,7 +33,7 @@ import Seo from '../../../../components/Seo.astro';
 
 <!-- Vídeo como enlace -->
 <p class="mt-6 mb-4 text-blue-700 font-semibold">
-  🎥 Mira este video explicativo en YouTube: 
+  🎥 Mira este video explicativo en YouTube:
   <a href="https://www.youtube.com/watch?v=0fhpCgFbcHU" target="_blank" class="underline hover:text-blue-900">
     ¿Por qué el cielo es azul? – QuantumFracture
   </a>
@@ -55,14 +56,6 @@ import Seo from '../../../../components/Seo.astro';
   </section>
 
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

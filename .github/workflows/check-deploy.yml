@@ -1,37 +1,22 @@
 name: Check Deploy
-
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
-
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout código
-        uses: actions/checkout@v3
-
-      - name: Usar Node.js 18
-        uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: 18
-
-      - name: Instalar dependencias
-        run: npm install --legacy-peer-deps
-
-      - name: Limpiar cachés anteriores
-        run: |
-          rm -rf node_modules
-          rm -rf dist
-          rm -rf .astro
-
-      - name: Reinstalar dependencias limpias
-        run: npm install --legacy-peer-deps
-
-      - name: Build con Astro (modo estático)
-        run: npx astro build
-
-      - name: Verificar contenido del directorio dist
-        run: ls -la dist
+          node-version-file: '.nvmrc'
+          cache: npm
+      - run: npm ci
+      - run: node --test tests/*.test.mjs
+      - run: node scripts/validar-retos.mjs
+      - run: npm run build
+      - run: node scripts/validar-web.mjs

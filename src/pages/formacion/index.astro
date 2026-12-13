@@ -1,16 +1,16 @@
 ---
+import AdsenseBanner from '../../components/AdsenseBanner.astro';
 import Layout from '../../layouts/Layout.astro';
 import Seo from '../../components/Seo.astro';
 ---
 
 <Layout>
-  <Seo
-    slot="head"
+  <Seo canonical="https://futurocientifico.es/formacion" slot="head"
     title="Formación Científica | FuturoCientífico"
     description="Rutas educativas y orientación desde primaria hasta universidad y especializaciones científicas."
-    canonical="https://futurocientifico.es/formacion"
     ogImage="/avatar-cientifico.webp"
   />
+
 
   <section class="bg-gradient-to-r from-green-50 to-white p-6 rounded-xl shadow-sm text-center mb-8">
     <h1 class="text-3xl font-bold text-green-800">Formación Científica</h1>
@@ -75,26 +75,7 @@ import Seo from '../../components/Seo.astro';
       <p class="text-sm text-gray-600">Explora rutas flexibles y conexiones entre FP, Universidad, Certificados y otras etapas hacia carreras científicas. Opciones reales para trayectorias no lineales.</p>
     </div>
 <!-- BannerIndex -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-2163450732409344"
-     data-ad-slot="6134548917"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-  if (typeof window !== "undefined") {
-    if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-      window.adsbygoogle.push({});
-    } else {
-      const interval = setInterval(() => {
-        if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-          window.adsbygoogle.push({});
-          clearInterval(interval);
-        }
-      }, 300);
-    }
-  }
-</script>
+<AdsenseBanner adSlot="6134548917" />
   </div>
 <section class="mt-12 bg-purple-50 py-6 rounded-xl shadow-sm">
   <div class="max-w-7xl mx-auto px-4">

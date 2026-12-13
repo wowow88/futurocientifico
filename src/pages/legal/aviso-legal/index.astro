@@ -2,13 +2,13 @@
 import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
-<Seo 
-  title="Aviso Legal | FuturoCientífico"
-  description="Lee aquí el aviso legal del sitio FuturoCientífico: responsable, derechos, condiciones y contacto."
-  site="https://futurocientifico.es/legal/aviso-legal"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/legal/aviso-legal" slot="head"
+  title="Aviso Legal | FuturoCientífico"
+  description="Lee aquí el aviso legal del sitio FuturoCientífico: responsable, derechos, condiciones y contacto."
+/>
   <article class="prose lg:prose-lg mx-auto px-4 py-10">
     <h1 class="text-3xl font-bold text-gray-800 mb-6">📄 Aviso Legal</h1>
     <p>Este sitio web, <strong>FuturoCientífico</strong>, tiene como objetivo divulgar contenidos educativos y científicos de forma accesible. Al acceder y navegar por este sitio, aceptas las condiciones expuestas en este aviso.</p>

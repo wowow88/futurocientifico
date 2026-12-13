@@ -1,13 +1,14 @@
 ---
+import AdsenseBanner from '../../../../components/AdsenseBanner.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Seo from '../../../../components/Seo.astro';
 ---
-<Seo 
+
+<Layout>
+  <Seo canonical="https://futurocientifico.es/preguntona/curiosidades/pregunta-15" slot="head"
   title="¿Qué hay dentro de un agujero negro? | La Preguntona"
   description="Explora los misterios del interior de un agujero negro: singularidad, gravedad extrema y teorías fascinantes."
-  site="https://futurocientifico.es/preguntona"
 />
-<Layout>
 <!-- Pregunta 15 -->
   <section class="bg-indigo-50 text-center px-4 py-8 rounded-xl shadow-sm mb-6">
     <h2 class="text-3xl font-bold text-indigo-900">🌀 ¿Qué hay dentro de un agujero negro?</h2>
@@ -39,14 +40,6 @@ import Seo from '../../../../components/Seo.astro';
   </a>
 </div>
   <section class="my-8 px-4">
-    <ins class="adsbygoogle"
-      style="display:block"
-      data-ad-client="ca-pub-2163450732409344"
-      data-ad-slot="6134548917"
-      data-ad-format="auto"
-      data-full-width-responsive="true"></ins>
-    <script>
-      (adsbygoogle = window.adsbygoogle || []).push({});
-    </script>
+    <AdsenseBanner adSlot="6134548917" />
   </section>
 </Layout>

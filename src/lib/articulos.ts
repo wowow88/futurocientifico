@@ -1,4 +1,5 @@
 import datos from '../../public/articles_enriched.json';
+import { deduplicarArticulos } from './identidad-articulos.mjs';
 
 export function urlPublicacion(valor: unknown) {
   if (typeof valor !== 'string') return '';
@@ -10,7 +11,7 @@ export function urlPublicacion(valor: unknown) {
   }
 }
 
-export const publicaciones = datos
+export const publicaciones = deduplicarArticulos(datos)
   .filter(articulo => articulo.category === 'noticia')
   .map(articulo => ({
     titulo: articulo.title_es?.trim() || articulo.title || 'Artículo científico',

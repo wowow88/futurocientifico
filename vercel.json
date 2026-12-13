@@ -1,18 +1,201 @@
 {
-  "buildCommand": "npm ci && npm run build",
+  "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/eduflash", "destination": "/", "permanent": true },
-    { "source": "/eduflash/", "destination": "/", "permanent": true },
+    {
+      "source": "/agujero-capa-ozono-nova.mp4",
+      "destination": "/nova/videos/agujero-capa-ozono-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/agujero-capa-ozono-nova.mp4",
+      "destination": "/nova/videos/agujero-capa-ozono-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/agujero-capa-ozono.webp",
+      "destination": "/nova/infografias/agujero-capa-ozono.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/agujero-capa-ozono.webp",
+      "destination": "/nova/infografias/agujero-capa-ozono.webp",
+      "permanent": true
+    },
+    {
+      "source": "/calor-t-rex.webp",
+      "destination": "/nova/infografias/calor-t-rex.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/calor-t-rex.webp",
+      "destination": "/nova/infografias/calor-t-rex.webp",
+      "permanent": true
+    },
+    {
+      "source": "/corazon-contra-cancer.webp",
+      "destination": "/nova/infografias/corazon-contra-cancer.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/corazon-contra-cancer.webp",
+      "destination": "/nova/infografias/corazon-contra-cancer.webp",
+      "permanent": true
+    },
+    {
+      "source": "/logo.png",
+      "destination": "/avatar-cientifico.png",
+      "permanent": true
+    },
+    {
+      "source": "/planeta-sentido-contrario.webp",
+      "destination": "/nova/infografias/planeta-sentido-contrario.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/planeta-sentido-contrario.webp",
+      "destination": "/nova/infografias/planeta-sentido-contrario.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/alergias.mp4",
+      "destination": "/nova/videos/alergias.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/alphafold.mp4",
+      "destination": "/nova/videos/alphafold.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/calor-t-rex-nova.mp4",
+      "destination": "/nova/videos/calor-t-rex-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/calor-t-rex.mp4",
+      "destination": "/nova/videos/calor-t-rex.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/colombia.mp4",
+      "destination": "/nova/videos/colombia.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/colombia.webp",
+      "destination": "/nova/infografias/colombia.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/copa-del-mundo.mp4",
+      "destination": "/nova/videos/copa-del-mundo.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/copa-del-mundo.webp",
+      "destination": "/nova/infografias/copa-del-mundo.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/corazon-contra-cancer-nova.mp4",
+      "destination": "/nova/videos/corazon-contra-cancer-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/eclipse-solar-nova.mp4",
+      "destination": "/nova/videos/eclipse-solar-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/eclipse-solar.mp4",
+      "destination": "/nova/videos/eclipse-solar.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/eclipse-solar.webp",
+      "destination": "/nova/infografias/eclipse-solar.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/incendios.mp4",
+      "destination": "/nova/videos/incendios.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/incendios.webp",
+      "destination": "/nova/infografias/incendios.webp",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/luz-azul.mp4",
+      "destination": "/nova/videos/luz-azul.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/planeta-sentido-contrario-nova.mp4",
+      "destination": "/nova/videos/planeta-sentido-contrario-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/planeta-sentido-contrario.mp4",
+      "destination": "/nova/videos/planeta-sentido-contrario.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/infografias/rostro-315000-anos-nova.mp4",
+      "destination": "/nova/videos/rostro-315000-anos-nova.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/nova/videos/rostro-315000-anos.webp",
+      "destination": "/nova/infografias/rostro-315000-anos.webp",
+      "permanent": true
+    },
+    {
+      "source": "/rostro-315000-anos.webp",
+      "destination": "/nova/infografias/rostro-315000-anos.webp",
+      "permanent": true
+    },
+    {
+      "source": "/rostro-315000-anos.mp4",
+      "destination": "/nova/videos/rostro-315000-anos.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/seguridad",
+      "destination": "/legal/seguridad",
+      "permanent": true
+    },
+    {
+      "source": "/eduflash",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/eduflash/",
+      "destination": "/",
+      "permanent": true
+    },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "futurocientifico.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "futurocientifico.vercel.app"
+        }
+      ],
       "destination": "https://futurocientifico.es/$1",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.futurocientifico.es" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.futurocientifico.es"
+        }
+      ],
       "destination": "https://futurocientifico.es/$1",
       "permanent": true
     },
@@ -26,32 +209,68 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains; preload" },
-        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin-allow-popups" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        }
       ]
     },
     {
       "source": "/_astro/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/icons/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/(.*)\\.(css|js|woff2|png|jpg|jpeg|svg|gif|webp|ico)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
       ]
     }
-  ]
+  ],
+  "installCommand": "npm ci"
 }
-

@@ -6,7 +6,8 @@ import PersonajeCiencia from '../../components/PersonajeCiencia.astro';
 import { misiones } from '../../lib/misiones';
 ---
 <Layout sinPublicidad>
-  <Seo slot="head" title="Misiones NOVA | Descubre, experimenta y juega" description="Completa tres pasos de ciencia y consigue insignias: una publicación, una actividad y un minirreto." canonical="https://futurocientifico.es/misiones-nova" />
+  <Seo canonical="https://futurocientifico.es/misiones-nova" slot="head" title="Misiones NOVA | Descubre, experimenta y juega" description="Completa tres pasos de ciencia y consigue insignias: una publicación, una actividad y un minirreto." />
+
   <header class="mx-auto mb-8 max-w-5xl rounded-3xl bg-violet-950 p-7 text-white">
     <div class="flex items-center gap-6"><AvatarNova /><div><p class="font-bold text-cyan-300">🚀 MISIONES NOVA</p><h1 class="mt-2 text-3xl font-black md:text-5xl">¡Tu curiosidad tiene una misión!</h1><p class="mt-4 text-violet-100">Descubre una publicación, explora una actividad y supera un minirreto. Tres pasos para conseguir tu insignia.</p></div></div>
     <p class="mt-5 text-sm text-violet-200">Sin registro. Tu progreso se guarda en este navegador y dispositivo; si borras sus datos, se perderá. Las insignias son de juego, no acreditaciones.</p>

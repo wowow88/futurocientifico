@@ -4770,6 +4770,10 @@
       "european",
       "orbiter",
       "detects"
+    ],
+    "source_urls": [
+      "https://www.esa.int/articles/news-media/news/european-orbiter-detects-hints-of-volcanic-activity-on-mars",
+      "https://new.esa.int/articles/news-media/news/european-orbiter-detects-hints-of-volcanic-activity-on-mars"
     ]
   },
   {
@@ -4952,20 +4956,6 @@
       "apod",
       "2026",
       "november"
-    ]
-  },
-  {
-    "title": "European orbiter detects hints of volcanic activity on Mars",
-    "title_es": "Una sonda europea detecta indicios de actividad volcánica en Marte",
-    "url": "https://new.esa.int/articles/news-media/news/european-orbiter-detects-hints-of-volcanic-activity-on-mars",
-    "source": "ESA (Top News)",
-    "published": "2026-11-05T00:00:00.000Z",
-    "date": "2026-11-05",
-    "category": "noticia",
-    "tags": [
-      "european",
-      "orbiter",
-      "detects"
     ]
   },
   {
@@ -9514,6 +9504,10 @@
       "medical",
       "mystery",
       "unfolds"
+    ],
+    "source_urls": [
+      "https://www.science.org/doi/abs/10.1126/science.ael1175",
+      "https://spj.science.org/doi/abs/10.1126/science.ael1175"
     ]
   },
   {
@@ -9542,20 +9536,6 @@
       "this",
       "diet",
       "may"
-    ]
-  },
-  {
-    "title": "A medical mystery unfolds in middle America",
-    "title_es": "Un misterio médico se desvela en el centro de Estados Unidos",
-    "url": "https://spj.science.org/doi/abs/10.1126/science.ael1175",
-    "source": "Science.org",
-    "published": "2026-10-01T00:00:00.000Z",
-    "date": "2026-10-01",
-    "category": "noticia",
-    "tags": [
-      "medical",
-      "mystery",
-      "unfolds"
     ]
   },
   {

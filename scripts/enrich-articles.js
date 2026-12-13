@@ -7,6 +7,7 @@
 //  - Limpiar HTML/entidades y evitar propagar traducciones rotas a tags/categorías.
 
 import fs from 'fs';
+import { limpiarUrl, deduplicarArticulos } from '../src/lib/identidad-articulos.mjs';
 import path from 'path';
 
 // Permite ajustar rutas por ENV, con default compatibles con tu proyecto actual
@@ -62,19 +63,7 @@ const toDateShort = (d) => {
   return iso ? iso.slice(0, 10) : '';
 };
 
-const normUrl = (u = '') => {
-  const s = String(u || '').trim();
-  if (!s) return '';
-
-  try {
-    const url = new URL(s);
-    url.hash = '';
-    url.search = '';
-    return url.toString();
-  } catch {
-    return s;
-  }
-};
+const normUrl = limpiarUrl;
 
 // === Categorización ligera ===
 const detectCategory = (title = '') => {
@@ -163,6 +152,7 @@ const cleaned = articles.map((a) => {
   return {
     title,
     title_es,
+    ...(a.source_urls ? { source_urls: a.source_urls } : {}),
     url,
     source,
     published: pubISO,
@@ -174,7 +164,7 @@ const cleaned = articles.map((a) => {
 
 // Ordenar descendente por published (si no hay, cae a date)
 const stamp = (it) => Date.parse(it.published || it.date || 0) || 0;
-const enriched = [...cleaned].sort((a, b) => stamp(b) - stamp(a));
+const enriched = deduplicarArticulos(cleaned).sort((a, b) => stamp(b) - stamp(a));
 
 // === Guardado ===
 fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });

@@ -3,13 +3,13 @@ import Layout from '../../../layouts/Layout.astro';
 import Seo from '../../../components/Seo.astro';
 ---
 
-<Seo 
-  title="Ciencia Ciudadana | FuturoCientífico"
-  description="Participa en proyectos reales de investigación científica desde casa. Conoce plataformas como Zooniverse o iNaturalist y contribuye activamente."
-  site="https://futurocientifico.es/recursos/ciencia-ciudadana"
-/>
+
 
 <Layout>
+  <Seo canonical="https://futurocientifico.es/recursos/ciencia-ciudadana" slot="head"
+  title="Ciencia Ciudadana | FuturoCientífico"
+  description="Participa en proyectos reales de investigación científica desde casa. Conoce plataformas como Zooniverse o iNaturalist y contribuye activamente."
+/>
   <section class="bg-gradient-to-r from-green-50 to-white p-6 rounded-xl shadow-sm text-center mb-8">
     <h1 class="text-3xl font-bold text-green-800">Ciencia Ciudadana</h1>
     <p class="mt-2 text-green-700 text-sm max-w-xl mx-auto">
@@ -119,17 +119,3 @@ import Seo from '../../../components/Seo.astro';
     </div>
   </section>
 </Layout>
-  <script>
-    if (typeof window !== "undefined") {
-      if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-        window.adsbygoogle.push({});
-      } else {
-        const interval = setInterval(() => {
-          if (window.adsbygoogle && Array.isArray(window.adsbygoogle)) {
-            window.adsbygoogle.push({});
-            clearInterval(interval);
-          }
-        }, 300);
-      }
-    }
-  </script>
