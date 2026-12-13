@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 
 const root = path.resolve('dist');
 const errors = [];
@@ -24,6 +25,9 @@ for (const file of files) {
     if (!head.includes(required)) errors.push(file + ': falta ' + required);
   }
   if (/<title>|<meta\b|<link\b[^>]*rel="canonical"/.test(html.slice(html.indexOf('</head>') + 7))) errors.push(file + ': metadatos fuera de head');
+  for (const [image] of html.matchAll(/<img\b[^>]*>/g)) {
+    if (!/\balt=/.test(image)) errors.push(file + ': imagen sin atributo alt');
+  }
   for (const [, ref] of html.matchAll(/(?:href|src)="(\/(?!\/)[^"]*)"/g)) {
     if (!exists(ref.replaceAll('&amp;', '&'))) errors.push(file + ': referencia inexistente ' + ref);
   }
@@ -38,5 +42,14 @@ for (const route of ['/nova', '/nova/pfas-filtrar-no-es-destruir', '/nova/lo-que
   if (!locations.includes('https://futurocientifico.es' + route)) errors.push('Falta en sitemap: ' + route);
 }
 for (const destination of redirects.values()) if (!exists(destination)) errors.push('Redirección sin destino: ' + destination);
+const assets = new Map();
+for (const file of fs.readdirSync(root, { recursive: true })) {
+  if (!/\.(png|webp|mp4)$/i.test(file)) continue;
+  const full = path.join(root, file);
+  if (!fs.statSync(full).isFile() || fs.statSync(full).size < 50000) continue;
+  const hash = createHash('sha256').update(fs.readFileSync(full)).digest('hex');
+  if (assets.has(hash)) errors.push('Archivo multimedia idéntico: ' + file + ' y ' + assets.get(hash));
+  assets.set(hash, file);
+}
 assert.deepEqual(errors, [], errors.join('\n'));
 console.log(`OK: ${files.length} páginas, ${locations.length} URLs de sitemap, metadatos, iconos, enlaces y redirecciones.`);
