@@ -44,8 +44,7 @@ if (dialogo && boton) {
   boton.addEventListener('click', abrir);
   if (!preferencia && new URLSearchParams(location.search).get('utm_source') === 'instagram') abrir();
 
-  dialogo.addEventListener('close', () => {
-    const decision = dialogo.returnValue;
+  function guardarDecision(decision: string) {
     if (decision !== 'si' && decision !== 'no') return;
     try {
       localStorage.setItem(clave, decision);
@@ -58,5 +57,14 @@ if (dialogo && boton) {
       opcionesGoogle[claveDesactivacion] = true;
       analitica.gtag('consent', 'update', { analytics_storage: 'denied' });
     }
+  }
+
+  // Persist before the native dialog closes, including immediate navigation.
+  dialogo.querySelector('form')?.addEventListener('submit', evento => {
+    const boton = (evento as SubmitEvent).submitter;
+    if (boton instanceof HTMLButtonElement) guardarDecision(boton.value);
+  });
+  dialogo.addEventListener('close', () => {
+    if (dialogo.returnValue !== preferencia) guardarDecision(dialogo.returnValue);
   });
 }

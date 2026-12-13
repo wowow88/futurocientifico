@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,5 +18,8 @@ jobs:
       - run: npm ci
       - run: node --test tests/*.test.mjs
       - run: node scripts/validar-retos.mjs
+      - run: node scripts/validar-datos.mjs
       - run: npm run build
       - run: node scripts/validar-web.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test

@@ -51,3 +51,34 @@ test('una cuota agotada no sustituye títulos; se recuperan las traducciones ant
     assert.equal(saved[1].title_es, '');
   } finally { fs.rmSync(directory, { recursive: true, force: true }); }
 });
+
+test('una ventana RSS corta no borra el histórico ni su traducción', async () => {
+  const fs = await import('node:fs');
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const { spawnSync } = await import('node:child_process');
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'fc-historico-'));
+  try {
+    const input = path.join(directory, 'input.json');
+    const previous = path.join(directory, 'previous.json');
+    const output = path.join(directory, 'output.json');
+    const first = { title: 'The first study', title_es: 'El primer estudio', source: 'Nature', url: 'https://example.org/view?id=1', date: '2026-12-01' };
+    const second = { title: 'The second study', title_es: 'El segundo estudio', source: 'Nature', url: 'https://example.org/view?id=2', date: '2026-12-02' };
+    fs.writeFileSync(previous, JSON.stringify([first, second]));
+    fs.writeFileSync(input, JSON.stringify([{ ...second, title_es: '' }]));
+    const result = spawnSync(process.execPath, ['scripts/enrich-articles.js'], {
+      encoding: 'utf8', env: { ...process.env, ARTICLES_IN: input, ARTICLES_OUT: output, ARTICLES_PREVIOUS: previous },
+    });
+    assert.equal(result.status, 0, result.stderr);
+    const saved = JSON.parse(fs.readFileSync(output, 'utf8'));
+    assert.equal(saved.length, 2);
+    assert.equal(saved.find(item => item.url.endsWith('id=2')).title_es, 'El segundo estudio');
+    assert.equal(saved.find(item => item.url.endsWith('id=1')).title_es, 'El primer estudio');
+    const automatic = spawnSync(process.execPath, ['scripts/enrich-articles.js'], {
+      encoding: 'utf8', env: { ...process.env, ARTICLES_IN: input, ARTICLES_OUT: output, ARTICLES_PREVIOUS: '' },
+    });
+    assert.equal(automatic.status, 0, automatic.stderr);
+    assert.equal(JSON.parse(fs.readFileSync(output, 'utf8')).length, 2);
+
+  } finally { fs.rmSync(directory, { recursive: true, force: true }); }
+});

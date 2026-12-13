@@ -40,7 +40,7 @@ export function deduplicarArticulos(items) {
     previous.source_urls = [...new Set([
       previous.url, ...(previous.source_urls || []), item.url, ...(item.source_urls || []),
     ].filter(Boolean))];
-    if ((!previous.title_es || previous.title_es === previous.title) && item.title_es && item.title_es !== item.title) {
+    if (previous.title === item.title && (!previous.title_es || previous.title_es === previous.title) && item.title_es && item.title_es !== item.title) {
       previous.title_es = item.title_es;
     }
   }
