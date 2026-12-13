@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'src/data/retos/**'
+      - 'src/data/misiones-nova.json'
+      - 'src/lib/misiones-nova.mjs'
+      - 'tests/misiones-nova.test.mjs'
       - 'src/lib/reto-nova.mjs'
       - 'scripts/validar-retos.mjs'
       - 'src/data/cola-nova.json'
@@ -12,6 +15,9 @@ on:
     branches: [main]
     paths:
       - 'src/data/retos/**'
+      - 'src/data/misiones-nova.json'
+      - 'src/lib/misiones-nova.mjs'
+      - 'tests/misiones-nova.test.mjs'
       - 'src/lib/reto-nova.mjs'
       - 'scripts/validar-retos.mjs'
       - 'src/data/cola-nova.json'
@@ -28,4 +34,4 @@ jobs:
         with:
           node-version: '24'
       - run: node scripts/validar-retos.mjs
-      - run: node --test tests/reto-nova.test.mjs
+      - run: node --test tests/reto-nova.test.mjs tests/misiones-nova.test.mjs

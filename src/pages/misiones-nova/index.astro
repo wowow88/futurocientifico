@@ -1,0 +1,30 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Seo from '../../components/Seo.astro';
+import AvatarNova from '../../components/AvatarNova.astro';
+import PersonajeCiencia from '../../components/PersonajeCiencia.astro';
+import { misiones } from '../../lib/misiones';
+---
+<Layout sinPublicidad>
+  <Seo slot="head" title="Misiones NOVA | Descubre, experimenta y juega" description="Completa tres pasos de ciencia y consigue insignias: una publicación, una actividad y un minirreto." canonical="https://futurocientifico.es/misiones-nova" />
+  <header class="mx-auto mb-8 max-w-5xl rounded-3xl bg-violet-950 p-7 text-white">
+    <div class="flex items-center gap-6"><AvatarNova /><div><p class="font-bold text-cyan-300">🚀 MISIONES NOVA</p><h1 class="mt-2 text-3xl font-black md:text-5xl">¡Tu curiosidad tiene una misión!</h1><p class="mt-4 text-violet-100">Descubre una publicación, explora una actividad y supera un minirreto. Tres pasos para conseguir tu insignia.</p></div></div>
+    <p class="mt-5 text-sm text-violet-200">Sin registro. Tu progreso se guarda en este navegador y dispositivo; si borras sus datos, se perderá. Las insignias son de juego, no acreditaciones.</p>
+  </header>
+  <section class="mx-auto grid max-w-5xl gap-5 md:grid-cols-3" aria-label="Elige una misión">
+    {misiones.map(m => <article class="overflow-hidden rounded-3xl border-2 border-violet-200 bg-white shadow-sm">
+      <img src={m.imagen} width="320" height="160" alt="" loading="lazy" class="h-40 w-full object-cover object-top" />
+      <div class="p-5"><div class="flex items-center gap-3"><PersonajeCiencia indice={m.cientifico} pequeno /><p class="font-semibold text-violet-800">{m.icono} {m.duracion}</p></div><h2 class="mt-4 text-2xl font-bold text-blue-950">{m.titulo}</h2><p class="mt-3 text-gray-700">{m.descripcion}</p><p data-mision-estado={m.id} data-version={m.version} class="mt-4 font-semibold text-violet-800">🏅 {m.insignia}</p><a href={'/misiones-nova/' + m.id} class="mt-5 inline-block rounded-full bg-violet-700 px-5 py-3 font-bold text-white hover:bg-violet-800">¡Vamos a investigar! →</a></div>
+    </article>)}
+  </section>
+  <p id="pasaporte-nova" role="status" class="mx-auto mt-8 max-w-5xl rounded-2xl bg-cyan-50 p-5 font-semibold text-blue-900"></p>
+  <p class="mx-auto mt-5 max-w-5xl"><a href="/reto-nova" class="font-bold text-violet-800 underline">¿Buscas las diez preguntas semanales? Juega al Reto NOVA →</a></p>
+</Layout>
+<script>
+  import { completada } from '../../lib/misiones-nova.mjs';
+  let total = 0;
+  for (const e of document.querySelectorAll<HTMLElement>('[data-mision-estado]')) {
+    try { const s = JSON.parse(localStorage.getItem(`mision-nova:${e.dataset.misionEstado}:v${e.dataset.version}`) || '{}'); if (completada(s)) { total++; e.textContent = '🏅 Insignia conseguida'; } } catch { /* La misión funciona también sin almacenamiento. */ }
+  }
+  document.getElementById('pasaporte-nova')!.textContent = `Tu pasaporte NOVA: ${total} de 3 insignias conseguidas en este dispositivo.`;
+</script>
