@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-14",
+  "titulo": "Miradas de paloma, huevos y química del agua",
+  "fecha": "2026-12-14",
+  "descripcion": "Cuatro preguntas sobre las palomas y seis de repaso sobre el huevo de emú y el tratamiento del agua.",
+  "preguntas": [
+    {
+      "id": "nova-02-01",
+      "pregunta": "¿Cómo marcaron los investigadores que una paloma había localizado la amenaza?",
+      "opciones": [
+        "Por la primera vez que dirigió su visión central hacia la señal",
+        "Por el primer aleteo, aunque mirara a otro lado",
+        "Por el momento en que dejó de comer",
+        "Por la primera vez que otra paloma la miró"
+      ],
+      "correcta": 0,
+      "explicacion": "El estudio tomó como detección la primera vez que el ave fijó visualmente la señal de peligro. Huir o dejar de comer no bastaba para saber si la había localizado.",
+      "ficha": "/nova/palomas-miradas-detectar-peligro",
+      "fuente": "https://doi.org/10.1371/journal.pbio.3004106"
+    },
+    {
+      "id": "nova-02-02",
+      "pregunta": "En el ensayo de 58 días, ¿qué representaba el 83 %?",
+      "opciones": [
+        "La proporción de PFAS originales que desaparecieron del agua",
+        "La desfluoración global estimada a partir del fluoruro liberado",
+        "El porcentaje de paladio perdido",
+        "La proporción de agua que se pudo recuperar"
+      ],
+      "correcta": 1,
+      "explicacion": "El 83 % compara el fluoruro liberado con el flúor de partida de los PFAS. No mide lo mismo que la disminución de los compuestos originales.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    },
+    {
+      "id": "nova-02-03",
+      "pregunta": "¿En cuántas especies de aves midió el equipo la estructura de la cáscara mediante microscopía electrónica?",
+      "opciones": [
+        "En 6 especies",
+        "En 35 especies",
+        "En 61 especies",
+        "En 96 especies"
+      ],
+      "correcta": 2,
+      "explicacion": "El equipo obtuvo medidas en 61 especies y las comparó con datos de referencia de otras 35. Los ensayos mecánicos principales se centraron en el emú.",
+      "ficha": "/nova/la-cascara-que-cede",
+      "fuente": "https://doi.org/10.1038/s41586-026-11323-8"
+    },
+    {
+      "id": "nova-02-04",
+      "pregunta": "¿A qué se refería el 28,1 % en el estudio de las palomas?",
+      "opciones": [
+        "A la proporción de aves que huyeron",
+        "Al porcentaje de aciertos de la primera paloma",
+        "A la mejora de supervivencia en libertad",
+        "A la fracción de detecciones atribuida por el modelo a información social"
+      ],
+      "correcta": 3,
+      "explicacion": "Es una estimación para las detecciones en este experimento. No mide cuántas aves se salvaron ni prueba que avisaran de forma intencionada.",
+      "ficha": "/nova/palomas-miradas-detectar-peligro",
+      "fuente": "https://doi.org/10.1371/journal.pbio.3004106"
+    },
+    {
+      "id": "nova-02-05",
+      "pregunta": "¿Cuál de los seis PFAS mostró más resistencia a la desfluoración en este sistema?",
+      "opciones": [
+        "GenX",
+        "PFOS",
+        "PFNA",
+        "PFHxS"
+      ],
+      "correcta": 0,
+      "explicacion": "En el sistema ensayado, GenX se desfluoró con más dificultad. El equipo lo relacionó con su enlace éter, una adsorción más débil y diferencias en la energía de sus enlaces.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    },
+    {
+      "id": "nova-02-06",
+      "pregunta": "¿Qué tipo de visión sugiere el análisis que usaron más para captar la orientación de otras palomas?",
+      "opciones": [
+        "La visión central con la mirada fija en la compañera",
+        "La visión periférica",
+        "La visión de cada ojo por turnos",
+        "El análisis no mostró diferencia entre visión central y periférica"
+      ],
+      "correcta": 1,
+      "explicacion": "El modelo basado en el campo visual predijo mejor los datos que el de fijación directa. Eso respalda un papel importante de la visión periférica.",
+      "ficha": "/nova/palomas-miradas-detectar-peligro",
+      "fuente": "https://doi.org/10.1371/journal.pbio.3004106"
+    },
+    {
+      "id": "nova-02-07",
+      "pregunta": "Al comparar la cáscara antes y después de la eclosión, ¿qué observaron en los conos de su cara interna?",
+      "opciones": [
+        "Una nueva capa mineral que cubría todos los conos",
+        "Conos más largos en todas las muestras tras la eclosión",
+        "Señales de que parte de su material se había disuelto",
+        "Ninguna diferencia en el relieve de los conos"
+      ],
+      "correcta": 2,
+      "explicacion": "Las reconstrucciones por microtomografía mostraron cambios compatibles con la disolución de parte de los conos durante la incubación.",
+      "ficha": "/nova/la-cascara-que-cede",
+      "fuente": "https://doi.org/10.1038/s41586-026-11323-8"
+    },
+    {
+      "id": "nova-02-08",
+      "pregunta": "¿Qué mostraba la segunda pantalla cuando la primera presentaba la señal de peligro?",
+      "opciones": [
+        "El mismo depredador desde otro ángulo",
+        "Una segunda amenaza a menor tamaño",
+        "Una grabación de otras palomas",
+        "Una pantalla gris, sin señal de depredador"
+      ],
+      "correcta": 3,
+      "explicacion": "Funcionó como comparación. Algunas palomas también siguieron la mirada de sus compañeras hacia esa pantalla sin amenaza, un indicio de que la dirección de la mirada importaba.",
+      "ficha": "/nova/palomas-miradas-detectar-peligro",
+      "fuente": "https://doi.org/10.1371/journal.pbio.3004106"
+    },
+    {
+      "id": "nova-02-09",
+      "pregunta": "Además de la retirada de PFAS, ¿qué cambió en la membrana tras los 58 días?",
+      "opciones": [
+        "Ganó paladio sin añadirlo",
+        "Perdió alrededor de una décima parte de su paladio",
+        "Perdió casi todo el paladio en el primer día",
+        "El estudio no detectó pérdida de paladio"
+      ],
+      "correcta": 1,
+      "explicacion": "El estudio estimó una pérdida acumulada de paladio de aproximadamente el 10 %. Es un dato sobre la durabilidad del material, separado de la retirada y la desfluoración de los PFAS.",
+      "ficha": "/nova/pfas-filtrar-no-es-destruir",
+      "fuente": "https://doi.org/10.1073/pnas.2613985123"
+    },
+    {
+      "id": "nova-02-10",
+      "pregunta": "En fragmentos de la capa mineral del huevo de emú, ¿qué efecto tenían los pequeños conos de la cara interna?",
+      "opciones": [
+        "Actuaban como entallas microscópicas que concentraban la tensión",
+        "Hacían que la capa mineral recuperara su forma tras romperse",
+        "Repartían la tensión de manera uniforme por toda la capa mineral",
+        "Aumentaban la resistencia intrínseca del fragmento al cargarlo desde fuera"
+      ],
+      "correcta": 0,
+      "explicacion": "Sin la ayuda de la membrana y la geometría del huevo entero, el relieve de los conos concentra tensión. El fragmento mineral resulta menos resistente al cargarlo desde fuera que desde dentro.",
+      "ficha": "/nova/la-cascara-que-cede",
+      "fuente": "https://doi.org/10.1038/s41586-026-11323-8"
+    }
+  ]
+}
