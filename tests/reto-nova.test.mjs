@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { puntosRespuesta, validarReto } from '../src/lib/reto-nova.mjs';
 import { readFileSync } from 'node:fs';
-const reto = JSON.parse(readFileSync(new URL('../src/data/retos/2026-12-11.json', import.meta.url)));
+const reto = JSON.parse(readFileSync(new URL('../src/data/retos/2026-12-14.json', import.meta.url)));
 test('la rapidez suma, pero solo con acierto dentro del plazo', () => {
   assert.equal(puntosRespuesta(true, 20000), 1000);
   assert.equal(puntosRespuesta(true, 10000), 850);
