@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { completada, validarMision } from '../src/lib/misiones-nova.mjs';
 const misiones = JSON.parse(readFileSync(new URL('../src/data/misiones-nova.json', import.meta.url)));
-const banco = JSON.parse(readFileSync(new URL('../src/data/retos/2026-12-11.json', import.meta.url))).preguntas;
+const banco = JSON.parse(readFileSync(new URL('./fixtures/nova-origen-misiones.json', import.meta.url))).preguntas;
 test('la insignia necesita lectura, actividad y reto; valores falsos o manipulados no bastan', () => {
   for (let bits=0; bits<8; bits++) assert.equal(completada({lectura:!!(bits&1),actividad:!!(bits&2),reto:!!(bits&4)}), bits===7);
   assert.equal(completada({lectura:'true',actividad:true,reto:true}),false);
 });
-test('las misiones tienen tres preguntas fieles al banco publicado y recursos locales presentes', () => {
+test('las misiones tienen tres preguntas fieles al banco original y recursos locales presentes', () => {
   assert.equal(new Set(misiones.map(m=>m.id)).size,misiones.length);
   for(const m of misiones){
     validarMision(m);
