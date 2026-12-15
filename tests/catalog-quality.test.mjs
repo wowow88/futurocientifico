@@ -18,3 +18,10 @@ test('completar fechas sin sobrescribir traducciones o aceptar otro título',()=
  const [b]=deduplicarArticulos([old,{...incoming,title:'Another article'}]);assert.equal(b.date,'');assert.equal(b.title_es,old.title_es);
  const [c]=deduplicarArticulos([{...old,date:'2025-01-01',published:'2025-01-01T00:00:00Z'},incoming]);assert.equal(c.date,'2025-01-01');
 });
+
+test('las revistas incorporadas reconocen títulos ingleses breves sin alterar los ya traducidos',()=>{
+ for(const source of ['Nature Physics','PLOS Biology','Science Advances','Scientific Reports','Physical Review Letters','Journal of the American Chemical Society','Environmental Science & Technology','Current Biology']) {
+  assert.equal(pendingTranslation({title:'Quantum coherence',title_es:'Quantum coherence',source}),true);
+  assert.equal(pendingTranslation({title:'Quantum coherence',title_es:'Coherencia cuántica',source}),false);
+ }
+});
