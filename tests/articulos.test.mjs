@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { limpiarUrl, deduplicarArticulos } from '../src/lib/identidad-articulos.mjs';
+import { limpiarUrl, deduplicarArticulos, identidadArticulo, urlPublicacionAmbigua } from '../src/lib/identidad-articulos.mjs';
 
 test('la limpieza conserva parámetros que identifican artículos y elimina seguimiento', () => {
   assert.equal(limpiarUrl('https://example.org/view?id=42&utm_source=instagram#top'), 'https://example.org/view?id=42');
@@ -81,4 +81,23 @@ test('una ventana RSS corta no borra el histórico ni su traducción', async () 
     assert.equal(JSON.parse(fs.readFileSync(output, 'utf8')).length, 2);
 
   } finally { fs.rmSync(directory, { recursive: true, force: true }); }
+});
+
+test('PLOS conserva id y distingue dos DOI; URL genérica se rechaza', () => {
+  const x = 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364600&utm_source=rss';
+  const y = 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364541';
+  assert.match(limpiarUrl(x), /id=/);
+  assert.notEqual(identidadArticulo({url:x}), identidadArticulo({url:y}));
+  assert.equal(identidadArticulo({url:x}), identidadArticulo({url:'https://doi.org/10.1371/journal.pone.0364600'}));
+  assert.equal(urlPublicacionAmbigua('https://journals.plos.org/plosone/article'), true);
+  assert.equal(limpiarUrl('https://journals.plos.org/plosone/article'), '');
+});
+test('un conflicto de título original no cruza traducción, fecha ni procedencia', () => {
+  const old = {title:'Study A',title_es:'Estudio A',url:'https://example.org/article/1',date:'2025-08-15'};
+  const incoming = {title:'Study B',title_es:'Estudio B',url:old.url,date:'2026-12-14'};
+  const [saved] = deduplicarArticulos([old,incoming]);
+  assert.equal(saved.title,old.title);
+  assert.equal(saved.title_es,old.title_es);
+  assert.equal(saved.date,old.date);
+  assert.deepEqual(saved.title_conflicts,[incoming]);
 });

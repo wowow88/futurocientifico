@@ -1,8 +1,17 @@
 // Preserve functional query parameters; discard only known tracking parameters.
+export function urlPublicacionAmbigua(value) {
+  try {
+    const u = new URL(value);
+    return u.hostname === 'journals.plos.org' && /^\/[^/]+\/article(?:\/file)?\/?$/.test(u.pathname) &&
+      !/^10\.1371\/journal\.[a-z]+\.\d+$/i.test(u.searchParams.get('id') || '');
+  } catch { return false; }
+}
+const normalizedTitle = value => String(value || '').replace(/<[^>]*>/g, '').replace(/&amp;/gi, '&').replace(/\s+/g,' ').trim().toLowerCase();
+
 export function limpiarUrl(value) {
   try {
     const url = new URL(value);
-    if (!['https:', 'http:'].includes(url.protocol)) return '';
+    if (!['https:', 'http:'].includes(url.protocol) || urlPublicacionAmbigua(url.href)) return '';
     url.hash = '';
     for (const key of [...url.searchParams.keys()]) {
       if (/^utm_/i.test(key) || /^(fbclid|gclid|mc_cid|mc_eid)$/i.test(key)) url.searchParams.delete(key);
@@ -14,7 +23,8 @@ export function limpiarUrl(value) {
 
 export function identidadArticulo(item) {
   const url = limpiarUrl(item.url || item.link || '');
-  const doi = String(item.doi || url.match(/\/(?:doi\/(?:abs\/|full\/|pdf\/)?)(10\.[^?#]+)/i)?.[1] ||
+  const plosDoi = url && new URL(url).hostname === 'journals.plos.org' ? new URL(url).searchParams.get('id') : '';
+  const doi = String(item.doi || plosDoi || url.match(/\/(?:doi\/(?:abs\/|full\/|pdf\/)?)(10\.[^?#]+)/i)?.[1] ||
     (/^https?:\/\/(?:dx\.)?doi\.org\/(10\.[^?#]+)/i.exec(url)?.[1] ?? '')).toLowerCase();
   if (doi) return 'doi:' + doi.replace(/^https?:\/\/(?:dx\.)?doi\.org\//, '');
   if (!url) return '';
@@ -36,11 +46,20 @@ export function deduplicarArticulos(items) {
       if (key) unique.set(key, item);
       continue;
     }
-    // Keep provenance when aliases of the same publication are consolidated.
-    previous.source_urls = [...new Set([
-      previous.url, ...(previous.source_urls || []), item.url, ...(item.source_urls || []),
-    ].filter(Boolean))];
-    if (previous.title === item.title && (!previous.title_es || previous.title_es === previous.title) && item.title_es && item.title_es !== item.title) {
+    if (normalizedTitle(previous.title) !== normalizedTitle(item.title)) {
+      const { title_conflicts, ...candidate } = item;
+      const conflicts = [...(previous.title_conflicts || []), ...(title_conflicts || []), candidate];
+      previous.title_conflicts = [...new Map(conflicts.map(x => [JSON.stringify(x), x])).values()];
+      console.warn(`::warning::Conflicto de identidad de artículo: ${previous.url} | ${previous.title} / ${item.title}`);
+      continue;
+    }
+    if (previous.title_conflicts || item.title_conflicts) {
+      previous.title_conflicts = [...new Map([...(previous.title_conflicts || []), ...(item.title_conflicts || [])].map(x => [JSON.stringify(x), x])).values()];
+    }
+    // Only keep aliases when there is real provenance beyond the canonical URL.
+    const aliases = [...new Set([previous.url, ...(previous.source_urls || []), item.url, ...(item.source_urls || [])].filter(Boolean))];
+    if (aliases.length > 1 || previous.source_urls || item.source_urls) previous.source_urls = aliases;
+    if (normalizedTitle(previous.title) === normalizedTitle(item.title) && (!previous.title_es || previous.title_es === previous.title) && item.title_es && item.title_es !== item.title) {
       previous.title_es = item.title_es;
     }
   }

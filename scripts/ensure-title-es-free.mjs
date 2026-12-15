@@ -114,7 +114,7 @@ function applyTranslation(item, text) {
 // === IDIOMA ===
 const EN_SOURCES = new Set([
   'Nature','Science.org','arXiv','PubMed','Phys.org',
-  'Scientific American','New Scientist'
+  'Scientific American','New Scientist','Science News','Science News Explores','Sci.News','ScienceDaily (Top)','Phys.org (Latest)','PLOS ONE','NASA (Top News)','ESA (Top News)','SciPost Publications','SciPost News','Undark Magazine','Nature News'
 ]);
 
 function isProbablyEnglish(text, source) {
@@ -132,7 +132,7 @@ function needsTranslation(item) {
   const t  = cleanText(item.title || '');
   const te = cleanText(item.title_es || '');
   if (!t || !isProbablyEnglish(t, item.source)) return false;
-  if (!te) return true;
+  if (!te || isBadTranslation(te)) return true;
   return norm(te) === norm(t);
 }
 
