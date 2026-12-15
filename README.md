@@ -1,55 +1,58 @@
-# FuturoCientífico 🌟
+# FuturoCientífico
 
-> Plataforma educativa que acerca la ciencia a las nuevas generaciones.
+**Divulgación científica en español, artículos de actualidad, NOVA y recursos educativos de ciencia.**
 
-## 🚀 ¿Qué es?
+🌐 **Web oficial:** [futurocientifico.es](https://futurocientifico.es) · [Instagram](https://www.instagram.com/futurocientifico2025/)
 
-**FuturoCientífico** es una web construida con Astro + TailwindCSS para:
+FuturoCientífico acerca la investigación y el pensamiento científico a estudiantes, docentes y cualquier persona curiosa. Combina una selección automatizada de publicaciones científicas con contenidos de divulgación y actividades interactivas.
 
-- Publicar noticias científicas automatizadas (desde arXiv, Nature, etc.)
-- Ofrecer formación: rutas científicas, orientación y recursos
-- Monetizar de forma ética (donaciones, afiliación, ebooks)
+## Qué encontrarás
 
-## 📁 Estructura
+- **Artículos científicos:** catálogo actualizado desde CurioScience, con enlace a la fuente original y traducción al español cuando está disponible.
+- **NOVA:** fichas de divulgación con infografías, explicación y fuentes científicas.
+- **Reto NOVA:** diez preguntas por edición semanal, con modo práctica y récords locales.
+- **Misiones NOVA:** recorridos de lectura, actividad y minirreto.
+- **Recursos y formación:** materiales y orientación en materias científicas.
 
-- `/pages/` → Rutas del sitio (formación, artículos, etc.)
-- `/src/components/` → Componentes visuales reutilizables
-- `/content/es/` → Artículos en español (Markdown)
-- `/public/` → Assets (favicon, logo, manifest, json dinámico)
+## Arquitectura
 
-## 💻 Tecnologías
+- `src/pages/`: rutas de Astro.
+- `src/components/`: componentes reutilizables.
+- `src/data/`: datos de fichas, retos y misiones.
+- `public/articles_enriched.json`: catálogo público de artículos.
+- `scripts/`: enriquecimiento, traducción, verificación y automatización.
+- `tests/`: pruebas de regresión; GitHub Actions ejecuta controles antes de publicar.
 
-- Astro
-- TailwindCSS
-- GitHub Actions (automatización)
-- RSS Feeds + Markdown + JSON
-- PWA con Service Worker, manifest y soporte offline
+Astro 4, Tailwind CSS, Node.js 24, GitHub Actions y Vercel.
 
-## 🧪 Comandos básicos
+## Desarrollo y comprobaciones
 
 ```bash
-pnpm install
-pnpm dev        # Desarrollo local
-pnpm build      # Compilación para producción
+npm ci
+npm run dev
+npm run build
+node --test tests/*.test.mjs
+node scripts/validar-datos.mjs
+node scripts/audit-catalog.mjs public/articles_enriched.json
 ```
 
-## 🔄 Automatizaciones destacadas
+## Actualización automática del catálogo
 
-scripts/enrich-articles.js → Mejora de artículos científicos (articles_enriched.json)
+[CurioScience](https://github.com/wowow88/curioscience) recopila las fuentes. El flujo `.github/workflows/articles.yml` importa su catálogo, conserva el histórico, enriquece metadatos y completa títulos pendientes con servicios gratuitos configurados.
 
-Workflow: articles.yml (actualización y traducción de artículos científicos)
+- Identidad por DOI o URL con parámetros funcionales; nunca se fusionan traducciones de títulos originales distintos.
+- Se preservan traducciones válidas y fechas conocidas; una fecha ausente puede completarse a partir del mismo artículo con datos comprobados.
+- Los originales se conservan cuando no hay traducción fiable. Los recuentos de títulos iguales no equivalen a errores; la clasificación automática es heurística.
+- Los avisos de corrección y retractación se conservan identificados como tales.
+- Los datos de auditoría histórica y las fuentes de verificación están en `docs/`.
 
-## 📄 Licencias
+El despliegue de producción se realiza desde `main` en Vercel; los cambios se prueban mediante pull requests. No se incluyen credenciales en el repositorio.
 
-Código fuente: MIT License
+## Licencias
 
-Contenido educativo y artículos: Creative Commons BY-NC-SA 4.0
+Código fuente: MIT License. Contenido educativo y artículos propios: Creative Commons BY-NC-SA 4.0. Las fuentes y materiales de terceros conservan sus licencias respectivas.
 
-## 🌐 Sitio en producción
-
-https://futurocientifico.vercel.app
-
-## ☕ Apóyanos
+## Apóyanos
 
 https://buymeacoffee.com/futurociene
 

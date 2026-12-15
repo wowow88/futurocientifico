@@ -110,7 +110,8 @@ jobs:
         working-directory: futurocientifico
         run: |
           node scripts/validar-datos.mjs
-          node --test tests/articulos.test.mjs
+          node --test tests/articulos.test.mjs tests/catalog-quality.test.mjs
+          node scripts/audit-catalog.mjs public/articles_enriched.json
 
       - name: "Commit & push (solo enriched) — seguro"
         working-directory: futurocientifico
