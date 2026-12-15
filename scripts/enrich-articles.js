@@ -7,7 +7,7 @@
 //  - Limpiar HTML/entidades y evitar propagar traducciones rotas a tags/categorías.
 
 import fs from 'fs';
-import { limpiarUrl, deduplicarArticulos } from '../src/lib/identidad-articulos.mjs';
+import { limpiarUrl, deduplicarArticulos, urlPublicacionAmbigua } from '../src/lib/identidad-articulos.mjs';
 import path from 'path';
 
 // Permite ajustar rutas por ENV, con default compatibles con tu proyecto actual
@@ -134,11 +134,13 @@ const previous = previousPath && fs.existsSync(previousPath)
   ? JSON.parse(fs.readFileSync(previousPath, 'utf8')) : [];
 if (!Array.isArray(previous)) throw new Error('El archivo histórico no es una lista.');
 // An RSS window is not a replacement for the complete historical archive.
-const articles = [...incoming, ...previous];
+// Preserve existing original titles, dates and translations; use incoming only to fill gaps or add titles.
+const articles = [...previous, ...incoming];
 
 // === Transformación ===
 const cleaned = articles.map((a) => {
   // Campos base
+  if (urlPublicacionAmbigua(a.url || a.link || '')) throw new Error(`URL de publicación ambigua: ${a.title}`);
   const title = cleanText(a.title || '');
   const rawTitleEs = cleanText(a.title_es || '');
   const title_es = looksBadTitle(rawTitleEs) ? '' : rawTitleEs;
@@ -161,6 +163,8 @@ const cleaned = articles.map((a) => {
     title,
     title_es,
     ...(a.source_urls ? { source_urls: a.source_urls } : {}),
+    ...(a.title_conflicts ? { title_conflicts: a.title_conflicts } : {}),
+    ...(a.doi ? { doi: a.doi } : {}),
     url,
     source,
     published: pubISO,

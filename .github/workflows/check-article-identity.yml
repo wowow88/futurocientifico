@@ -1,0 +1,21 @@
+name: Check article identity
+on:
+  pull_request:
+    paths:
+      - 'public/articles_enriched.json'
+      - 'scripts/**'
+      - 'src/lib/identidad-articulos.mjs'
+      - 'tests/articulos.test.mjs'
+      - '.github/workflows/check-article-identity.yml'
+permissions:
+  contents: read
+jobs:
+  article-identity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: node --test tests/articulos.test.mjs
+      - run: node scripts/validar-datos.mjs
