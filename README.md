@@ -38,7 +38,7 @@ node scripts/audit-catalog.mjs public/articles_enriched.json
 
 ## Actualización automática del catálogo
 
-[CurioScience](https://github.com/wowow88/curioscience) recopila las fuentes. El flujo `.github/workflows/articles.yml` importa su catálogo, conserva el histórico, enriquece metadatos y completa títulos pendientes con servicios gratuitos configurados.
+[CurioScience](https://github.com/wowow88/curioscience) recopila las fuentes. CurioScience incluye 18 revistas adicionales con DOI, ISSN y fecha contrastados mediante Crossref ([revistas y política de consulta](https://github.com/wowow88/curioscience/blob/main/docs/research-sources-2026-12-15.md)). El flujo `.github/workflows/articles.yml` importa su catálogo, conserva el histórico, enriquece metadatos y completa títulos pendientes con servicios gratuitos configurados.
 
 - Identidad por DOI o URL con parámetros funcionales; nunca se fusionan traducciones de títulos originales distintos.
 - Se preservan traducciones válidas y fechas conocidas; una fecha ausente puede completarse a partir del mismo artículo con datos comprobados.
