@@ -3,6 +3,7 @@
 import fs from 'fs';
 import { identidadArticulo } from '../src/lib/identidad-articulos.mjs';
 import path from 'path';
+import { languageHint, pendingTranslation, invalidTranslation } from './catalog-language.mjs';
 
 // === CONFIG ===
 const IN_PATH  = process.env.ARTICLES_IN  || 'public/articles_enriched.json';
@@ -60,7 +61,7 @@ function cleanText(text = '') {
 function isBadTranslation(text = '') {
   const t = cleanText(text).toLowerCase();
 
-  if (!t) return true;
+  if (invalidTranslation(t)) return true;
 
   if (t.includes('error 500')) return true;
   if (t.includes('server error')) return true;
@@ -82,9 +83,6 @@ function isSuspiciousTranslation(original = '', translated = '', source = '') {
 
   if (!t) return true;
 
-  // palabras absurdas para ciencia
-  const weirdWords = ['abrigo','chaqueta','falda','camiseta','pantalón'];
-  if (weirdWords.some(w => t.includes(w))) return true;
 
   // mezcla rara inglés-español
   const englishWords = ['storm','flood','research','study','scientist','data'];
@@ -98,6 +96,8 @@ function isSuspiciousTranslation(original = '', translated = '', source = '') {
   // casos concretos conocidos
   if (o.includes('kona') && t.includes('abrigo')) return true;
 
+  if (languageHint(translated, '') === 'en') return true;
+  if (t.length < o.length * 0.3 || t.length > o.length * 3) return true;
   return false;
 }
 
@@ -112,29 +112,8 @@ function applyTranslation(item, text) {
 }
 
 // === IDIOMA ===
-const EN_SOURCES = new Set([
-  'Nature','Science.org','arXiv','PubMed','Phys.org',
-  'Scientific American','New Scientist','Science News','Science News Explores','Sci.News','ScienceDaily (Top)','Phys.org (Latest)','PLOS ONE','NASA (Top News)','ESA (Top News)','SciPost Publications','SciPost News','Undark Magazine','Nature News'
-]);
-
-function isProbablyEnglish(text, source) {
-  if (['IAC', 'CNIC', 'CNIO', 'ISCIII', 'Newton (Derivada)'].includes((source || '').trim())) return false;
-  if (EN_SOURCES.has((source || '').trim())) return true;
-
-  const t = ` ${text.toLowerCase()} `;
-  if (/[áéíóúüñ]/i.test(t)) return false;
-
-  return [' the ',' of ',' and ',' for ',' with ',' from ',' in ',' on ',' to ']
-    .some(w => t.includes(w));
-}
-
-function needsTranslation(item) {
-  const t  = cleanText(item.title || '');
-  const te = cleanText(item.title_es || '');
-  if (!t || !isProbablyEnglish(t, item.source)) return false;
-  if (!te || isBadTranslation(te)) return true;
-  return norm(te) === norm(t);
-}
+function isProbablyEnglish(text, source) { return languageHint(text, source) === 'en'; }
+function needsTranslation(item) { return pendingTranslation(item); }
 
 // === FETCH ===
 async function fetchWithTO(url, opts = {}) {
@@ -183,6 +162,7 @@ async function translateWithLibre(text) {
       body: JSON.stringify({ q:text, source:'auto', target:'es', format:'text' })
     });
 
+    if (res.status === 429) cuotaAgotada = true;
     if (!res.ok) return { ok:false, text:'', same:false };
 
     const data = await res.json().catch(() => ({}));

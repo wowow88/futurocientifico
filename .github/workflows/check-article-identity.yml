@@ -17,5 +17,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-      - run: node --test tests/articulos.test.mjs
+      - run: node --test tests/articulos.test.mjs tests/catalog-quality.test.mjs
       - run: node scripts/validar-datos.mjs
+      - run: node scripts/audit-catalog.mjs public/articles_enriched.json

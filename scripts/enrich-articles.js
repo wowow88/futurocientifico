@@ -148,8 +148,8 @@ const cleaned = articles.map((a) => {
   const source = cleanText(a.source || '');
 
   // Fecha/publicación
-  const pubISO = toISO(a.published) || (a.date ? `${a.date}T00:00:00.000Z` : '');
-  const date = cleanText(a.date || '') || toDateShort(pubISO);
+  const pubISO = toISO(a.published) || toISO(a.date);
+  const date = toDateShort(pubISO);
 
   // Elegimos el mejor título disponible para categoría/tags
   const safeTitle = title_es || title;
@@ -165,6 +165,8 @@ const cleaned = articles.map((a) => {
     ...(a.source_urls ? { source_urls: a.source_urls } : {}),
     ...(a.title_conflicts ? { title_conflicts: a.title_conflicts } : {}),
     ...(a.doi ? { doi: a.doi } : {}),
+    ...(a.date_source ? { date_source: a.date_source } : {}),
+    ...(a.publication_type ? { publication_type: a.publication_type } : /^correction:/i.test(title) ? { publication_type: 'correction' } : /^retraction:/i.test(title) ? { publication_type: 'retraction' } : {}),
     url,
     source,
     published: pubISO,

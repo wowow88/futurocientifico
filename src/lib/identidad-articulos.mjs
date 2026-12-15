@@ -56,6 +56,13 @@ export function deduplicarArticulos(items) {
     if (previous.title_conflicts || item.title_conflicts) {
       previous.title_conflicts = [...new Map([...(previous.title_conflicts || []), ...(item.title_conflicts || [])].map(x => [JSON.stringify(x), x])).values()];
     }
+    // A verified missing publication date can be filled from the same original title.
+    if (!previous.date && !previous.published && item.date && item.published) {
+      previous.date = item.date;
+      previous.published = item.published;
+      if (item.date_source) previous.date_source = item.date_source;
+    }
+    if (!previous.publication_type && item.publication_type) previous.publication_type = item.publication_type;
     // Only keep aliases when there is real provenance beyond the canonical URL.
     const aliases = [...new Set([previous.url, ...(previous.source_urls || []), item.url, ...(item.source_urls || [])].filter(Boolean))];
     if (aliases.length > 1 || previous.source_urls || item.source_urls) previous.source_urls = aliases;
