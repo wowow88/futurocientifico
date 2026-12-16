@@ -50,5 +50,38 @@
       "url": "https://www.instagram.com/p/Dg4mWbCtvf2/",
       "fecha": "2026-12-13"
     }
+  },
+  {
+    "slug": "ejercicio-sueno-memoria",
+    "titulo": "30 horas sin dormir: ¿qué ayuda a recordar?",
+    "categoria": "Neurociencia",
+    "resumen": "Tras 30 horas despiertos, el ciclismo y una oportunidad de siesta se asociaron con más imágenes antiguas reconocidas que el reposo. El ejercicio no sustituye al sueño.",
+    "parrafos": [
+      "Lotlikar y su equipo analizaron a 53 adultos jóvenes sanos tras 30 horas de vigilia. Los asignaron aleatoriamente a tres grupos: reposo (17), 20 minutos de ciclismo (18) y una oportunidad de siesta de 90 minutos (18). Después observaron 150 imágenes y tres días más tarde realizaron una prueba de reconocimiento.",
+      "El porcentaje medio de imágenes previamente vistas reconocidas fue del 46 % con reposo, del 56 % con ejercicio y del 57 % con oportunidad de siesta. Esta medida de aciertos no equivale a una mejora significativa de la capacidad de distinguir imágenes antiguas de las nuevas (d′). Tampoco se demostró que ejercicio y siesta fueran equivalentes.",
+      "Los registros electroencefalográficos mostraron asociaciones distintas durante el reconocimiento: en el grupo de ejercicio destacó la amplitud de la respuesta P300, relacionada con el procesamiento de información; tras la siesta, la sincronización de las oscilaciones theta. Son correlaciones dentro de cada grupo, no pruebas de un mecanismo causal. El grupo de siesta también refirió menor fatiga.",
+      "Los resultados corresponden a una tarea concreta de memoria visual en adultos jóvenes sanos en condiciones de laboratorio. No justifican privarse de sueño ni utilizar ejercicio en sustitución del descanso."
+    ],
+    "fuente": "https://doi.org/10.1073/pnas.2528246123",
+    "imagen": "/nova/memoria/lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/memoria/lamina-1.webp",
+        "alt": "Experimento de memoria visual tras 30 horas de vigilia: reposo, 46 %; ejercicio, 56 %; oportunidad de siesta, 57 % de imágenes antiguas reconocidas. El ejercicio no sustituye al sueño.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/memoria/lamina-2.webp",
+        "alt": "Asociaciones electroencefalográficas: P300 tras ejercicio y oscilaciones theta tras oportunidad de siesta. Correlaciones dentro de cada grupo, sin demostrar causalidad ni equivalencia entre intervenciones.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhBc7DikyGA/",
+      "fecha": "2026-12-16"
+    }
   }
 ]
