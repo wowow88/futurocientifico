@@ -83,5 +83,37 @@
       "url": "https://www.instagram.com/p/DhBc7DikyGA/",
       "fecha": "2026-12-16"
     }
+  },
+  {
+    "slug": "celulas-solares-tandem-perovskita-organico",
+    "titulo": "¿Por qué apilar dos células solares?",
+    "categoria": "Energía y materiales",
+    "resumen": "Una célula tándem de perovskita y material orgánico alcanza el 26,2 % de eficiencia certificada gracias a una estrategia de homogeneización de haluros.",
+    "parrafos": [
+      "Chen y su equipo incorporaron rubidio (Rb⁺) y dimetilamonio (DMA⁺) a una perovskita rica en bromuro para favorecer una distribución más homogénea del yoduro y el bromuro desde la nucleación. La célula tándem combina esta perovskita de banda prohibida ancha con un semiconductor orgánico para aprovechar regiones complementarias del espectro solar.",
+      "El dispositivo alcanzó una eficiencia experimental del 26,7 % y una eficiencia certificada del 26,2 %, con una tensión de circuito abierto de 2,21 V. Conservó aproximadamente el 80 % de su eficiencia inicial después de 1.000 horas de iluminación continua en el ensayo de laboratorio ISOS-L-1.",
+      "Estos resultados corresponden a un prototipo de laboratorio, no a un récord mundial de eficiencia ni a un producto comercial. El ensayo no permite predecir su vida útil en condiciones reales de uso."
+    ],
+    "fuente": "https://doi.org/10.1038/s41467-026-80470-3",
+    "imagen": "/nova/perovskita/lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/perovskita/lamina-1.webp",
+        "alt": "Célula solar tándem de perovskita y semiconductor orgánico; eficiencia certificada del 26,2 %, experimental del 26,7 % y tensión en circuito abierto de 2,21 V.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/perovskita/lamina-2.webp",
+        "alt": "Esquema de segregación y homogeneización de haluros. El tándem conservó aproximadamente el 80 % de la eficiencia inicial tras 1.000 horas de iluminación continua en laboratorio.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhD7G9jE350/",
+      "fecha": "2026-12-17"
+    }
   }
 ]
