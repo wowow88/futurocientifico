@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-21",
+  "titulo": "Del cerebro al Sol: memoria y células tándem",
+  "fecha": "2026-12-21",
+  "descripcion": "Diez preguntas sobre memoria tras una noche sin dormir y un prototipo que combina dos tipos de células solares.",
+  "preguntas": [
+    {
+      "id": "nova-03-01",
+      "pregunta": "¿Cómo se decidió quién pedaleaba, descansaba o tenía la opción de dormir?",
+      "opciones": [
+        "Por el nivel de fatiga",
+        "Por asignación al azar",
+        "Por preferencia personal",
+        "Por su puntuación en memoria"
+      ],
+      "correcta": 1,
+      "explicacion": "Los investigadores distribuyeron al azar a los participantes entre los tres grupos. Así redujeron el sesgo de que cada persona eligiera su intervención.",
+      "ficha": "/nova/ejercicio-sueno-memoria",
+      "fuente": "https://doi.org/10.1073/pnas.2528246123"
+    },
+    {
+      "id": "nova-03-02",
+      "pregunta": "¿Para qué se apilan dos células en un tándem solar?",
+      "opciones": [
+        "Para que ambas capten exactamente las mismas longitudes de onda",
+        "Para aprovechar regiones complementarias del espectro",
+        "Para que el dispositivo solo use la luz ultravioleta",
+        "Para almacenar la electricidad en la propia célula"
+      ],
+      "correcta": 1,
+      "explicacion": "Los dos semiconductores responden a regiones distintas de la luz solar; combinarlos permite aprovechar mejor el espectro.",
+      "ficha": "/nova/celulas-solares-tandem-perovskita-organico",
+      "fuente": "https://doi.org/10.1038/s41467-026-80470-3"
+    },
+    {
+      "id": "nova-03-03",
+      "pregunta": "¿Cuándo se hizo la prueba de reconocimiento de imágenes?",
+      "opciones": [
+        "Antes de asignar los grupos",
+        "Durante los 20 minutos de ciclismo",
+        "Tres días después de verlas",
+        "Nada más terminar de verlas"
+      ],
+      "correcta": 2,
+      "explicacion": "La prueba se hizo tres días después y mezcló imágenes ya vistas con otras que los participantes no habían visto antes.",
+      "ficha": "/nova/ejercicio-sueno-memoria",
+      "fuente": "https://doi.org/10.1073/pnas.2528246123"
+    },
+    {
+      "id": "nova-03-04",
+      "pregunta": "¿Qué dos materiales activos combinó el prototipo del estudio?",
+      "opciones": [
+        "Silicio cristalino y silicio amorfo",
+        "Perovskita y otro material de perovskita",
+        "Perovskita y un semiconductor orgánico",
+        "Silicio y un semiconductor orgánico"
+      ],
+      "correcta": 2,
+      "explicacion": "La capa de perovskita de banda prohibida ancha se combinó con una célula orgánica, no con silicio.",
+      "ficha": "/nova/celulas-solares-tandem-perovskita-organico",
+      "fuente": "https://doi.org/10.1038/s41467-026-80470-3"
+    },
+    {
+      "id": "nova-03-05",
+      "pregunta": "¿Qué pasó al contar también las veces que alguien confundía una imagen nueva con una ya vista?",
+      "opciones": [
+        "El ciclismo mostró una ventaja significativa para distinguir ambos tipos de imagen",
+        "No se detectó una diferencia significativa entre los grupos al distinguir ambos tipos de imagen",
+        "La oportunidad de siesta mostró una ventaja significativa para distinguir ambos tipos de imagen",
+        "El reposo mostró una ventaja significativa para distinguir ambos tipos de imagen"
+      ],
+      "correcta": 1,
+      "explicacion": "Los grupos de ejercicio y de siesta reconocieron más imágenes ya vistas que el de reposo, pero el índice que combina aciertos y falsas alarmas no mostró diferencias significativas entre grupos.",
+      "ficha": "/nova/ejercicio-sueno-memoria",
+      "fuente": "https://doi.org/10.1073/pnas.2528246123"
+    },
+    {
+      "id": "nova-03-06",
+      "pregunta": "¿Qué incorporó el equipo para distribuir mejor el yoduro y el bromuro?",
+      "opciones": [
+        "Sodio y metilamonio",
+        "Litio y formamidinio",
+        "Potasio y amonio",
+        "Rubidio y dimetilamonio"
+      ],
+      "correcta": 3,
+      "explicacion": "El estudio introdujo ambos iones para favorecer una mezcla más uniforme de los haluros desde la formación del cristal.",
+      "ficha": "/nova/celulas-solares-tandem-perovskita-organico",
+      "fuente": "https://doi.org/10.1038/s41467-026-80470-3"
+    },
+    {
+      "id": "nova-03-07",
+      "pregunta": "¿En qué población se hizo el experimento sobre sueño y reconocimiento de imágenes?",
+      "opciones": [
+        "Personas mayores con insomnio",
+        "Adolescentes deportistas",
+        "Adultos jóvenes sanos",
+        "Trabajadores con turnos nocturnos"
+      ],
+      "correcta": 2,
+      "explicacion": "El análisis de la prueba de reconocimiento incluyó a 53 adultos jóvenes sanos. No podemos dar por hecho que el resultado se repita en otras edades o en personas con trastornos del sueño.",
+      "ficha": "/nova/ejercicio-sueno-memoria",
+      "fuente": "https://doi.org/10.1073/pnas.2528246123"
+    },
+    {
+      "id": "nova-03-08",
+      "pregunta": "¿Cuál fue la eficiencia certificada del dispositivo tándem?",
+      "opciones": [
+        "26,7 %",
+        "22,1 %",
+        "26,2 %",
+        "80 %"
+      ],
+      "correcta": 2,
+      "explicacion": "El valor certificado fue del 26,2 %; el 26,7 % era el valor medido por el equipo en el experimento.",
+      "ficha": "/nova/celulas-solares-tandem-perovskita-organico",
+      "fuente": "https://doi.org/10.1038/s41467-026-80470-3"
+    },
+    {
+      "id": "nova-03-09",
+      "pregunta": "Los grupos de ejercicio y de siesta tuvieron resultados de aciertos parecidos. ¿Qué conclusión es válida?",
+      "opciones": [
+        "Se demostró que ambas intervenciones son equivalentes",
+        "No se demostró la equivalencia entre ambas intervenciones",
+        "Las dos intervenciones produjeron exactamente el mismo patrón cerebral",
+        "El ejercicio puede sustituir al descanso habitual"
+      ],
+      "correcta": 1,
+      "explicacion": "No detectar una diferencia estadísticamente significativa no equivale a demostrar equivalencia; el ensayo no avala sustituir el sueño por ejercicio.",
+      "ficha": "/nova/ejercicio-sueno-memoria",
+      "fuente": "https://doi.org/10.1073/pnas.2528246123"
+    },
+    {
+      "id": "nova-03-10",
+      "pregunta": "El tándem conservó cerca del 80 % tras 1.000 horas de iluminación. ¿El 80 % de qué?",
+      "opciones": [
+        "De la luz solar convertida en electricidad",
+        "De la eficiencia que tenía al principio del ensayo",
+        "De la carga eléctrica que podía almacenar",
+        "De las horas que duraría en un tejado"
+      ],
+      "correcta": 1,
+      "explicacion": "El porcentaje expresa retención relativa en una prueba de laboratorio. No es una eficiencia absoluta del 80 % ni una predicción de vida útil en exteriores.",
+      "ficha": "/nova/celulas-solares-tandem-perovskita-organico",
+      "fuente": "https://doi.org/10.1038/s41467-026-80470-3"
+    }
+  ]
+}
