@@ -125,4 +125,4 @@ const jsonLd = {
 <meta name="twitter:image" content={ogImageUrl} />
 <meta name="twitter:image:alt" content={title} />
 
-<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />

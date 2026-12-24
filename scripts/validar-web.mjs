@@ -26,7 +26,7 @@ for (const file of files) {
   }
   if (/<title>|<meta\b|<link\b[^>]*rel="canonical"/.test(html.slice(html.indexOf('</head>') + 7))) errors.push(file + ': metadatos fuera de head');
   for (const [image] of html.matchAll(/<img\b[^>]*>/g)) {
-    if (!/\balt=/.test(image)) errors.push(file + ': imagen sin atributo alt');
+    if (!/\salt(?=\s|=|\/?>)/i.test(image)) errors.push(file + ': imagen sin atributo alt');
   }
   for (const [, ref] of html.matchAll(/(?:href|src)="(\/(?!\/)[^"]*)"/g)) {
     if (!exists(ref.replaceAll('&amp;', '&'))) errors.push(file + ': referencia inexistente ' + ref);

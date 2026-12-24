@@ -1,14 +1,8 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
-import mdx from '@astrojs/mdx';
 
 export default defineConfig({
   site: 'https://futurocientifico.es',
   trailingSlash: 'never',
-  output: 'static', // 🔑 fuerza modo estático
-
-  integrations: [
-    tailwind(),
-    mdx()
-  ]
+  output: 'static',
+  server: { host: '127.0.0.1' },
 });
