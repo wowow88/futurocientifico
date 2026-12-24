@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    # Tailwind 4 requires a coordinated PostCSS/CSS migration and visual tests.
+    # Keep minor/patch proposals and independent security monitoring enabled.
+    ignore:
+      - dependency-name: tailwindcss
+        update-types: ["version-update:semver-major"]
     groups:
       npm-compatible:
         update-types: [minor, patch]
