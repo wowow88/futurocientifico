@@ -12,7 +12,7 @@ import { publicaciones } from '../lib/articulos';
 import { destacadoNova } from "../data/destacado-nova";
 import { fichasNova } from "../lib/fichas-nova";
 
-const SITE = import.meta.env.PUBLIC_SITE;
+const SITE = (Astro.site?.origin ?? "https://futurocientifico.es");
 
 const latestArticles = publicaciones.slice(0, 3);
 const ultimasFichas = fichasNova.filter(pieza => pieza.ficha !== destacadoNova.ficha).slice(0, 3);

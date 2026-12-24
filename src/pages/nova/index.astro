@@ -7,7 +7,7 @@ import Layout from "../../layouts/Layout.astro";
 import Seo from "../../components/Seo.astro";
 import { fichasNova } from "../../lib/fichas-nova";
 
-const SITE = import.meta.env.PUBLIC_SITE;
+const SITE = (Astro.site?.origin ?? "https://futurocientifico.es");
 
 interface ContenidoNova {
   titulo: string;
