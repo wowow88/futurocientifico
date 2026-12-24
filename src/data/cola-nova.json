@@ -115,5 +115,73 @@
       "url": "https://www.instagram.com/p/DhD7G9jE350/",
       "fecha": "2026-12-17"
     }
+  },
+  {
+    "slug": "renos-superpoder-visual",
+    "titulo": "El superpoder visual de los renos",
+    "categoria": "Biología animal",
+    "resumen": "Especial Nochebuena: los renos cambian el reflejo del fondo ocular con las estaciones y su retina responde a la radiación ultravioleta.",
+    "parrafos": [
+      "El reno ártico (Rangifer tarandus) vive sometido a grandes variaciones estacionales de luz. Su tapetum lucidum, una capa reflectante situada detrás de la retina, presenta un reflejo dorado en verano y azul intenso en invierno. Este cambio se asocia a una mayor sensibilidad retiniana en invierno; no cambia el color del iris ni significa que pueda ver en ausencia total de luz.",
+      "Stokkan y colaboradores (2013) compararon ojos de cuatro animales de verano y cuatro de invierno mediante microscopía electrónica. La separación media entre las fibrillas de colágeno del tapetum disminuyó de 43,1 a 26 nanómetros (p < 0,05). El estudio de Fosbury y Jeffery (2022) examinó mediante espectros de reflectancia un modelo de reorganización reversible de estas fibrillas relacionado con el fluido intersticial.",
+      "Hogg y colaboradores (2011) utilizaron técnicas electrofisiológicas y comprobaron que la retina responde a luz ultravioleta de 372 nm. Tanto los bastones como los conos mostraron sensibilidad al UV, sin evidencia de un fotopigmento específico para esas longitudes de onda. Esto demuestra una respuesta retiniana, no permite reconstruir la experiencia visual subjetiva del reno.",
+      "Tyler y colaboradores (2014) fotografiaron vegetación sobre nieve con y sin UV y encontraron más contraste en las imágenes que aislaban el ultravioleta. Dominy y colaboradores (2023) exploraron la posibilidad de que ciertos líquenes absorbentes de UV destaquen sobre la nieve. Este contraste podría favorecer la búsqueda de alimento, pero su ventaja efectiva en renos no se ha demostrado mediante pruebas de comportamiento. La revisión de Tyler y colaboradores (2025) contextualiza sus capacidades visuales en las condiciones luminosas de latitudes altas.",
+      "Las ilustraciones del carrusel son esquemas divulgativos, no fotografías experimentales ni una reproducción de cómo percibe el mundo un reno. ¡Feliz Nochebuena de parte de NOVA y FuturoCientífico!"
+    ],
+    "fuente": "https://doi.org/10.1098/rspb.2013.2451",
+    "fuentes": [
+      {
+        "texto": "Hogg et al. (2011) — Journal of Experimental Biology: respuesta retiniana al ultravioleta.",
+        "url": "https://doi.org/10.1242/jeb.053553"
+      },
+      {
+        "texto": "Stokkan et al. (2013) — Proceedings of the Royal Society B: cambio estacional del tapetum lucidum.",
+        "url": "https://doi.org/10.1098/rspb.2013.2451"
+      },
+      {
+        "texto": "Tyler et al. (2014) — Arctic: contraste de la vegetación sobre nieve en ultravioleta.",
+        "url": "https://doi.org/10.14430/arctic4381"
+      },
+      {
+        "texto": "Fosbury y Jeffery (2022) — Proceedings of the Royal Society B: propiedades ópticas del tapetum.",
+        "url": "https://doi.org/10.1098/rspb.2022.1002"
+      },
+      {
+        "texto": "Dominy et al. (2023) — i-Perception: hipótesis sobre el contraste de los líquenes.",
+        "url": "https://doi.org/10.1177/20416695231218520"
+      },
+      {
+        "texto": "Tyler et al. (2025; publicación en línea en 2024) — Functional Ecology: revisión de la visión en latitudes altas.",
+        "url": "https://doi.org/10.1111/1365-2435.14669"
+      }
+    ],
+    "imagen": "/nova/infografias/renos-nochebuena-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/renos-nochebuena-lamina-1.webp",
+        "alt": "Reflejo del tapetum lucidum de un reno: dorado en verano y azul en invierno. Cambia el tejido reflector detrás de la retina, no el iris. Esquema ilustrativo.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/renos-nochebuena-lamina-2.webp",
+        "alt": "Esquema de retina, tapetum y colágeno. Separación media entre fibrillas: 43,1 nm en verano y 26 nm en invierno, cuatro ojos por estación; esquema no a escala.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/renos-nochebuena-lamina-3.webp",
+        "alt": "Respuesta eléctrica retiniana a luz ultravioleta de 372 nm; comparación ilustrativa de líquenes sobre nieve con luz visible o UV. La posible ventaja alimentaria es una hipótesis sin prueba conductual.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "video": "/nova/videos/renos-nochebuena-nova.mp4",
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhVL6Jck_sT/",
+      "fecha": "2026-12-24",
+      "reel": "https://www.instagram.com/reel/DhVMUTWTBy1/"
+    }
   }
 ]

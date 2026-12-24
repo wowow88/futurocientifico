@@ -1,7 +1,7 @@
 ---
 import { enlacesNova } from '../lib/nova';
 
-const { ficha, fuente, textoFuente = 'Leer el estudio original' } = Astro.props;
+const { ficha, fuente, textoFuente = 'Leer el estudio original', textoInstagram = 'Ver la publicación en Instagram' } = Astro.props;
 const { slug, instagram } = enlacesNova(ficha);
 ---
 
@@ -10,7 +10,7 @@ const { slug, instagram } = enlacesNova(ficha);
     class="rounded-lg bg-cyan-300 px-4 py-2 font-semibold text-slate-950 hover:bg-cyan-200">{textoFuente}</a>
   {instagram && (
     <a href={instagram}
-      class="rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">Ver la publicación en Instagram</a>
+      class="rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">{textoInstagram}</a>
   )}
   <a href="/reto-nova" class="rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">Jugar al Reto NOVA →</a>
 </div>
