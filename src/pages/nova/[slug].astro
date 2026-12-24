@@ -37,9 +37,33 @@ const ficha = '/nova/' + pieza.slug;
       {pieza.parrafos.map(parrafo => <p>{parrafo}</p>)}
     </section>
 
+    {pieza.video && (
+      <section class="space-y-4" aria-labelledby="video-nova">
+        <h2 id="video-nova" class="text-2xl font-bold">Vídeo de NOVA</h2>
+        <video controls playsinline preload="metadata" width="720" height="1280"
+          class="mx-auto block h-auto w-full max-w-sm rounded-xl bg-black"
+          aria-label={`Vídeo de NOVA: ${pieza.titulo}`}>
+          <source src={pieza.video} type="video/mp4" />
+          <a href={pieza.video}>Descargar vídeo de NOVA</a>
+        </video>
+        {pieza.instagram?.reel && (
+          <a href={pieza.instagram.reel}
+            class="inline-block rounded-lg border border-cyan-300 px-4 py-2 font-semibold text-cyan-200 hover:bg-slate-800">Ver el reel en Instagram</a>
+        )}
+      </section>
+    )}
+
     <section class="space-y-3" aria-labelledby="fuente-nova">
-      <h2 id="fuente-nova" class="text-2xl font-bold">Fuente científica</h2>
-      <FuentesNova {ficha} fuente={pieza.fuente} />
+      <h2 id="fuente-nova" class="text-2xl font-bold">{pieza.fuentes?.length ? 'Fuentes científicas' : 'Fuente científica'}</h2>
+      {pieza.fuentes?.length && (
+        <ul class="list-disc space-y-3 pl-5 text-slate-200">
+          {pieza.fuentes.map(fuente => (
+            <li><a href={fuente.url} class="text-cyan-200 underline hover:text-cyan-100">{fuente.texto}</a></li>
+          ))}
+        </ul>
+      )}
+      <FuentesNova {ficha} fuente={pieza.fuente}
+        textoInstagram={pieza.instagram?.reel ? 'Ver el carrusel en Instagram' : undefined} />
     </section>
   </article>
 </Layout>

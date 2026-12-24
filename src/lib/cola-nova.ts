@@ -7,9 +7,11 @@ interface Pieza {
   resumen: string;
   parrafos: string[];
   fuente: string;
+  fuentes?: { texto: string; url: string }[];
+  video?: string;
   imagen: string;
   laminas: { src: string; alt: string; ancho: number; alto: number }[];
-  instagram?: { url: string; fecha: string };
+  instagram?: { url: string; fecha: string; reel?: string };
 }
 
 export const piezasPublicadas = (datos as Pieza[])
