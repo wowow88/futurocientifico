@@ -1,5 +1,19 @@
 [
   {
+    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "title_es": "APOD: 26 de diciembre de 2026 – «Noche estrellada», de Jean-François Millet",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "source": "NASA (Top News)",
+    "published": "2026-12-26T00:00:00.000Z",
+    "date": "2026-12-26",
+    "category": "noticia",
+    "tags": [
+      "apod",
+      "diciembre",
+      "2026"
+    ]
+  },
+  {
     "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
     "title_es": "APOD: 25 de diciembre de 2026 – Región de formación estelar S106: el ángel de nieve celestial",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
@@ -25,6 +39,34 @@
       "qué",
       "propiedades",
       "moleculares"
+    ]
+  },
+  {
+    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+    "title_es": "16 000 ballenas han encontrado un paraíso alimenticio inesperado en el Ártico",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+    "source": "ScienceDaily (Top)",
+    "published": "2026-12-25T00:00:00.000Z",
+    "date": "2026-12-25",
+    "category": "noticia",
+    "tags": [
+      "000",
+      "ballenas",
+      "han"
+    ]
+  },
+  {
+    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+    "title_es": "Los fósiles revelan un pequeño mamífero ungulado que vagaba por la India hace millones de años",
+    "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+    "source": "Phys.org (Latest)",
+    "published": "2026-12-25T00:00:00.000Z",
+    "date": "2026-12-25",
+    "category": "noticia",
+    "tags": [
+      "fósiles",
+      "revelan",
+      "pequeño"
     ]
   },
   {
@@ -151,6 +193,44 @@
       "solo",
       "minutos",
       "con"
+    ]
+  },
+  {
+    "title": "Robustness-Run-Time Trade-Off for Quantum State Transfer",
+    "title_es": "Compensación entre robustez y tiempo de ejecución para la transferencia de estados cuánticos",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/15lg-dl56"
+    ],
+    "doi": "10.1103/15lg-dl56",
+    "date_source": "https://api.crossref.org/works/10.1103%2F15lg-dl56",
+    "url": "https://doi.org/10.1103/15lg-dl56",
+    "source": "Physical Review Letters",
+    "published": "2026-12-24T00:00:00.000Z",
+    "date": "2026-12-24",
+    "category": "noticia",
+    "tags": [
+      "compensación",
+      "entre",
+      "robustez"
+    ]
+  },
+  {
+    "title": "Spin Dynamics from Atomistic Quantum Simulations",
+    "title_es": "Dinámica de espín a partir de simulaciones cuánticas atomísticas",
+    "source_urls": [
+      "https://link.aps.org/doi/10.1103/3r91-nhyg"
+    ],
+    "doi": "10.1103/3r91-nhyg",
+    "date_source": "https://api.crossref.org/works/10.1103%2F3r91-nhyg",
+    "url": "https://doi.org/10.1103/3r91-nhyg",
+    "source": "Physical Review Letters",
+    "published": "2026-12-24T00:00:00.000Z",
+    "date": "2026-12-24",
+    "category": "noticia",
+    "tags": [
+      "dinámica",
+      "espín",
+      "partir"
     ]
   },
   {
@@ -361,6 +441,7 @@
     "title": "Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation",
     "title_es": "Enrutamiento dinámico en una estructura estática: compuerta neuromoduladora de la propagación de ondas corticales",
     "source_urls": [
+      "https://doi.org/10.1371/journal.pcbi.1015032",
       "https://dx.plos.org/10.1371/journal.pcbi.1015032"
     ],
     "doi": "10.1371/journal.pcbi.1015032",
@@ -380,6 +461,7 @@
     "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
     "title_es": "La predictibilidad basada en secuencias de las interacciones de ARN no canónicos es altamente específica de los motivos",
     "source_urls": [
+      "https://doi.org/10.1371/journal.pcbi.1015033",
       "https://dx.plos.org/10.1371/journal.pcbi.1015033"
     ],
     "doi": "10.1371/journal.pcbi.1015033",
@@ -399,6 +481,7 @@
     "title": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20",
     "title_es": "Actividad antibacteriana in vitro de nanopartículas bimetálicas de óxido de plata-zinc con claritromicina incorporada sintetizadas mediante rayos gamma contra la cepa HP-ASM20 de Helicobacter pylori multirresistente a los antibióticos",
     "source_urls": [
+      "https://doi.org/10.1038/s41598-026-77279-x",
       "https://www.nature.com/articles/s41598-026-77279-x"
     ],
     "doi": "10.1038/s41598-026-77279-x",
@@ -412,6 +495,25 @@
       "actividad",
       "antibacteriana",
       "vitro"
+    ]
+  },
+  {
+    "title": "Spatial transcriptome atlas of tuberculosis granulomas reveals Mycobacterium-specific microenvironment heterogeneity",
+    "title_es": "El atlas del transcriptoma espacial de los granulomas de la tuberculosis revela la heterogeneidad del microentorno específico de las micobacterias",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014861"
+    ],
+    "doi": "10.1371/journal.ppat.1014861",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014861",
+    "url": "https://doi.org/10.1371/journal.ppat.1014861",
+    "source": "PLOS Pathogens",
+    "published": "2026-12-23T00:00:00.000Z",
+    "date": "2026-12-23",
+    "category": "noticia",
+    "tags": [
+      "atlas",
+      "transcriptoma",
+      "espacial"
     ]
   },
   {
@@ -793,6 +895,7 @@
     "title": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
     "title_es": "La monitorización consciente convierte el parpadeo espontáneo en un control motor voluntario",
     "source_urls": [
+      "https://doi.org/10.1371/journal.pbio.3004168",
       "https://dx.plos.org/10.1371/journal.pbio.3004168"
     ],
     "doi": "10.1371/journal.pbio.3004168",
@@ -812,6 +915,7 @@
     "title": "Correction: The RNA-binding protein RBM39 scaffolds an m6A-dependent RNA decay complex that destabilizes Tat transcripts and restricts HIV-1 reactivation",
     "title_es": "Corrección: La proteína de unión al ARN RBM39 forma un complejo de degradación del ARN dependiente de m6A que desestabiliza los transcritos de Tat y restringe la reactivación del VIH-1",
     "source_urls": [
+      "https://doi.org/10.1371/journal.pbio.3004169",
       "https://dx.plos.org/10.1371/journal.pbio.3004169"
     ],
     "doi": "10.1371/journal.pbio.3004169",
@@ -832,6 +936,7 @@
     "title": "Native morphology and composition of large-dense-core-vesicles in adrenergic and noradrenergic neuroendocrine cells by cryo-electron tomography",
     "title_es": "Morfología nativa y composición de vesículas de núcleo grande y denso en células neuroendocrinas adrenérgicas y noradrenérgicas mediante criotomografía electrónica",
     "source_urls": [
+      "https://doi.org/10.1038/s41467-026-80272-7",
       "https://www.nature.com/articles/s41467-026-80272-7"
     ],
     "doi": "10.1038/s41467-026-80272-7",
@@ -851,6 +956,7 @@
     "title": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
     "title_es": "Un atlas del tracto reproductivo femenino fetal humano revela los papeles centrales de la señalización mesenquimal durante la organogénesis",
     "source_urls": [
+      "https://doi.org/10.1038/s41467-026-80306-0",
       "https://www.nature.com/articles/s41467-026-80306-0"
     ],
     "doi": "10.1038/s41467-026-80306-0",
@@ -870,6 +976,7 @@
     "title": "Enhancing the reliability of retrieval-augmented generation for personalized language models via rationale quality modeling",
     "title_es": "Mejora de la fiabilidad de la generación aumentada por recuperación para modelos lingüísticos personalizados mediante el modelado de la calidad de la justificación",
     "source_urls": [
+      "https://doi.org/10.1038/s41598-026-77694-0",
       "https://www.nature.com/articles/s41598-026-77694-0"
     ],
     "doi": "10.1038/s41598-026-77694-0",
@@ -883,6 +990,101 @@
       "mejora",
       "fiabilidad",
       "generación"
+    ]
+  },
+  {
+    "title": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity",
+    "title_es": "Borrelia burgdorferi bb0164 codifica un homólogo del antiportador de Na+/Ca2+ con una nueva función en la homeostasis del Mn2+ y la infectividad",
+    "source_urls": [
+      "https://dx.plos.org/10.1371/journal.ppat.1014385"
+    ],
+    "doi": "10.1371/journal.ppat.1014385",
+    "date_source": "https://api.crossref.org/works/10.1371%2Fjournal.ppat.1014385",
+    "url": "https://doi.org/10.1371/journal.ppat.1014385",
+    "source": "PLOS Pathogens",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date": "2026-12-22",
+    "category": "noticia",
+    "tags": [
+      "borrelia",
+      "burgdorferi",
+      "bb0164"
+    ]
+  },
+  {
+    "title": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
+    "title_es": "El complejo de superelongación impulsa la migración celular colectiva a través de un circuito transcripcional autorreforzante",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-80334-w"
+    ],
+    "doi": "10.1038/s41467-026-80334-w",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80334-w",
+    "url": "https://doi.org/10.1038/s41467-026-80334-w",
+    "source": "Nature Communications",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date": "2026-12-22",
+    "category": "noticia",
+    "tags": [
+      "complejo",
+      "superelongación",
+      "impulsa"
+    ]
+  },
+  {
+    "title": "Computer vision and the promise of a new era of data-driven planetary science",
+    "title_es": "La visión artificial y la promesa de una nueva era de la ciencia planetaria basada en datos",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-80542-4"
+    ],
+    "doi": "10.1038/s41467-026-80542-4",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41467-026-80542-4",
+    "url": "https://doi.org/10.1038/s41467-026-80542-4",
+    "source": "Nature Communications",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date": "2026-12-22",
+    "category": "noticia",
+    "tags": [
+      "visión",
+      "artificial",
+      "promesa"
+    ]
+  },
+  {
+    "title": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling",
+    "title_es": "Extracción por ultrasonidos y microencapsulación de compuestos fenólicos de la hoja de vincapervinca utilizando maltodextrina y goma guar, seguida de caracterización por LCMS",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-79523-w"
+    ],
+    "doi": "10.1038/s41598-026-79523-w",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-79523-w",
+    "url": "https://doi.org/10.1038/s41598-026-79523-w",
+    "source": "Scientific Reports",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date": "2026-12-22",
+    "category": "noticia",
+    "tags": [
+      "extracción",
+      "por",
+      "ultrasonidos"
+    ]
+  },
+  {
+    "title": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease",
+    "title_es": "Potencial antifúngico del extracto de Trichoderma asperellum INH-YS 004 en el control de la podredumbre del fruto del plátano",
+    "source_urls": [
+      "https://www.nature.com/articles/s41598-026-81375-3"
+    ],
+    "doi": "10.1038/s41598-026-81375-3",
+    "date_source": "https://api.crossref.org/works/10.1038%2Fs41598-026-81375-3",
+    "url": "https://doi.org/10.1038/s41598-026-81375-3",
+    "source": "Scientific Reports",
+    "published": "2026-12-22T00:00:00.000Z",
+    "date": "2026-12-22",
+    "category": "noticia",
+    "tags": [
+      "potencial",
+      "antifúngico",
+      "extracto"
     ]
   },
   {
@@ -9149,6 +9351,7 @@
     "title": "A transcriptional control model for Doublesex-dependent sex differentiation in Nasonia wasps",
     "title_es": "Un modelo de control transcripcional para la diferenciación sexual dependiente de Doublesex en las avispas Nasonia",
     "source_urls": [
+      "https://doi.org/10.1371/journal.pgen.1012397",
       "https://dx.plos.org/10.1371/journal.pgen.1012397"
     ],
     "doi": "10.1371/journal.pgen.1012397",
@@ -31054,6 +31257,24 @@
     ]
   },
   {
+    "title": "Fay identities for polylogarithms on higher-genus Riemann surfaces, by Eric D&#x27;Hoker, Oliver Schlotterer",
+    "title_es": "«Fay identities for polylogarithms on higher-genus Riemann surfaces», de Eric D'Hoker y Oliver Schlotterer",
+    "source_urls": [
+      "https://scipost.org/scipostphys.21.1.021"
+    ],
+    "url": "https://scipost.org/scipostphys.21.1.021",
+    "source": "SciPost Publications",
+    "published": "2026-07-27T00:00:00.000Z",
+    "date": "2026-07-27",
+    "category": "noticia",
+    "tags": [
+      "fay",
+      "identities",
+      "polylogarithms"
+    ],
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.1.021"
+  },
+  {
     "title": "Planetary-Mass Exomoon Found Circling Brown Dwarf",
     "title_es": "Descubierta una exoluna con masa planetaria orbitando una enana marrón",
     "source_urls": [
@@ -31360,6 +31581,24 @@
     ]
   },
   {
+    "title": "A reverse black hole information problem, by Jan de Boer, Jildou Hollander, Andrew Rolph",
+    "title_es": "A reverse black hole information problem, by Jan de Boer, Jildou Hollander, Andrew Rolph",
+    "source_urls": [
+      "https://scipost.org/scipostphys.21.1.020"
+    ],
+    "url": "https://scipost.org/scipostphys.21.1.020",
+    "source": "SciPost Publications",
+    "published": "2026-07-24T00:00:00.000Z",
+    "date": "2026-07-24",
+    "category": "noticia",
+    "tags": [
+      "reverse",
+      "black",
+      "hole"
+    ],
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.1.020"
+  },
+  {
     "title": "This El Niño will be the hottest by a huge margin",
     "title_es": "Este El Niño será el más caluroso con mucha diferencia",
     "source_urls": [
@@ -31598,6 +31837,24 @@
     ]
   },
   {
+    "title": "Gapless phases in (2+1)d with non-invertible symmetries, by Lakshya Bhardwaj, Yuhan Gai, Sheng-Jie Huang, Kansei Inamura, Sakura Schäfer-Nameki, Apoorv Tiwari, Alison Warman",
+    "title_es": "Fases sin huecos en (2+1)d con simetrías no invertibles, de Lakshya Bhardwaj, Yuhan Gai, Sheng-Jie Huang, Kansei Inamura, Sakura Schäfer-Nameki, Apoorv Tiwari, Alison Warman",
+    "source_urls": [
+      "https://scipost.org/scipostphys.21.1.019"
+    ],
+    "url": "https://scipost.org/scipostphys.21.1.019",
+    "source": "SciPost Publications",
+    "published": "2026-07-23T00:00:00.000Z",
+    "date": "2026-07-23",
+    "category": "noticia",
+    "tags": [
+      "gapless",
+      "phases",
+      "21d"
+    ],
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.1.019"
+  },
+  {
     "title": "Jurassic Pliosaur Liopleurodon Was Big, but Not as Big as Once Feared",
     "title_es": "El pliosaurio jurásico Liopleurodon era grande, pero no tanto como se pensaba",
     "source_urls": [
@@ -31766,6 +32023,24 @@
       "efecto",
       "cuántico"
     ]
+  },
+  {
+    "title": "Spectral bifurcation and anomalous supercurrent in dissipative topological insulator-based Josephson junctions, by Ardamon Sten, Paramita Dutta, Sudeep Kumar Ghosh",
+    "title_es": "Bifurcación espectral y supercorriente anómala en uniones Josephson basadas en aislantes topológicos disipativos, por Ardamon Sten, Paramita Dutta, Sudeep Kumar Ghosh",
+    "source_urls": [
+      "https://scipost.org/scipostphyscore.9.3.043"
+    ],
+    "url": "https://scipost.org/scipostphyscore.9.3.043",
+    "source": "SciPost Publications",
+    "published": "2026-07-22T00:00:00.000Z",
+    "date": "2026-07-22",
+    "category": "noticia",
+    "tags": [
+      "spectral",
+      "bifurcation",
+      "anomalous"
+    ],
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphyscore.9.3.043"
   },
   {
     "title": "Small Sauropod Dinosaur from Jurassic Period Discovered in India",
@@ -33958,6 +34233,24 @@
       "como",
       "ratones"
     ]
+  },
+  {
+    "title": "A free fermions in disguise model with claws, by Kohei Fukai, István Vona, Balázs Pozsgay",
+    "title_es": "Un modelo de fermiones libres disfrazados con garras, de Kohei Fukai, István Vona y Balázs Pozsgay",
+    "source_urls": [
+      "https://scipost.org/scipostphys.21.1.011"
+    ],
+    "url": "https://scipost.org/scipostphys.21.1.011",
+    "source": "SciPost Publications",
+    "published": "2026-07-08T00:00:00.000Z",
+    "date": "2026-07-08",
+    "category": "noticia",
+    "tags": [
+      "free",
+      "fermions",
+      "disguise"
+    ],
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.21.1.011"
   },
   {
     "title": "Incredible new material makes heat programmable",
@@ -41881,17 +42174,17 @@
     "source_urls": [
       "https://scipost.org/scipostphys.20.5.141"
     ],
+    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.20.5.141",
     "url": "https://scipost.org/scipostphys.20.5.141",
     "source": "SciPost Publications",
     "published": "2026-05-20T00:00:00.000Z",
     "date": "2026-05-20",
     "category": "noticia",
     "tags": [
-      "emergent",
-      "hydrodynamics",
-      "exclusion"
-    ],
-    "date_source": "https://api.crossref.org/works/10.21468%2Fscipostphys.20.5.141"
+      "hidrodinámica",
+      "emergente",
+      "proceso"
+    ]
   },
   {
     "title": "New Jurassic Pterosaur Unearthed in Germany",
@@ -106031,9 +106324,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "one-shot",
-      "optimized",
-      "steering"
+      "vectores",
+      "dirección",
+      "optimizados"
     ]
   },
   {
@@ -106048,9 +106341,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "higher-order",
-      "spectral",
-      "element"
+      "método",
+      "elementos",
+      "espectrales"
     ]
   },
   {
@@ -106066,8 +106359,8 @@
     "category": "noticia",
     "tags": [
       "rize",
-      "regularized",
-      "imitation"
+      "aprendizaje",
+      "por"
     ]
   },
   {
@@ -106082,9 +106375,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "underdamped",
-      "diffusion",
-      "bridges"
+      "puentes",
+      "difusión",
+      "subamortiguados"
     ]
   },
   {
@@ -106099,9 +106392,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "stability",
-      "analysis",
-      "intervention"
+      "análisis",
+      "estabilidad",
+      "estrategias"
     ]
   },
   {
@@ -106116,9 +106409,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "generative",
-      "active",
-      "adaptation"
+      "adaptación",
+      "activa",
+      "generativa"
     ]
   },
   {
@@ -106134,8 +106427,8 @@
     "category": "noticia",
     "tags": [
       "react",
-      "real-time",
-      "efficient"
+      "agrupación",
+      "transferencia"
     ]
   },
   {
@@ -106150,9 +106443,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "simulating",
-      "real",
-      "world"
+      "simulación",
+      "mundo",
+      "real"
     ]
   },
   {
@@ -106167,9 +106460,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "shifting",
-      "perspectives",
-      "steering"
+      "cambio",
+      "perspectivas",
+      "vectores"
     ]
   },
   {
@@ -106184,9 +106477,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "illusory",
-      "normativity",
-      "rights-based"
+      "normatividad",
+      "ilusoria",
+      "regulación"
     ]
   },
   {
@@ -106201,9 +106494,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "towards",
-      "synthesized",
-      "editable"
+      "hacia",
+      "in-betweening",
+      "movimientos"
     ]
   },
   {
@@ -106219,8 +106512,8 @@
     "category": "noticia",
     "tags": [
       "metafold",
-      "language-guided",
-      "multi-category"
+      "marco",
+      "doblar"
     ]
   },
   {
@@ -106235,9 +106528,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "routing",
-      "guidance",
-      "emerging"
+      "orientación",
+      "sobre",
+      "rutas"
     ]
   },
   {
@@ -106252,9 +106545,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "decentralization",
-      "qualitative",
-      "survey"
+      "descentralización",
+      "encuesta",
+      "cualitativa"
     ]
   },
   {
@@ -106270,8 +106563,8 @@
     "category": "noticia",
     "tags": [
       "granq",
-      "granular",
-      "zero-shot"
+      "cuantización",
+      "granular"
     ]
   },
   {
@@ -106288,7 +106581,7 @@
     "tags": [
       "video",
       "simpleqa",
-      "towards"
+      "hacia"
     ]
   },
   {
@@ -106303,9 +106596,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "efficient",
-      "inference",
-      "large"
+      "inferencia",
+      "eficiente",
+      "modelos"
     ]
   },
   {
@@ -106321,8 +106614,8 @@
     "category": "noticia",
     "tags": [
       "neuralgs",
-      "bridging",
-      "neural"
+      "conexión",
+      "entre"
     ]
   },
   {
@@ -106337,9 +106630,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "directional",
-      "excitability",
-      "hilbert"
+      "excitabilidad",
+      "direccional",
+      "espacios"
     ]
   },
   {
@@ -106354,9 +106647,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "follow",
-      "flow",
-      "information"
+      "seguir",
+      "flujo",
+      "sobre"
     ]
   },
   {
@@ -106371,9 +106664,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "polynomial",
-      "set",
-      "associated"
+      "conjunto",
+      "polinómico",
+      "asociado"
     ]
   },
   {
@@ -106388,9 +106681,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "distributed",
-      "triangle",
-      "detection"
+      "detección",
+      "distribuida",
+      "triángulos"
     ]
   },
   {
@@ -106406,8 +106699,8 @@
     "category": "noticia",
     "tags": [
       "symcere",
-      "symmetric",
-      "contrastive"
+      "aprendizaje",
+      "contrastivo"
     ]
   },
   {
@@ -106423,8 +106716,8 @@
     "category": "noticia",
     "tags": [
       "ft-transformer",
-      "resilient",
-      "reliable"
+      "transformador",
+      "resiliente"
     ]
   },
   {
@@ -106439,9 +106732,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "learning",
-      "racing",
-      "policies"
+      "sobre",
+      "aprendizaje",
+      "políticas"
     ]
   },
   {
@@ -106458,7 +106751,7 @@
     "tags": [
       "co-bench",
       "benchmarking",
-      "language"
+      "agentes"
     ]
   },
   {
@@ -106473,9 +106766,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "crdt",
-      "emulation",
-      "simulation"
+      "emulación",
+      "simulación",
+      "independencia"
     ]
   },
   {
@@ -106490,9 +106783,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "accelerated",
-      "reeds-shepp",
-      "under-specified"
+      "algoritmos",
+      "acelerados",
+      "reeds-shepp"
     ]
   },
   {
@@ -106508,8 +106801,8 @@
     "category": "noticia",
     "tags": [
       "mosaic",
-      "composite",
-      "projection"
+      "poda",
+      "proyecciones"
     ]
   },
   {
@@ -106525,8 +106818,8 @@
     "category": "noticia",
     "tags": [
       "graspclutter6d",
-      "large-scale",
-      "real-world"
+      "conjunto",
+      "datos"
     ]
   },
   {
@@ -106541,9 +106834,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "ai-slop",
-      "ai-polish",
-      "aligning"
+      "chapucera",
+      "pulida",
+      "alineación"
     ]
   },
   {
@@ -106559,8 +106852,8 @@
     "category": "noticia",
     "tags": [
       "medrep",
-      "medical",
-      "concept"
+      "representación",
+      "conceptos"
     ]
   },
   {
@@ -106576,8 +106869,8 @@
     "category": "noticia",
     "tags": [
       "fedrecon",
-      "missing",
-      "modality"
+      "reconstrucción",
+      "modalidades"
     ]
   },
   {
@@ -106593,8 +106886,8 @@
     "category": "noticia",
     "tags": [
       "cyc3d",
-      "fine-grained",
-      "controllable"
+      "generación",
+      "controlable"
     ]
   },
   {
@@ -106609,9 +106902,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "how",
-      "irrationality",
-      "shapes"
+      "cómo",
+      "irracionalidad",
+      "forma"
     ]
   },
   {
@@ -106626,9 +106919,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
+      "modelización",
       "3d-1d",
-      "modelling",
-      "cranial"
+      "calentamiento"
     ]
   },
   {
@@ -106643,9 +106936,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "can",
-      "automated",
-      "feedback"
+      "puede",
+      "retroalimentación",
+      "automatizada"
     ]
   },
   {
@@ -106660,9 +106953,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "non-native",
-      "childrens",
-      "automatic"
+      "desafío",
+      "evaluación",
+      "automática"
     ]
   },
   {
@@ -106677,9 +106970,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "confidential",
-      "serverless",
-      "computing"
+      "informática",
+      "sin",
+      "servidor"
     ]
   },
   {
@@ -106695,8 +106988,8 @@
     "category": "noticia",
     "tags": [
       "ip-crr",
-      "information",
-      "pursuit"
+      "búsqueda",
+      "información"
     ]
   },
   {
@@ -106712,8 +107005,8 @@
     "category": "noticia",
     "tags": [
       "parkdiffusion",
-      "heterogeneous",
-      "multi-agent"
+      "predicción",
+      "trayectorias"
     ]
   },
   {
@@ -106729,8 +107022,8 @@
     "category": "noticia",
     "tags": [
       "ragar",
-      "retrieval",
-      "augmented"
+      "generación",
+      "imágenes"
     ]
   },
   {
@@ -106745,9 +107038,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "towards",
-      "safer",
-      "pretraining"
+      "hacia",
+      "preentrenamiento",
+      "más"
     ]
   },
   {
@@ -106762,9 +107055,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "dynamic",
-      "load",
-      "balancing"
+      "equilibrio",
+      "carga",
+      "dinámico"
     ]
   },
   {
@@ -106779,9 +107072,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "dequantified",
-      "diffusion-schrodinger",
-      "bridge"
+      "puente",
+      "schrdinger",
+      "difusión"
     ]
   },
   {
@@ -106796,9 +107089,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "deep",
-      "learning",
-      "warm"
+      "inicios",
+      "caliente",
+      "aprendizaje"
     ]
   },
   {
@@ -106814,8 +107107,8 @@
     "category": "noticia",
     "tags": [
       "emotion-qwen",
-      "unified",
-      "framework"
+      "marco",
+      "unificado"
     ]
   },
   {
@@ -106830,9 +107123,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "halting",
-      "recurrent",
-      "gnns"
+      "gnn",
+      "recurrentes",
+      "con"
     ]
   },
   {
@@ -106847,9 +107140,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "understanding",
-      "nonlinear",
-      "implicit"
+      "comprensión",
+      "sesgo",
+      "implícito"
     ]
   },
   {
@@ -106864,9 +107157,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "can",
-      "large",
-      "multimodal"
+      "pueden",
+      "grandes",
+      "modelos"
     ]
   },
   {
@@ -106882,8 +107175,8 @@
     "category": "noticia",
     "tags": [
       "pit",
-      "progressive",
-      "diffusion"
+      "transformador",
+      "difusión"
     ]
   },
   {
@@ -106898,9 +107191,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "sequence-form",
-      "characterization",
-      "differentiable"
+      "caracterización",
+      "forma",
+      "secuencia"
     ]
   },
   {
@@ -106915,7 +107208,7 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "scaling",
+      "escalado",
       "vision",
       "mamba"
     ]
@@ -106932,9 +107225,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "owicki--gries",
-      "logic",
-      "timestamp"
+      "lógica",
+      "owicki-gries",
+      "semántica"
     ]
   },
   {
@@ -106949,8 +107242,8 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "prediction",
-      "reposting"
+      "predicción",
+      "republicaciones"
     ]
   },
   {
@@ -106965,9 +107258,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "teaching",
-      "large",
-      "language"
+      "enseñar",
+      "grandes",
+      "modelos"
     ]
   },
   {
@@ -106982,9 +107275,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "integrating",
-      "visual",
-      "interpretation"
+      "integración",
+      "interpretación",
+      "visual"
     ]
   },
   {
@@ -107000,8 +107293,8 @@
     "category": "noticia",
     "tags": [
       "cas-iqa",
-      "teaching",
-      "vision-language"
+      "enseñanza",
+      "modelos"
     ]
   },
   {
@@ -107016,9 +107309,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "finite-time",
-      "global",
-      "optimality"
+      "convergencia",
+      "optimalidad",
+      "global"
     ]
   },
   {
@@ -107034,8 +107327,8 @@
     "category": "noticia",
     "tags": [
       "logiccat",
-      "chain-of-thought",
-      "text-to-sql"
+      "benchmark",
+      "texto"
     ]
   },
   {
@@ -107050,9 +107343,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "efficient",
-      "differentiable",
-      "hardware"
+      "rasterización",
+      "hardware",
+      "diferenciable"
     ]
   },
   {
@@ -107068,8 +107361,8 @@
     "category": "noticia",
     "tags": [
       "memguide",
-      "intent-driven",
-      "memory"
+      "selección",
+      "memoria"
     ]
   },
   {
@@ -107085,8 +107378,8 @@
     "category": "noticia",
     "tags": [
       "mapstory",
-      "prototyping",
-      "editable"
+      "prototipado",
+      "animaciones"
     ]
   },
   {
@@ -107102,8 +107395,8 @@
     "category": "noticia",
     "tags": [
       "multiformer",
-      "multi-person",
-      "pose"
+      "sistema",
+      "estimación"
     ]
   },
   {
@@ -107118,9 +107411,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "exploring",
-      "scaling",
-      "laws"
+      "exploración",
+      "leyes",
+      "escalado"
     ]
   },
   {
@@ -107136,8 +107429,8 @@
     "category": "noticia",
     "tags": [
       "gridroute",
-      "benchmark",
-      "llm-based"
+      "punto",
+      "referencia"
     ]
   },
   {
@@ -107153,8 +107446,8 @@
     "category": "noticia",
     "tags": [
       "sarc7",
-      "evaluating",
-      "sarcasm"
+      "evaluación",
+      "detección"
     ]
   },
   {
@@ -107170,8 +107463,8 @@
     "category": "noticia",
     "tags": [
       "defenderbench",
-      "toolkit",
-      "evaluating"
+      "conjunto",
+      "herramientas"
     ]
   },
   {
@@ -107187,8 +107480,8 @@
     "category": "noticia",
     "tags": [
       "dualmap",
-      "online",
-      "open-vocabulary"
+      "mapeo",
+      "semántico"
     ]
   },
   {
@@ -107204,8 +107497,8 @@
     "category": "noticia",
     "tags": [
       "follow-your-motion",
-      "video",
-      "motion"
+      "transferencia",
+      "movimiento"
     ]
   },
   {
@@ -107220,9 +107513,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
+      "transición",
       "gradual",
-      "transition",
-      "bellman"
+      "operador"
     ]
   },
   {
@@ -107238,8 +107531,8 @@
     "category": "noticia",
     "tags": [
       "space-10",
-      "comprehensive",
-      "benchmark"
+      "punto",
+      "referencia"
     ]
   },
   {
@@ -107255,8 +107548,8 @@
     "category": "noticia",
     "tags": [
       "chineseharm-bench",
-      "chinese",
-      "harmful"
+      "punto",
+      "referencia"
     ]
   },
   {
@@ -107271,9 +107564,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "mini-game",
-      "lifetime",
-      "value"
+      "predicción",
+      "valor",
+      "por"
     ]
   },
   {
@@ -107288,9 +107581,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "deep",
-      "learning",
-      "model"
+      "estrategias",
+      "aceleración",
+      "optimización"
     ]
   },
   {
@@ -107306,8 +107599,8 @@
     "category": "noticia",
     "tags": [
       "agentorchestra",
-      "hierarchical",
-      "multi-agent"
+      "marco",
+      "jerárquico"
     ]
   },
   {
@@ -107323,8 +107616,8 @@
     "category": "noticia",
     "tags": [
       "mgdfis",
-      "multi-scale",
-      "global-detail"
+      "estrategia",
+      "integración"
     ]
   },
   {
@@ -107339,9 +107632,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "poison",
-      "once",
-      "control"
+      "envenenar",
+      "vez",
+      "controlar"
     ]
   },
   {
@@ -107356,9 +107649,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "open-set",
-      "lidar",
-      "panoptic"
+      "segmentación",
+      "panóptica",
+      "lidar"
     ]
   },
   {
@@ -107374,8 +107667,8 @@
     "category": "noticia",
     "tags": [
       "hvl",
-      "semi-supervised",
-      "segmentation"
+      "segmentación",
+      "semisupervisada"
     ]
   },
   {
@@ -107390,9 +107683,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "leveraging",
-      "predictive",
-      "equivalence"
+      "aprovechar",
+      "equivalencia",
+      "predictiva"
     ]
   },
   {
@@ -107407,9 +107700,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "human",
-      "motion",
-      "capture"
+      "captura",
+      "movimiento",
+      "humano"
     ]
   },
   {
@@ -107424,9 +107717,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "importance",
-      "being",
-      "lazy"
+      "importancia",
+      "ser",
+      "perezoso"
     ]
   },
   {
@@ -107442,8 +107735,8 @@
     "category": "noticia",
     "tags": [
       "swa-sop",
-      "spatially-aware",
-      "window"
+      "atención",
+      "ventana"
     ]
   },
   {
@@ -107459,8 +107752,8 @@
     "category": "noticia",
     "tags": [
       "oc-sop",
-      "enhancing",
-      "vision-based"
+      "mejora",
+      "predicción"
     ]
   },
   {
@@ -107475,9 +107768,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "beyond",
-      "autocomplete",
-      "designing"
+      "más",
+      "allá",
+      "autocompletado"
     ]
   },
   {
@@ -107493,8 +107786,8 @@
     "category": "noticia",
     "tags": [
       "unlasting",
-      "unpaired",
-      "single-cell"
+      "estimación",
+      "múltiples"
     ]
   },
   {
@@ -107510,8 +107803,8 @@
     "category": "noticia",
     "tags": [
       "metacipher",
-      "time-persistent",
-      "universal"
+      "marco",
+      "multiagente"
     ]
   },
   {
@@ -107526,9 +107819,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "faster",
-      "diffusion",
-      "models"
+      "modelos",
+      "difusión",
+      "más"
     ]
   },
   {
@@ -107544,8 +107837,8 @@
     "category": "noticia",
     "tags": [
       "audio-3dvg",
-      "unified",
-      "audio"
+      "audio",
+      "unificado"
     ]
   },
   {
@@ -107561,8 +107854,8 @@
     "category": "noticia",
     "tags": [
       "webarxiv",
-      "evaluating",
-      "multimodal"
+      "evaluación",
+      "agentes"
     ]
   },
   {
@@ -107579,7 +107872,7 @@
     "tags": [
       "glm-41v-thinking",
       "glm-45v",
-      "towards"
+      "hacia"
     ]
   },
   {
@@ -107594,9 +107887,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "quantum",
-      "machine",
-      "learning"
+      "aprendizaje",
+      "automático",
+      "cuántico"
     ]
   },
   {
@@ -107611,9 +107904,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "gaussian",
-      "splatting",
-      "driven"
+      "generación",
+      "robusta",
+      "camuflaje"
     ]
   },
   {
@@ -107628,9 +107921,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "calibrated",
-      "self-supervised",
-      "vision"
+      "transformadores",
+      "visión",
+      "autosupervisados"
     ]
   },
   {
@@ -107645,9 +107938,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "modulate",
-      "reconstruct",
-      "learning"
+      "modulación",
+      "reconstrucción",
+      "aprendizaje"
     ]
   },
   {
@@ -107662,9 +107955,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "learning",
-      "adaptive",
-      "node"
+      "aprendizaje",
+      "selección",
+      "nodos"
     ]
   },
   {
@@ -107679,9 +107972,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "exploring",
-      "gamified",
-      "personality"
+      "exploración",
+      "método",
+      "evaluación"
     ]
   },
   {
@@ -107697,8 +107990,8 @@
     "category": "noticia",
     "tags": [
       "mose",
-      "skill-by-skill",
-      "mixture-of-experts"
+      "aprendizaje",
+      "mezcla"
     ]
   },
   {
@@ -107714,8 +108007,8 @@
     "category": "noticia",
     "tags": [
       "rohoi",
-      "robustness",
-      "benchmark"
+      "punto",
+      "referencia"
     ]
   },
   {
@@ -107730,9 +108023,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "advancing",
-      "reliable",
-      "test-time"
+      "avanzar",
+      "adaptación",
+      "fiable"
     ]
   },
   {
@@ -107747,9 +108040,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "applying",
-      "text",
-      "embedding"
+      "aplicación",
+      "modelos",
+      "incrustación"
     ]
   },
   {
@@ -107765,7 +108058,7 @@
     "category": "noticia",
     "tags": [
       "hrseg",
-      "high-resolution",
+      "percepción",
       "visual"
     ]
   },
@@ -107781,9 +108074,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "complexity",
-      "abduction",
-      "lukasiewicz"
+      "complejidad",
+      "abducción",
+      "lógica"
     ]
   },
   {
@@ -107798,9 +108091,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "multi-strategy",
-      "improved",
-      "snake"
+      "optimizador",
+      "serpiente",
+      "mejorado"
     ]
   },
   {
@@ -107815,9 +108108,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "feel-good",
+      "muestreo",
       "thompson",
-      "sampling"
+      "feel-good"
     ]
   },
   {
@@ -107832,9 +108125,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "efficient",
-      "visual",
-      "appearance"
+      "optimización",
+      "eficiente",
+      "aspecto"
     ]
   },
   {
@@ -107850,8 +108143,8 @@
     "category": "noticia",
     "tags": [
       "pdeformer-2",
-      "versatile",
-      "foundation"
+      "modelo",
+      "base"
     ]
   },
   {
@@ -107867,8 +108160,8 @@
     "category": "noticia",
     "tags": [
       "drwkv",
-      "focusing",
-      "object"
+      "enfoque",
+      "bordes"
     ]
   },
   {
@@ -107883,9 +108176,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "towards",
-      "reliable",
-      "use"
+      "hacia",
+      "uso",
+      "fiable"
     ]
   },
   {
@@ -107900,9 +108193,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "synthesis",
-      "benchmarks",
-      "automated"
+      "puntos",
+      "referencia",
+      "síntesis"
     ]
   },
   {
@@ -107918,8 +108211,8 @@
     "category": "noticia",
     "tags": [
       "votegcl",
-      "enhancing",
-      "graph-based"
+      "mejora",
+      "recomendaciones"
     ]
   },
   {
@@ -107935,8 +108228,8 @@
     "category": "noticia",
     "tags": [
       "litefat",
-      "lightweight",
-      "spatio-temporal"
+      "aprendizaje",
+      "grafos"
     ]
   },
   {
@@ -107952,8 +108245,8 @@
     "category": "noticia",
     "tags": [
       "hunyuanworld",
-      "generating",
-      "immersive"
+      "generación",
+      "mundos"
     ]
   },
   {
@@ -107968,9 +108261,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "out",
-      "distribution",
-      "out"
+      "fuera",
+      "distribución",
+      "sin"
     ]
   },
   {
@@ -107985,9 +108278,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "decoupling",
-      "data",
-      "tooling"
+      "separación",
+      "datos",
+      "herramientas"
     ]
   },
   {
@@ -108002,9 +108295,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "reimagining",
-      "voltage-controlled",
-      "cryogenic"
+      "reimaginación",
+      "paradigma",
+      "lógica"
     ]
   },
   {
@@ -108020,8 +108313,8 @@
     "category": "noticia",
     "tags": [
       "rxiv-maker",
-      "automated",
-      "template"
+      "motor",
+      "plantillas"
     ]
   },
   {
@@ -108036,9 +108329,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "how",
-      "much",
-      "too"
+      "cuánto",
+      "demasiado",
+      "aprender"
     ]
   },
   {
@@ -108053,9 +108346,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "chain-of-thought",
-      "reasoning",
-      "llms"
+      "espejismo",
+      "razonamiento",
+      "por"
     ]
   },
   {
@@ -108070,9 +108363,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "one",
-      "subgoal",
-      "time"
+      "subobjetivo",
+      "cada",
+      "vez"
     ]
   },
   {
@@ -108087,9 +108380,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "reservoir",
-      "computing",
-      "evolved"
+      "computación",
+      "reservorio",
+      "con"
     ]
   },
   {
@@ -108105,8 +108398,8 @@
     "category": "noticia",
     "tags": [
       "moca",
-      "identity-preserving",
-      "text-to-video"
+      "generación",
+      "texto"
     ]
   },
   {
@@ -108121,9 +108414,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "estimating",
-      "worst-case",
-      "frontier"
+      "estimación",
+      "riesgos",
+      "límite"
     ]
   },
   {
@@ -108138,9 +108431,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "block",
-      "balancing",
-      "load"
+      "bloque",
+      "equilibrar",
+      "carga"
     ]
   },
   {
@@ -108156,8 +108449,8 @@
     "category": "noticia",
     "tags": [
       "gtpo",
-      "trajectory-based",
-      "policy"
+      "optimización",
+      "políticas"
     ]
   },
   {
@@ -108173,8 +108466,8 @@
     "category": "noticia",
     "tags": [
       "fairpot",
-      "balancing",
-      "auc"
+      "equilibrio",
+      "entre"
     ]
   },
   {
@@ -108190,8 +108483,8 @@
     "category": "noticia",
     "tags": [
       "bridgedepth",
-      "bridging",
-      "monocular"
+      "conectar",
+      "razonamiento"
     ]
   },
   {
@@ -108208,7 +108501,7 @@
     "tags": [
       "chemist",
       "eye",
-      "visual"
+      "sistema"
     ]
   },
   {
@@ -108223,9 +108516,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "quantum",
-      "approach",
-      "reducing"
+      "enfoque",
+      "cuántico",
+      "reducir"
     ]
   },
   {
@@ -108240,9 +108533,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "non-uniform",
-      "view",
-      "craig"
+      "visión",
+      "uniforme",
+      "interpolación"
     ]
   },
   {
@@ -108257,9 +108550,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "semi-definite",
-      "optimization",
-      "measured"
+      "optimización",
+      "semidefinida",
+      "entropías"
     ]
   },
   {
@@ -108274,9 +108567,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "continuous-time",
       "q-learning",
-      "jump-diffusion"
+      "tiempo",
+      "continuo"
     ]
   },
   {
@@ -108291,9 +108584,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "importance",
-      "corrected",
-      "neural"
+      "muestreo",
+      "jko",
+      "neuronal"
     ]
   },
   {
@@ -108308,9 +108601,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "enhancing",
-      "deep",
-      "hedging"
+      "mejora",
+      "cobertura",
+      "profunda"
     ]
   },
   {
@@ -108325,9 +108618,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "robustness",
-      "kernel",
-      "goodness-of-fit"
+      "sobre",
+      "robustez",
+      "pruebas"
     ]
   },
   {
@@ -108342,9 +108635,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "holonomy",
-      "optimal",
-      "mass"
+      "holonomía",
+      "transporte",
+      "óptimo"
     ]
   },
   {
@@ -108361,7 +108654,7 @@
     "tags": [
       "ctrqnets",
       "lqnets",
-      "continuous"
+      "redes"
     ]
   },
   {
@@ -108376,9 +108669,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "inertial",
-      "coordination",
-      "games"
+      "juegos",
+      "coordinación",
+      "inercial"
     ]
   },
   {
@@ -108393,9 +108686,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "spectral",
-      "method",
-      "multi-view"
+      "método",
+      "espectral",
+      "aprendizaje"
     ]
   },
   {
@@ -108410,9 +108703,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "gradient",
-      "descent",
-      "algorithm"
+      "algoritmo",
+      "descenso",
+      "gradiente"
     ]
   },
   {
@@ -108428,8 +108721,8 @@
     "category": "noticia",
     "tags": [
       "lung-ddpm",
-      "semantic",
-      "layout-guided"
+      "modelos",
+      "difusión"
     ]
   },
   {
@@ -108444,9 +108737,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "tutte-type",
-      "canonical",
-      "decomposition"
+      "descomposición",
+      "canónica",
+      "tipo"
     ]
   },
   {
@@ -108461,9 +108754,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "cryo-em",
-      "images",
-      "are"
+      "imágenes",
+      "crio-me",
+      "son"
     ]
   },
   {
@@ -108479,8 +108772,8 @@
     "category": "noticia",
     "tags": [
       "emovoice",
-      "llm-based",
-      "emotional"
+      "modelo",
+      "conversión"
     ]
   },
   {
@@ -108495,9 +108788,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "m-learnera",
-      "flexible",
-      "powerful"
+      "m-learner",
+      "marco",
+      "flexible"
     ]
   },
   {
@@ -108513,8 +108806,8 @@
     "category": "noticia",
     "tags": [
       "reverbfx",
-      "dataset",
-      "room"
+      "conjunto",
+      "datos"
     ]
   },
   {
@@ -108530,8 +108823,8 @@
     "category": "noticia",
     "tags": [
       "moca",
-      "multi-modal",
-      "cross-masked"
+      "autocodificador",
+      "multimodal"
     ]
   },
   {
@@ -108546,9 +108839,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "half-iterates",
-      "delta",
-      "conjectures"
+      "semiracionales",
+      "conjeturas",
+      "delta"
     ]
   },
   {
@@ -108564,8 +108857,8 @@
     "category": "noticia",
     "tags": [
       "abrank",
-      "benchmark",
-      "dataset"
+      "conjunto",
+      "datos"
     ]
   },
   {
@@ -108580,9 +108873,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "fragment",
-      "size",
-      "density"
+      "estimador",
+      "densidad",
+      "tamaño"
     ]
   },
   {
@@ -108597,9 +108890,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "nonconvex",
-      "optimization",
-      "framework"
+      "marco",
+      "optimización",
+      "convexa"
     ]
   },
   {
@@ -108614,9 +108907,9 @@
     "date": "2025-08-14",
     "category": "noticia",
     "tags": [
-      "representation",
-      "biases",
-      "will"
+      "sesgos",
+      "representación",
+      "conseguiremos"
     ]
   },
   {
@@ -108632,7 +108925,7 @@
     "category": "noticia",
     "tags": [
       "contesttrade",
-      "multi-agent",
+      "sistema",
       "trading"
     ]
   },
@@ -109835,9 +110128,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "mllm-cbencha",
-      "comprehensive",
-      "benchmark"
+      "mllm-cbench",
+      "punto",
+      "referencia"
     ]
   },
   {
@@ -109971,9 +110264,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "illusion",
-      "progress",
-      "re-evaluating"
+      "ilusión",
+      "progreso",
+      "reevaluación"
     ]
   },
   {
@@ -110022,9 +110315,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "probabilistic",
-      "emissivity",
-      "retrieval"
+      "recuperación",
+      "probabilística",
+      "emisividad"
     ]
   },
   {
@@ -110243,8 +110536,8 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
+      "normativa",
       "digital",
-      "regulation",
       "guatemala"
     ]
   },
@@ -110260,9 +110553,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "evaluation",
-      "state-of-the-art",
-      "deep"
+      "evaluación",
+      "técnicas",
+      "aprendizaje"
     ]
   },
   {
@@ -110277,9 +110570,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "between",
-      "fear",
-      "desire"
+      "entre",
+      "miedo",
+      "deseo"
     ]
   },
   {
@@ -110294,9 +110587,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "representative",
-      "volume",
-      "element"
+      "elemento",
+      "volumen",
+      "representativo"
     ]
   },
   {
@@ -110311,9 +110604,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "context",
-      "engineering",
-      "multi-agent"
+      "ingeniería",
+      "contexto",
+      "asistentes"
     ]
   },
   {
@@ -110328,9 +110621,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "weather-driven",
-      "agricultural",
-      "decision-making"
+      "toma",
+      "decisiones",
+      "agrícolas"
     ]
   },
   {
@@ -110345,9 +110638,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "synthesize",
-      "retrieve",
-      "propagate"
+      "sintetizar",
+      "recuperar",
+      "propagar"
     ]
   },
   {
@@ -110362,9 +110655,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "whole-body",
-      "coordination",
-      "dynamic"
+      "coordinación",
+      "todo",
+      "cuerpo"
     ]
   },
   {
@@ -110379,9 +110672,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "energy-aware",
-      "code",
-      "generation"
+      "generación",
+      "código",
+      "con"
     ]
   },
   {
@@ -110396,9 +110689,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "normative",
+      "pluralismo",
       "moral",
-      "pluralism"
+      "normativo"
     ]
   },
   {
@@ -110414,8 +110707,8 @@
     "category": "noticia",
     "tags": [
       "hsa-net",
-      "hierarchical",
-      "structure-aware"
+      "marco",
+      "jerárquico"
     ]
   },
   {
@@ -110430,9 +110723,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "algorithmic",
-      "fairness",
-      "amid"
+      "equidad",
+      "algorítmica",
+      "contexto"
     ]
   },
   {
@@ -110448,8 +110741,8 @@
     "category": "noticia",
     "tags": [
       "imageddi",
-      "image-enhanced",
-      "molecular"
+      "representación",
+      "secuencias"
     ]
   },
   {
@@ -110465,8 +110758,8 @@
     "category": "noticia",
     "tags": [
       "sherl-fl",
-      "when",
-      "representation"
+      "cuando",
+      "aprendizaje"
     ]
   },
   {
@@ -110481,9 +110774,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "decoupling",
-      "geometry",
-      "optimization"
+      "desvinculación",
+      "geometría",
+      "optimización"
     ]
   },
   {
@@ -110498,8 +110791,8 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "improving",
-      "merge",
+      "mejora",
+      "rendimiento",
       "pipeline"
     ]
   },
@@ -110515,9 +110808,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "maximizing",
-      "gpu",
-      "efficiency"
+      "maximizar",
+      "eficiencia",
+      "gpu"
     ]
   },
   {
@@ -110532,9 +110825,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "what",
-      "breaks",
-      "knowledge"
+      "qué",
+      "falla",
+      "rag"
     ]
   },
   {
@@ -110549,9 +110842,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "companies",
-      "make",
-      "good"
+      "cumplen",
+      "empresas",
+      "sus"
     ]
   },
   {
@@ -110566,9 +110859,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "exploring",
-      "technical",
-      "knowledge"
+      "exploración",
+      "interacción",
+      "conocimientos"
     ]
   },
   {
@@ -110583,9 +110876,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "fuzzy-pattern",
+      "máquina",
       "tsetlin",
-      "machine"
+      "patrones"
     ]
   },
   {
@@ -110600,9 +110893,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "designing",
-      "object",
-      "detection"
+      "diseño",
+      "modelos",
+      "detección"
     ]
   },
   {
@@ -110617,9 +110910,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "processing",
-      "synthetic",
-      "data"
+      "tratamiento",
+      "datos",
+      "sintéticos"
     ]
   },
   {
@@ -110634,9 +110927,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "scaled-dot-product",
-      "attention",
-      "one-sided"
+      "atención",
+      "producto",
+      "escalar"
     ]
   },
   {
@@ -110651,9 +110944,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
+      "validación",
       "experimental",
-      "validation",
-      "provably"
+      "comunicación"
     ]
   },
   {
@@ -110668,9 +110961,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "competitive",
-      "online",
-      "transportation"
+      "transporte",
+      "línea",
+      "competitivo"
     ]
   },
   {
@@ -110686,8 +110979,8 @@
     "category": "noticia",
     "tags": [
       "urzagpt",
-      "lora-tuned",
-      "large"
+      "modelos",
+      "lenguaje"
     ]
   },
   {
@@ -110702,9 +110995,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "designing",
-      "disclosure",
-      "data"
+      "diseñar",
+      "divulgación",
+      "visualizaciones"
     ]
   },
   {
@@ -110719,9 +111012,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "spatiotemporally",
-      "consistent",
-      "indoor"
+      "estimación",
+      "iluminación",
+      "interior"
     ]
   },
   {
@@ -110736,9 +111029,9 @@
     "date": "2025-08-13",
     "category": "noticia",
     "tags": [
-      "bilevel",
       "mcts",
-      "amortized"
+      "dos",
+      "niveles"
     ]
   },
   {
@@ -110754,8 +111047,8 @@
     "category": "noticia",
     "tags": [
       "codae",
-      "adapting",
-      "large"
+      "adaptación",
+      "grandes"
     ]
   },
   {
@@ -110771,8 +111064,8 @@
     "category": "noticia",
     "tags": [
       "xdma",
-      "distributed",
-      "extensible"
+      "arquitectura",
+      "dma"
     ]
   },
   {
@@ -110788,13 +111081,13 @@
     "category": "noticia",
     "tags": [
       "mol-r1",
-      "towards",
-      "explicit"
+      "hacia",
+      "razonamiento"
     ]
   },
   {
     "title": "Generating Query-Relevant Document Summaries via Reinforcement Learning",
-    "title_es": "Generating Query-Relevant Document Summaries via Reinforcement Learning",
+    "title_es": "Generación de resúmenes de documentos relevantes para las consultas mediante aprendizaje por refuerzo",
     "source_urls": [
       "https://arxiv.org/abs/2508.08404"
     ],
@@ -110811,7 +111104,7 @@
   },
   {
     "title": "Regret minimization in Linear Bandits with offline data via extended D-optimal exploration",
-    "title_es": "Regret minimization in Linear Bandits with offline data via extended D-optimal exploration",
+    "title_es": "Minimización del arrepentimiento en «bandits» lineales con datos «offline» mediante exploración D-óptima extendida",
     "source_urls": [
       "https://arxiv.org/abs/2508.08420"
     ],
@@ -110828,7 +111121,7 @@
   },
   {
     "title": "Neural Tangent Knowledge Distillation for Optical Convolutional Networks",
-    "title_es": "Neural Tangent Knowledge Distillation for Optical Convolutional Networks",
+    "title_es": "Destilación del conocimiento de la tangente neuronal para redes convolucionales ópticas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08421"
     ],
@@ -110845,7 +111138,7 @@
   },
   {
     "title": "Rethinking Tokenization for Rich Morphology: The Dominance of Unigram over BPE and Morphological Alignment",
-    "title_es": "Rethinking Tokenization for Rich Morphology: The Dominance of Unigram over BPE and Morphological Alignment",
+    "title_es": "Replantear la tokenización para la morfología rica: el dominio del unigrama sobre el BPE y la alineación morfológica",
     "source_urls": [
       "https://arxiv.org/abs/2508.08424"
     ],
@@ -110862,7 +111155,7 @@
   },
   {
     "title": "Improving Facial Rig Semantics for Tracking and Retargeting",
-    "title_es": "Improving Facial Rig Semantics for Tracking and Retargeting",
+    "title_es": "Mejora de la semántica del «rig» facial para el seguimiento y la reorientación",
     "source_urls": [
       "https://arxiv.org/abs/2508.08429"
     ],
@@ -110879,7 +111172,7 @@
   },
   {
     "title": "Profiling Concurrent Vision Inference Workloads on NVIDIA Jetson -- Extended",
-    "title_es": "Profiling Concurrent Vision Inference Workloads on NVIDIA Jetson -- Extended",
+    "title_es": "Perfilado de cargas de trabajo de inferencia de visión simultáneas en NVIDIA Jetson -- Ampliado",
     "source_urls": [
       "https://arxiv.org/abs/2508.08430"
     ],
@@ -110896,7 +111189,7 @@
   },
   {
     "title": "Extremely Scalable Distributed Computation of Contour Trees via Pre-Simplification",
-    "title_es": "Extremely Scalable Distributed Computation of Contour Trees via Pre-Simplification",
+    "title_es": "Cálculo distribuido extremadamente escalable de árboles de contorno mediante presimplificación",
     "source_urls": [
       "https://arxiv.org/abs/2508.08433"
     ],
@@ -110913,7 +111206,7 @@
   },
   {
     "title": "Fast weight programming and linear transformers: from machine learning to neurobiology",
-    "title_es": "Fast weight programming and linear transformers: from machine learning to neurobiology",
+    "title_es": "Programación rápida de pesos y transformadores lineales: del aprendizaje automático a la neurobiología",
     "source_urls": [
       "https://arxiv.org/abs/2508.08435"
     ],
@@ -110930,7 +111223,7 @@
   },
   {
     "title": "Selective KV-Cache Sharing to Mitigate Timing Side-Channels in LLM Inference",
-    "title_es": "Selective KV-Cache Sharing to Mitigate Timing Side-Channels in LLM Inference",
+    "title_es": "Uso compartido selectivo de la caché KV para mitigar los canales laterales de temporización en la inferencia de LLM",
     "source_urls": [
       "https://arxiv.org/abs/2508.08438"
     ],
@@ -110947,7 +111240,7 @@
   },
   {
     "title": "Solver-Aided Expansion of Loops to Avoid Generate-and-Test",
-    "title_es": "Solver-Aided Expansion of Loops to Avoid Generate-and-Test",
+    "title_es": "Expansión de bucles asistida por solucionador para evitar el método de generar y probar",
     "source_urls": [
       "https://arxiv.org/abs/2508.08442"
     ],
@@ -110964,7 +111257,7 @@
   },
   {
     "title": "OverFill: Two-Stage Models for Efficient Language Model Decoding",
-    "title_es": "OverFill: Two-Stage Models for Efficient Language Model Decoding",
+    "title_es": "OverFill: modelos de dos etapas para una decodificación eficiente de modelos lingüísticos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08446"
     ],
@@ -110981,7 +111274,7 @@
   },
   {
     "title": "Towards Efficient and Practical GPU Multitasking in the Era of LLM",
-    "title_es": "Towards Efficient and Practical GPU Multitasking in the Era of LLM",
+    "title_es": "Hacia una multitarea con GPU eficiente y práctica en la era de los LLM",
     "source_urls": [
       "https://arxiv.org/abs/2508.08448"
     ],
@@ -110998,7 +111291,7 @@
   },
   {
     "title": "Differentiable Cyclic Causal Discovery Under Unmeasured Confounders",
-    "title_es": "Differentiable Cyclic Causal Discovery Under Unmeasured Confounders",
+    "title_es": "Descubrimiento causal cíclico diferenciable con factores de confusión no medidos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08450"
     ],
@@ -111015,7 +111308,7 @@
   },
   {
     "title": "Enhanced Liver Tumor Detection in CT Images Using 3D U-Net and Bat Algorithm for Hyperparameter Optimization",
-    "title_es": "Enhanced Liver Tumor Detection in CT Images Using 3D U-Net and Bat Algorithm for Hyperparameter Optimization",
+    "title_es": "Detección mejorada de tumores hepáticos en imágenes de TAC mediante 3D U-Net y el algoritmo del murciélago para la optimización de hiperparámetros",
     "source_urls": [
       "https://arxiv.org/abs/2508.08452"
     ],
@@ -111032,7 +111325,7 @@
   },
   {
     "title": "Temporal User Profiling with LLMs: Balancing Short-Term and Long-Term Preferences for Recommendations",
-    "title_es": "Temporal User Profiling with LLMs: Balancing Short-Term and Long-Term Preferences for Recommendations",
+    "title_es": "Elaboración de perfiles de usuario temporales con LLM: cómo conciliar las preferencias a corto y largo plazo para las recomendaciones",
     "source_urls": [
       "https://arxiv.org/abs/2508.08454"
     ],
@@ -111049,7 +111342,7 @@
   },
   {
     "title": "Architecting Long-Context LLM Acceleration with Packing-Prefetch Scheduler and Ultra-Large Capacity On-Chip Memories",
-    "title_es": "Architecting Long-Context LLM Acceleration with Packing-Prefetch Scheduler and Ultra-Large Capacity On-Chip Memories",
+    "title_es": "Arquitectura de la aceleración de LLM de contexto largo con programador de precarga por empaquetamiento y memorias integradas en el chip de capacidad ultragrande",
     "source_urls": [
       "https://arxiv.org/abs/2508.08457"
     ],
@@ -111066,7 +111359,7 @@
   },
   {
     "title": "Discrete Diffusion-Based Model-Level Explanation of Heterogeneous GNNs with Node Features",
-    "title_es": "Discrete Diffusion-Based Model-Level Explanation of Heterogeneous GNNs with Node Features",
+    "title_es": "Explicación a nivel de modelo basada en la difusión discreta de las GNN heterogéneas con características de nodo",
     "source_urls": [
       "https://arxiv.org/abs/2508.08458"
     ],
@@ -111083,7 +111376,7 @@
   },
   {
     "title": "Designing with Deception: ML- and Covert Gate-Enhanced Camouflaging to Thwart IC Reverse Engineering",
-    "title_es": "Designing with Deception: ML- and Covert Gate-Enhanced Camouflaging to Thwart IC Reverse Engineering",
+    "title_es": "Diseño con engaño: camuflaje mejorado mediante aprendizaje automático y puertas encubiertas para frustrar la ingeniería inversa de circuitos integrados",
     "source_urls": [
       "https://arxiv.org/abs/2508.08462"
     ],
@@ -111100,7 +111393,7 @@
   },
   {
     "title": "Short Proof: Exact Solution to the Finite Frobenius Coin Problem",
-    "title_es": "Short Proof: Exact Solution to the Finite Frobenius Coin Problem",
+    "title_es": "Demostración breve: solución exacta al problema de las monedas de Frobenius finito",
     "source_urls": [
       "https://arxiv.org/abs/2508.08464"
     ],
@@ -111117,7 +111410,7 @@
   },
   {
     "title": "Enhancing Small LLM Alignment through Margin-Based Objective Modifications under Resource Constraints",
-    "title_es": "Enhancing Small LLM Alignment through Margin-Based Objective Modifications under Resource Constraints",
+    "title_es": "Mejora de la alineación de los LLM pequeños mediante modificaciones de los objetivos basadas en los márgenes en condiciones de recursos limitados",
     "source_urls": [
       "https://arxiv.org/abs/2508.08466"
     ],
@@ -111134,7 +111427,7 @@
   },
   {
     "title": "Empowering Children to Create AI-Enabled Augmented Reality Experiences",
-    "title_es": "Empowering Children to Create AI-Enabled Augmented Reality Experiences",
+    "title_es": "Capacitar a los niños para crear experiencias de realidad aumentada con IA",
     "source_urls": [
       "https://arxiv.org/abs/2508.08467"
     ],
@@ -111151,7 +111444,7 @@
   },
   {
     "title": "Audio-Visual Speech Enhancement: Architectural Design and Deployment Strategies",
-    "title_es": "Audio-Visual Speech Enhancement: Architectural Design and Deployment Strategies",
+    "title_es": "Mejora del habla audiovisual: diseño arquitectónico y estrategias de implementación",
     "source_urls": [
       "https://arxiv.org/abs/2508.08468"
     ],
@@ -111168,7 +111461,7 @@
   },
   {
     "title": "Vector-Centric Machine Learning Systems: A Cross-Stack Approach",
-    "title_es": "Vector-Centric Machine Learning Systems: A Cross-Stack Approach",
+    "title_es": "Sistemas de aprendizaje automático centrados en vectores: un enfoque transversal",
     "source_urls": [
       "https://arxiv.org/abs/2508.08469"
     ],
@@ -111185,7 +111478,7 @@
   },
   {
     "title": "A Minimal Model for Emergent Collective Behaviors in Autonomous Robotic Multi-Agent Systems",
-    "title_es": "A Minimal Model for Emergent Collective Behaviors in Autonomous Robotic Multi-Agent Systems",
+    "title_es": "Un modelo minimalista para comportamientos colectivos emergentes en sistemas multiagente de robótica autónoma",
     "source_urls": [
       "https://arxiv.org/abs/2508.08473"
     ],
@@ -111202,7 +111495,7 @@
   },
   {
     "title": "Sparse Partial Optimal Transport via Quadratic Regularization",
-    "title_es": "Sparse Partial Optimal Transport via Quadratic Regularization",
+    "title_es": "Transporte óptimo parcial disperso mediante regularización cuadrática",
     "source_urls": [
       "https://arxiv.org/abs/2508.08476"
     ],
@@ -111219,7 +111512,7 @@
   },
   {
     "title": "A Fast GRASP Metaheuristic for the Trigger Arc TSP with MIP-Based Construction and Multi-Neighborhood Local Search",
-    "title_es": "A Fast GRASP Metaheuristic for the Trigger Arc TSP with MIP-Based Construction and Multi-Neighborhood Local Search",
+    "title_es": "Una metaheurística GRASP rápida para el TSP de arco de activación con construcción basada en MIP y búsqueda local multivecinaria",
     "source_urls": [
       "https://arxiv.org/abs/2508.08477"
     ],
@@ -111236,7 +111529,7 @@
   },
   {
     "title": "Benchmarking Federated Learning for Throughput Prediction in 5G Live Streaming Applications",
-    "title_es": "Benchmarking Federated Learning for Throughput Prediction in 5G Live Streaming Applications",
+    "title_es": "Evaluación comparativa del aprendizaje federado para la predicción del rendimiento en aplicaciones de «streaming» en directo 5G",
     "source_urls": [
       "https://arxiv.org/abs/2508.08479"
     ],
@@ -111253,7 +111546,7 @@
   },
   {
     "title": "Beyond Ordinal Preferences: Why Alignment Needs Cardinal Human Feedback",
-    "title_es": "Beyond Ordinal Preferences: Why Alignment Needs Cardinal Human Feedback",
+    "title_es": "Más allá de las preferencias ordinales: por qué la alineación necesita la retroalimentación humana cardinal",
     "source_urls": [
       "https://arxiv.org/abs/2508.08486"
     ],
@@ -111270,7 +111563,7 @@
   },
   {
     "title": "MAViS: A Multi-Agent Framework for Long-Sequence Video Storytelling",
-    "title_es": "MAViS: A Multi-Agent Framework for Long-Sequence Video Storytelling",
+    "title_es": "MAViS: Un marco multiagente para la narración de historias en vídeo de secuencias largas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08487"
     ],
@@ -111287,7 +111580,7 @@
   },
   {
     "title": "MuGa-VTON: Multi-Garment Virtual Try-On via Diffusion Transformers with Prompt Customization",
-    "title_es": "MuGa-VTON: Multi-Garment Virtual Try-On via Diffusion Transformers with Prompt Customization",
+    "title_es": "MuGa-VTON: Prueba virtual de varias prendas mediante transformadores de difusión con personalización de indicaciones",
     "source_urls": [
       "https://arxiv.org/abs/2508.08488"
     ],
@@ -111304,7 +111597,7 @@
   },
   {
     "title": "Momentum Point-Perplexity Mechanics in Large Language Models",
-    "title_es": "Momentum Point-Perplexity Mechanics in Large Language Models",
+    "title_es": "Mecánica de puntos de impulso-perplejidad en modelos de lenguaje grandes",
     "source_urls": [
       "https://arxiv.org/abs/2508.08492"
     ],
@@ -111321,7 +111614,7 @@
   },
   {
     "title": "POMO+: Leveraging starting nodes in POMO for solving Capacitated Vehicle Routing Problem",
-    "title_es": "POMO+: Leveraging starting nodes in POMO for solving Capacitated Vehicle Routing Problem",
+    "title_es": "POMO+: Aprovechamiento de los nodos iniciales en POMO para resolver el problema de ruteo de vehículos con capacidad limitada",
     "source_urls": [
       "https://arxiv.org/abs/2508.08493"
     ],
@@ -111338,7 +111631,7 @@
   },
   {
     "title": "Efficient Computation of Dominant Eigenvalues Using Adaptive Block Lanczos with Chebyshev Filtering",
-    "title_es": "Efficient Computation of Dominant Eigenvalues Using Adaptive Block Lanczos with Chebyshev Filtering",
+    "title_es": "Cálculo eficiente de valores propios dominantes mediante el método de Lanczos por bloques adaptativo con filtrado de Chebyshev",
     "source_urls": [
       "https://arxiv.org/abs/2508.08495"
     ],
@@ -111355,7 +111648,7 @@
   },
   {
     "title": "Solving Set Constraints with Comprehensions and Bounded Quantifiers",
-    "title_es": "Solving Set Constraints with Comprehensions and Bounded Quantifiers",
+    "title_es": "Resolución de restricciones de conjuntos con comprensiones y cuantificadores acotados",
     "source_urls": [
       "https://arxiv.org/abs/2508.08496"
     ],
@@ -111372,7 +111665,7 @@
   },
   {
     "title": "CObL: Toward Zero-Shot Ordinal Layering without User Prompting",
-    "title_es": "CObL: Toward Zero-Shot Ordinal Layering without User Prompting",
+    "title_es": "CObL: Hacia la estratificación ordinal de tipo «zero-shot» sin indicaciones del usuario",
     "source_urls": [
       "https://arxiv.org/abs/2508.08498"
     ],
@@ -111389,7 +111682,7 @@
   },
   {
     "title": "Large Language Models as Oracles for Ontology Alignment",
-    "title_es": "Large Language Models as Oracles for Ontology Alignment",
+    "title_es": "Los grandes modelos lingüísticos como oráculos para la alineación ontológica",
     "source_urls": [
       "https://arxiv.org/abs/2508.08500"
     ],
@@ -111406,7 +111699,7 @@
   },
   {
     "title": "GVGAI-LLM: Evaluating Large Language Model Agents with Infinite Games",
-    "title_es": "GVGAI-LLM: Evaluating Large Language Model Agents with Infinite Games",
+    "title_es": "GVGAI-LLM: Evaluación de agentes de modelos de lenguaje grande con juegos infinitos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08501"
     ],
@@ -111423,7 +111716,7 @@
   },
   {
     "title": "AirSignatureDB: Exploring In-Air Signature Biometrics in the Wild and its Privacy Concerns",
-    "title_es": "AirSignatureDB: Exploring In-Air Signature Biometrics in the Wild and its Privacy Concerns",
+    "title_es": "AirSignatureDB: Estudio de la biometría de firmas en el aire en condiciones reales y sus problemas de privacidad",
     "source_urls": [
       "https://arxiv.org/abs/2508.08502"
     ],
@@ -111440,7 +111733,7 @@
   },
   {
     "title": "JSPIM: A Skew-Aware PIM Accelerator for High-Performance Databases Join and Select Operations",
-    "title_es": "JSPIM: A Skew-Aware PIM Accelerator for High-Performance Databases Join and Select Operations",
+    "title_es": "JSPIM: un acelerador PIM sensible a la asimetría para las operaciones de unión y selección de bases de datos de alto rendimiento",
     "source_urls": [
       "https://arxiv.org/abs/2508.08503"
     ],
@@ -111457,7 +111750,7 @@
   },
   {
     "title": "When the Domain Expert Has No Time and the LLM Developer Has No Clinical Expertise: Real-World Lessons from LLM Co-Design in a Safety-Net Hospital",
-    "title_es": "When the Domain Expert Has No Time and the LLM Developer Has No Clinical Expertise: Real-World Lessons from LLM Co-Design in a Safety-Net Hospital",
+    "title_es": "Cuando el experto en el ámbito no tiene tiempo y el desarrollador de LLM no tiene experiencia clínica: lecciones del mundo real del codiseño de LLM en un hospital de la red de seguridad",
     "source_urls": [
       "https://arxiv.org/abs/2508.08504"
     ],
@@ -111474,7 +111767,7 @@
   },
   {
     "title": "Adaptique: Multi-objective and Context-aware Online Adaptation of Selection Techniques in Virtual Reality",
-    "title_es": "Adaptique: Multi-objective and Context-aware Online Adaptation of Selection Techniques in Virtual Reality",
+    "title_es": "Adaptique: adaptación en línea multiobjetivo y sensible al contexto de técnicas de selección en realidad virtual",
     "source_urls": [
       "https://arxiv.org/abs/2508.08505"
     ],
@@ -111491,7 +111784,7 @@
   },
   {
     "title": "AZRA: Extending the Affective Capabilities of Zoomorphic Robots using Augmented Reality",
-    "title_es": "AZRA: Extending the Affective Capabilities of Zoomorphic Robots using Augmented Reality",
+    "title_es": "AZRA: Ampliación de las capacidades afectivas de los robots zoomorfos mediante la realidad aumentada",
     "source_urls": [
       "https://arxiv.org/abs/2508.08507"
     ],
@@ -111508,7 +111801,7 @@
   },
   {
     "title": "Re:Verse -- Can Your VLM Read a Manga?",
-    "title_es": "Re:Verse -- Can Your VLM Read a Manga?",
+    "title_es": "Re:Verse -- ¿Puede su modelo de lenguaje y visión leer un manga?",
     "source_urls": [
       "https://arxiv.org/abs/2508.08508"
     ],
@@ -111525,7 +111818,7 @@
   },
   {
     "title": "Steerable Pluralism: Pluralistic Alignment via Few-Shot Comparative Regression",
-    "title_es": "Steerable Pluralism: Pluralistic Alignment via Few-Shot Comparative Regression",
+    "title_es": "Pluralismo orientable: alineación pluralista mediante regresión comparativa de pocos ejemplos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08509"
     ],
@@ -111542,7 +111835,7 @@
   },
   {
     "title": "Using LLMs to Capture Users' Temporal Context for Recommendation",
-    "title_es": "Using LLMs to Capture Users' Temporal Context for Recommendation",
+    "title_es": "Uso de LLM para captar el contexto temporal de los usuarios con vistas a las recomendaciones",
     "source_urls": [
       "https://arxiv.org/abs/2508.08512"
     ],
@@ -111559,7 +111852,7 @@
   },
   {
     "title": "DeCAL Tokenwise Compression",
-    "title_es": "DeCAL Tokenwise Compression",
+    "title_es": "Compresión Tokenwise de DeCAL",
     "source_urls": [
       "https://arxiv.org/abs/2508.08514"
     ],
@@ -111576,7 +111869,7 @@
   },
   {
     "title": "SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays",
-    "title_es": "SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays",
+    "title_es": "SharpXR: Eliminación de ruido con reconocimiento de estructuras para radiografías torácicas pediátricas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08518"
     ],
@@ -111593,7 +111886,7 @@
   },
   {
     "title": "VISOR: Visual Input-based Steering for Output Redirection in Vision-Language Models",
-    "title_es": "VISOR: Visual Input-based Steering for Output Redirection in Vision-Language Models",
+    "title_es": "VISOR: Dirección basada en la entrada visual para la redirección de la salida en modelos de visión y lenguaje",
     "source_urls": [
       "https://arxiv.org/abs/2508.08521"
     ],
@@ -111610,7 +111903,7 @@
   },
   {
     "title": "StreetViewAI: Making Street View Accessible Using Context-Aware Multimodal AI",
-    "title_es": "StreetViewAI: Making Street View Accessible Using Context-Aware Multimodal AI",
+    "title_es": "StreetViewAI: Hacer que Street View sea accesible mediante IA multimodal sensible al contexto",
     "source_urls": [
       "https://arxiv.org/abs/2508.08524"
     ],
@@ -111627,7 +111920,7 @@
   },
   {
     "title": "A Reinforcement Learning-Driven Task Scheduling Algorithm for Multi-Tenant Distributed Systems",
-    "title_es": "A Reinforcement Learning-Driven Task Scheduling Algorithm for Multi-Tenant Distributed Systems",
+    "title_es": "Un algoritmo de programación de tareas basado en el aprendizaje por refuerzo para sistemas distribuidos multiinquilino",
     "source_urls": [
       "https://arxiv.org/abs/2508.08525"
     ],
@@ -111644,7 +111937,7 @@
   },
   {
     "title": "Playing Atari Space Invaders with Sparse Cosine Optimized Policy Evolution",
-    "title_es": "Playing Atari Space Invaders with Sparse Cosine Optimized Policy Evolution",
+    "title_es": "Jugar a Space Invaders de Atari con evolución de políticas optimizada por coseno disperso",
     "source_urls": [
       "https://arxiv.org/abs/2508.08526"
     ],
@@ -111661,7 +111954,7 @@
   },
   {
     "title": "SynLLM: A Comparative Analysis of Large Language Models for Medical Tabular Synthetic Data Generation via Prompt Engineering",
-    "title_es": "SynLLM: A Comparative Analysis of Large Language Models for Medical Tabular Synthetic Data Generation via Prompt Engineering",
+    "title_es": "SynLLM: un análisis comparativo de los grandes modelos lingüísticos para la generación de datos sintéticos tabulares médicos mediante la ingeniería de «prompts»",
     "source_urls": [
       "https://arxiv.org/abs/2508.08529"
     ],
@@ -111678,7 +111971,7 @@
   },
   {
     "title": "Profiling Large Language Model Inference on Apple Silicon: A Quantization Perspective",
-    "title_es": "Profiling Large Language Model Inference on Apple Silicon: A Quantization Perspective",
+    "title_es": "Análisis de la inferencia de grandes modelos lingüísticos en Apple Silicon: una perspectiva de la cuantización",
     "source_urls": [
       "https://arxiv.org/abs/2508.08531"
     ],
@@ -111695,7 +111988,7 @@
   },
   {
     "title": "LLM-Driven Adaptive 6G-Ready Wireless Body Area Networks: Survey and Framework",
-    "title_es": "LLM-Driven Adaptive 6G-Ready Wireless Body Area Networks: Survey and Framework",
+    "title_es": "Redes inalámbricas de área corporal preparadas para la 6G y adaptativas basadas en LLM: estudio y marco",
     "source_urls": [
       "https://arxiv.org/abs/2508.08535"
     ],
@@ -111712,7 +112005,7 @@
   },
   {
     "title": "Training Kindai OCR with parallel textline images and self-attention feature distance-based loss",
-    "title_es": "Training Kindai OCR with parallel textline images and self-attention feature distance-based loss",
+    "title_es": "Entrenamiento de Kindai OCR con imágenes de líneas de texto paralelas y pérdida basada en la distancia de la función de autoatención",
     "source_urls": [
       "https://arxiv.org/abs/2508.08537"
     ],
@@ -111729,7 +112022,7 @@
   },
   {
     "title": "Biased Local SGD for Efficient Deep Learning on Heterogeneous Systems",
-    "title_es": "Biased Local SGD for Efficient Deep Learning on Heterogeneous Systems",
+    "title_es": "SGD local sesgado para un aprendizaje profundo eficiente en sistemas heterogéneos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08540"
     ],
@@ -111746,7 +112039,7 @@
   },
   {
     "title": "Hybrid Long and Short Range Flows for Point Cloud Filtering",
-    "title_es": "Hybrid Long and Short Range Flows for Point Cloud Filtering",
+    "title_es": "Flujos híbridos de largo y corto alcance para el filtrado de nubes de puntos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08542"
     ],
@@ -111763,7 +112056,7 @@
   },
   {
     "title": "M3-Net: A Cost-Effective Graph-Free MLP-Based Model for Traffic Prediction",
-    "title_es": "M3-Net: A Cost-Effective Graph-Free MLP-Based Model for Traffic Prediction",
+    "title_es": "M3-Net: un modelo rentable basado en MLP sin gráficos para la predicción del tráfico",
     "source_urls": [
       "https://arxiv.org/abs/2508.08543"
     ],
@@ -111780,7 +112073,7 @@
   },
   {
     "title": "AI Agents and the Law",
-    "title_es": "AI Agents and the Law",
+    "title_es": "Los agentes de IA y la ley",
     "source_urls": [
       "https://arxiv.org/abs/2508.08544"
     ],
@@ -111796,7 +112089,7 @@
   },
   {
     "title": "OmniLLP: Enhancing LLM-based Log Level Prediction with Context-Aware Retrieval",
-    "title_es": "OmniLLP: Enhancing LLM-based Log Level Prediction with Context-Aware Retrieval",
+    "title_es": "OmniLLP: Mejora de la predicción del nivel de registro basada en LLM con recuperación consciente del contexto",
     "source_urls": [
       "https://arxiv.org/abs/2508.08545"
     ],
@@ -111813,7 +112106,7 @@
   },
   {
     "title": "Calibration Attention: Instance-wise Temperature Scaling for Vision Transformers",
-    "title_es": "Calibration Attention: Instance-wise Temperature Scaling for Vision Transformers",
+    "title_es": "Atención a la calibración: Escala de temperatura por instancias para transformadores de visión",
     "source_urls": [
       "https://arxiv.org/abs/2508.08547"
     ],
@@ -111830,7 +112123,7 @@
   },
   {
     "title": "Boosting Generic Semi-Supervised Medical Image Segmentation via Diverse Teaching and Label Propagation",
-    "title_es": "Boosting Generic Semi-Supervised Medical Image Segmentation via Diverse Teaching and Label Propagation",
+    "title_es": "Mejora de la segmentación de imágenes médicas genéricas semisupervisada mediante la enseñanza diversificada y la propagación de etiquetas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08549"
     ],
@@ -111847,7 +112140,7 @@
   },
   {
     "title": "Fine-grained Video Dubbing Duration Alignment with Segment Supervised Preference Optimization",
-    "title_es": "Fine-grained Video Dubbing Duration Alignment with Segment Supervised Preference Optimization",
+    "title_es": "Alineación precisa de la duración del doblaje de vídeos con optimización de preferencias supervisada por segmentos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08550"
     ],
@@ -111864,7 +112157,7 @@
   },
   {
     "title": "UQGNN: Uncertainty Quantification of Graph Neural Networks for Multivariate Spatiotemporal Prediction",
-    "title_es": "UQGNN: Uncertainty Quantification of Graph Neural Networks for Multivariate Spatiotemporal Prediction",
+    "title_es": "UQGNN: Cuantificación de la incertidumbre de las redes neuronales gráficas para la predicción espaciotemporal multivariable",
     "source_urls": [
       "https://arxiv.org/abs/2508.08551"
     ],
@@ -111881,7 +112174,7 @@
   },
   {
     "title": "SHEFL: Resource-Aware Aggregation and Sparsification in Heterogeneous Ensemble Federated Learning",
-    "title_es": "SHEFL: Resource-Aware Aggregation and Sparsification in Heterogeneous Ensemble Federated Learning",
+    "title_es": "SHEFL: Agregación y esparcificación con conciencia de los recursos en el aprendizaje federado de conjuntos heterogéneos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08552"
     ],
@@ -111898,7 +112191,7 @@
   },
   {
     "title": "Explore, Listen, Inspect: Supporting Multimodal Interaction with 3D Surface and Point Data Visualizations",
-    "title_es": "Explore, Listen, Inspect: Supporting Multimodal Interaction with 3D Surface and Point Data Visualizations",
+    "title_es": "Explorar, escuchar, inspeccionar: apoyo a la interacción multimodal con visualizaciones de superficies 3D y datos de puntos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08554"
     ],
@@ -111915,7 +112208,7 @@
   },
   {
     "title": "Traffic Load-Aware Resource Management Strategy for Underwater Wireless Sensor Networks",
-    "title_es": "Traffic Load-Aware Resource Management Strategy for Underwater Wireless Sensor Networks",
+    "title_es": "Estrategia de gestión de recursos con reconocimiento de la carga de tráfico para redes de sensores inalámbricos submarinos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08555"
     ],
@@ -111932,7 +112225,7 @@
   },
   {
     "title": "Unlocking the Potential of Diffusion Priors in Blind Face Restoration",
-    "title_es": "Unlocking the Potential of Diffusion Priors in Blind Face Restoration",
+    "title_es": "Liberar el potencial de las distribuciones a priori de difusión en la restauración de rostros sin información previa",
     "source_urls": [
       "https://arxiv.org/abs/2508.08556"
     ],
@@ -111949,7 +112242,7 @@
   },
   {
     "title": "Fast adaptive tubal rank-revealing algorithm for t-product based tensor approximation",
-    "title_es": "Fast adaptive tubal rank-revealing algorithm for t-product based tensor approximation",
+    "title_es": "Algoritmo rápido adaptativo de revelación de rango tubal para la aproximación de tensores basada en el producto-t",
     "source_urls": [
       "https://arxiv.org/abs/2508.08557"
     ],
@@ -111966,7 +112259,7 @@
   },
   {
     "title": "Multi-Target Backdoor Attacks Against Speaker Recognition",
-    "title_es": "Multi-Target Backdoor Attacks Against Speaker Recognition",
+    "title_es": "Ataques de «backdoor» multidestino contra el reconocimiento de voz",
     "source_urls": [
       "https://arxiv.org/abs/2508.08559"
     ],
@@ -111983,7 +112276,7 @@
   },
   {
     "title": "Revisiting the City Tower Project: Geometric Principles and Structural Morphology in the Works of Louis I. Kahn and Anne Tyng",
-    "title_es": "Revisiting the City Tower Project: Geometric Principles and Structural Morphology in the Works of Louis I. Kahn and Anne Tyng",
+    "title_es": "Revisión del proyecto City Tower: principios geométricos y morfología estructural en las obras de Louis I. Kahn y Anne Tyng",
     "source_urls": [
       "https://arxiv.org/abs/2508.08561"
     ],
@@ -112000,7 +112293,7 @@
   },
   {
     "title": "Think as Cardiac Sonographers: Marrying SAM with Left Ventricular Indicators Measurements According to Clinical Guidelines",
-    "title_es": "Think as Cardiac Sonographers: Marrying SAM with Left Ventricular Indicators Measurements According to Clinical Guidelines",
+    "title_es": "Piense como un ecografista cardíaco: combinar el MAS con las mediciones de los indicadores del ventrículo izquierdo según las directrices clínicas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08566"
     ],
@@ -112017,7 +112310,7 @@
   },
   {
     "title": "Achievable Rates of Nanopore-based DNA Storage",
-    "title_es": "Achievable Rates of Nanopore-based DNA Storage",
+    "title_es": "Tasas alcanzables de almacenamiento de ADN basado en nanoporos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08567"
     ],
@@ -112034,7 +112327,7 @@
   },
   {
     "title": "Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation",
-    "title_es": "Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation",
+    "title_es": "Separación de la representación guiada por superclases para mitigar las correlaciones espurias",
     "source_urls": [
       "https://arxiv.org/abs/2508.08570"
     ],
@@ -112051,7 +112344,7 @@
   },
   {
     "title": "Bio-Generative Design Morphology with Radiolaria: An application of a Nature-Based Generative Shape Grammar for Geometrical Design of Space Frames",
-    "title_es": "Bio-Generative Design Morphology with Radiolaria: An application of a Nature-Based Generative Shape Grammar for Geometrical Design of Space Frames",
+    "title_es": "Morfología del diseño biogenerativo con radiolarios: una aplicación de una gramática de formas generativas basada en la naturaleza para el diseño geométrico de estructuras espaciales",
     "source_urls": [
       "https://arxiv.org/abs/2508.08572"
     ],
@@ -112068,7 +112361,7 @@
   },
   {
     "title": "Who pays the RENT? Implications of Spatial Inequality for Prediction-Based Allocation Policies",
-    "title_es": "Who pays the RENT? Implications of Spatial Inequality for Prediction-Based Allocation Policies",
+    "title_es": "¿Quién paga el ALQUILER? Implicaciones de la desigualdad espacial para las políticas de asignación basadas en predicciones",
     "source_urls": [
       "https://arxiv.org/abs/2508.08573"
     ],
@@ -112085,7 +112378,7 @@
   },
   {
     "title": "DeepFleet: Multi-Agent Foundation Models for Mobile Robots",
-    "title_es": "DeepFleet: Multi-Agent Foundation Models for Mobile Robots",
+    "title_es": "DeepFleet: modelos base multiagente para robots móviles",
     "source_urls": [
       "https://arxiv.org/abs/2508.08574"
     ],
@@ -112102,7 +112395,7 @@
   },
   {
     "title": "Developing a Calibrated Physics-Based Digital Twin for Construction Vehicles",
-    "title_es": "Developing a Calibrated Physics-Based Digital Twin for Construction Vehicles",
+    "title_es": "Desarrollo de un gemelo digital calibrado basado en la física para vehículos de construcción",
     "source_urls": [
       "https://arxiv.org/abs/2508.08576"
     ],
@@ -112119,7 +112412,7 @@
   },
   {
     "title": "DeePConverter: A Data-Driven Optimal Control Architecture for Grid-Connected Power Converters",
-    "title_es": "DeePConverter: A Data-Driven Optimal Control Architecture for Grid-Connected Power Converters",
+    "title_es": "DeePConverter: una arquitectura de control óptimo basada en datos para convertidores de potencia conectados a la red",
     "source_urls": [
       "https://arxiv.org/abs/2508.08578"
     ],
@@ -112136,7 +112429,7 @@
   },
   {
     "title": "CoSight: Exploring Viewer Contributions to Online Video Accessibility Through Descriptive Commenting",
-    "title_es": "CoSight: Exploring Viewer Contributions to Online Video Accessibility Through Descriptive Commenting",
+    "title_es": "CoSight: análisis de las contribuciones de los espectadores a la accesibilidad de los vídeos en línea mediante comentarios descriptivos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08582"
     ],
@@ -112153,7 +112446,7 @@
   },
   {
     "title": "AI Security Map: Holistic Organization of AI Security Technologies and Impacts on Stakeholders",
-    "title_es": "AI Security Map: Holistic Organization of AI Security Technologies and Impacts on Stakeholders",
+    "title_es": "Mapa de seguridad de la IA: organización holística de las tecnologías de seguridad de la IA y sus repercusiones en las partes interesadas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08583"
     ],
@@ -112170,7 +112463,7 @@
   },
   {
     "title": "RealisMotion: Decomposed Human Motion Control and Video Generation in the World Space",
-    "title_es": "RealisMotion: Decomposed Human Motion Control and Video Generation in the World Space",
+    "title_es": "RealisMotion: Control del movimiento humano descompuesto y generación de vídeo en el espacio mundial",
     "source_urls": [
       "https://arxiv.org/abs/2508.08588"
     ],
@@ -112187,7 +112480,7 @@
   },
   {
     "title": "DocThinker: Explainable Multimodal Large Language Models with Rule-based Reinforcement Learning for Document Understanding",
-    "title_es": "DocThinker: Explainable Multimodal Large Language Models with Rule-based Reinforcement Learning for Document Understanding",
+    "title_es": "DocThinker: Grandes modelos lingüísticos multimodales explicables con aprendizaje por refuerzo basado en reglas para la comprensión de documentos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08589"
     ],
@@ -112204,7 +112497,7 @@
   },
   {
     "title": "QueryCraft: Transformer-Guided Query Initialization for Enhanced Human-Object Interaction Detection",
-    "title_es": "QueryCraft: Transformer-Guided Query Initialization for Enhanced Human-Object Interaction Detection",
+    "title_es": "QueryCraft: inicialización de consultas guiada por transformadores para mejorar la detección de la interacción entre personas y objetos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08590"
     ],
@@ -112221,7 +112514,7 @@
   },
   {
     "title": "DepressLLM: Interpretable domain-adapted language model for depression detection from real-world narratives",
-    "title_es": "DepressLLM: Interpretable domain-adapted language model for depression detection from real-world narratives",
+    "title_es": "DepressLLM: Modelo lingüístico interpretable adaptado al ámbito para la detección de la depresión a partir de relatos del mundo real",
     "source_urls": [
       "https://arxiv.org/abs/2508.08591"
     ],
@@ -112238,7 +112531,7 @@
   },
   {
     "title": "Fact-Checking at Scale: Multimodal AI for Authenticity and Context Verification in Online Media",
-    "title_es": "Fact-Checking at Scale: Multimodal AI for Authenticity and Context Verification in Online Media",
+    "title_es": "Verificación de datos a gran escala: IA multimodal para la autenticidad y la verificación del contexto en los medios de comunicación en línea",
     "source_urls": [
       "https://arxiv.org/abs/2508.08592"
     ],
@@ -112255,7 +112548,7 @@
   },
   {
     "title": "Generative AI for Critical Infrastructure in Smart Grids: A Unified Framework for Synthetic Data Generation and Anomaly Detection",
-    "title_es": "Generative AI for Critical Infrastructure in Smart Grids: A Unified Framework for Synthetic Data Generation and Anomaly Detection",
+    "title_es": "IA generativa para infraestructuras críticas en redes inteligentes: un marco unificado para la generación de datos sintéticos y la detección de anomalías",
     "source_urls": [
       "https://arxiv.org/abs/2508.08593"
     ],
@@ -112272,7 +112565,7 @@
   },
   {
     "title": "How Conversational Structure and Style Shape Online Community Experiences",
-    "title_es": "How Conversational Structure and Style Shape Online Community Experiences",
+    "title_es": "Cómo la estructura y el estilo de las conversaciones dan forma a las experiencias de las comunidades en línea",
     "source_urls": [
       "https://arxiv.org/abs/2508.08596"
     ],
@@ -112289,7 +112582,7 @@
   },
   {
     "title": "Yan: Foundational Interactive Video Generation",
-    "title_es": "Yan: Foundational Interactive Video Generation",
+    "title_es": "Yan: Generación de vídeos interactivos básicos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08601"
     ],
@@ -112306,7 +112599,7 @@
   },
   {
     "title": "Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization",
-    "title_es": "Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization",
+    "title_es": "Adaptación transferible de modelos de visión y lenguaje independiente del modelo para una generalización eficiente de débil a fuerte",
     "source_urls": [
       "https://arxiv.org/abs/2508.08604"
     ],
@@ -112323,7 +112616,7 @@
   },
   {
     "title": "SelfHVD: Self-Supervised Handheld Video Deblurring for Mobile Phones",
-    "title_es": "SelfHVD: Self-Supervised Handheld Video Deblurring for Mobile Phones",
+    "title_es": "SelfHVD: Eliminación de desenfoque en vídeos grabados con dispositivos portátiles mediante aprendizaje autosupervisado para teléfonos móviles",
     "source_urls": [
       "https://arxiv.org/abs/2508.08605"
     ],
@@ -112340,7 +112633,7 @@
   },
   {
     "title": "Distributed optimization: designed for federated learning",
-    "title_es": "Distributed optimization: designed for federated learning",
+    "title_es": "Optimización distribuida: diseñada para el aprendizaje federado",
     "source_urls": [
       "https://arxiv.org/abs/2508.08606"
     ],
@@ -112357,7 +112650,7 @@
   },
   {
     "title": "Autonomous Mobile Plant Watering Robot : A Kinematic Approach",
-    "title_es": "Autonomous Mobile Plant Watering Robot : A Kinematic Approach",
+    "title_es": "Robot móvil autónomo de riego de plantas: un enfoque cinemático",
     "source_urls": [
       "https://arxiv.org/abs/2508.08607"
     ],
@@ -112374,7 +112667,7 @@
   },
   {
     "title": "Neural Artistic Style and Color Transfer Using Deep Learning",
-    "title_es": "Neural Artistic Style and Color Transfer Using Deep Learning",
+    "title_es": "Estilo artístico neuronal y transferencia de color mediante aprendizaje profundo",
     "source_urls": [
       "https://arxiv.org/abs/2508.08608"
     ],
@@ -112391,7 +112684,7 @@
   },
   {
     "title": "Optimizing Retrieval-Augmented Generation (RAG) for Colloquial Cantonese: A LoRA-Based Systematic Review",
-    "title_es": "Optimizing Retrieval-Augmented Generation (RAG) for Colloquial Cantonese: A LoRA-Based Systematic Review",
+    "title_es": "Optimización de la generación aumentada por recuperación (RAG) para el cantonés coloquial: una revisión sistemática basada en LoRA",
     "source_urls": [
       "https://arxiv.org/abs/2508.08610"
     ],
@@ -112408,7 +112701,7 @@
   },
   {
     "title": "Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation",
-    "title_es": "Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation",
+    "title_es": "Aprendizaje de indicaciones visuales jerárquicas para la segmentación continua de instancias de vídeo",
     "source_urls": [
       "https://arxiv.org/abs/2508.08612"
     ],
@@ -112425,7 +112718,7 @@
   },
   {
     "title": "UGM2N: An Unsupervised and Generalizable Mesh Movement Network via M-Uniform Loss",
-    "title_es": "UGM2N: An Unsupervised and Generalizable Mesh Movement Network via M-Uniform Loss",
+    "title_es": "UGM2N: Una red de movimiento de malla no supervisada y generalizable mediante pérdida M-uniforme",
     "source_urls": [
       "https://arxiv.org/abs/2508.08615"
     ],
@@ -112442,7 +112735,7 @@
   },
   {
     "title": "Communication Efficient Robotic Mixed Reality with Gaussian Splatting Cross-Layer Optimization",
-    "title_es": "Communication Efficient Robotic Mixed Reality with Gaussian Splatting Cross-Layer Optimization",
+    "title_es": "Realidad mixta robótica eficiente en cuanto a la comunicación con optimización entre capas mediante «gaussian splatting»",
     "source_urls": [
       "https://arxiv.org/abs/2508.08624"
     ],
@@ -112459,7 +112752,7 @@
   },
   {
     "title": "Dynamic Rank Adjustment for Accurate and Efficient Neural Network Training",
-    "title_es": "Dynamic Rank Adjustment for Accurate and Efficient Neural Network Training",
+    "title_es": "Ajuste dinámico del rango para un entrenamiento preciso y eficiente de las redes neuronales",
     "source_urls": [
       "https://arxiv.org/abs/2508.08625"
     ],
@@ -112476,7 +112769,7 @@
   },
   {
     "title": "QoE-Aware Service Provision for Mobile AR Rendering: An Agent-Driven Approach",
-    "title_es": "QoE-Aware Service Provision for Mobile AR Rendering: An Agent-Driven Approach",
+    "title_es": "Prestación de servicios con consideración de la QoE para la renderización de RA móvil: un enfoque basado en agentes",
     "source_urls": [
       "https://arxiv.org/abs/2508.08627"
     ],
@@ -112493,7 +112786,7 @@
   },
   {
     "title": "Securing Educational LLMs: A Generalised Taxonomy of Attacks on LLMs and DREAD Risk Assessment",
-    "title_es": "Securing Educational LLMs: A Generalised Taxonomy of Attacks on LLMs and DREAD Risk Assessment",
+    "title_es": "Protección de los LLM educativos: una taxonomía generalizada de los ataques a los LLM y evaluación del riesgo DREAD",
     "source_urls": [
       "https://arxiv.org/abs/2508.08629"
     ],
@@ -112510,7 +112803,7 @@
   },
   {
     "title": "AgriGPT: a Large Language Model Ecosystem for Agriculture",
-    "title_es": "AgriGPT: a Large Language Model Ecosystem for Agriculture",
+    "title_es": "AgriGPT: un ecosistema de modelos de lenguaje grande para la agricultura",
     "source_urls": [
       "https://arxiv.org/abs/2508.08632"
     ],
@@ -112527,7 +112820,7 @@
   },
   {
     "title": "Diminution: On Reducing the Size of Grounding ASP Programs",
-    "title_es": "Diminution: On Reducing the Size of Grounding ASP Programs",
+    "title_es": "Reducción: sobre la reducción del tamaño de los programas ASP de base",
     "source_urls": [
       "https://arxiv.org/abs/2508.08633"
     ],
@@ -112544,7 +112837,7 @@
   },
   {
     "title": "Adaptive Personalized Conversational Information Retrieval",
-    "title_es": "Adaptive Personalized Conversational Information Retrieval",
+    "title_es": "Recuperación de información conversacional personalizada y adaptativa",
     "source_urls": [
       "https://arxiv.org/abs/2508.08634"
     ],
@@ -112561,7 +112854,7 @@
   },
   {
     "title": "Classifier Language Models: Unifying Sparse Finetuning and Adaptive Tokenization for Specialized Classification Tasks",
-    "title_es": "Classifier Language Models: Unifying Sparse Finetuning and Adaptive Tokenization for Specialized Classification Tasks",
+    "title_es": "Modelos lingüísticos de clasificación: unificación del ajuste fino disperso y la tokenización adaptativa para tareas de clasificación especializadas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08635"
     ],
@@ -112578,7 +112871,7 @@
   },
   {
     "title": "InternBootcamp Technical Report: Boosting LLM Reasoning with Verifiable Task Scaling",
-    "title_es": "InternBootcamp Technical Report: Boosting LLM Reasoning with Verifiable Task Scaling",
+    "title_es": "Informe técnico de InternBootcamp: Mejora del razonamiento de los LLM mediante el escalado verificable de tareas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08636"
     ],
@@ -112595,7 +112888,7 @@
   },
   {
     "title": "MiGrATe: Mixed-Policy GRPO for Adaptation at Test-Time",
-    "title_es": "MiGrATe: Mixed-Policy GRPO for Adaptation at Test-Time",
+    "title_es": "MiGrATe: GRPO de políticas mixtas para la adaptación en el momento de la prueba",
     "source_urls": [
       "https://arxiv.org/abs/2508.08641"
     ],
@@ -112612,7 +112905,7 @@
   },
   {
     "title": "XR Reality Check: What Commercial Devices Deliver for Spatial Tracking",
-    "title_es": "XR Reality Check: What Commercial Devices Deliver for Spatial Tracking",
+    "title_es": "Puesta a prueba de la realidad extendida: qué ofrecen los dispositivos comerciales para el seguimiento espacial",
     "source_urls": [
       "https://arxiv.org/abs/2508.08642"
     ],
@@ -112629,7 +112922,7 @@
   },
   {
     "title": "AME: Aligned Manifold Entropy for Robust Vision-Language Distillation",
-    "title_es": "AME: Aligned Manifold Entropy for Robust Vision-Language Distillation",
+    "title_es": "AME: Entropía de colector alineado para una destilación robusta de visión-lenguaje",
     "source_urls": [
       "https://arxiv.org/abs/2508.08644"
     ],
@@ -112646,7 +112939,7 @@
   },
   {
     "title": "Quick on the Uptake: Eliciting Implicit Intents from Human Demonstrations for Personalized Mobile-Use Agents",
-    "title_es": "Quick on the Uptake: Eliciting Implicit Intents from Human Demonstrations for Personalized Mobile-Use Agents",
+    "title_es": "Rápido para aprender: cómo extraer intenciones implícitas de las demostraciones humanas para crear agentes personalizados de uso móvil",
     "source_urls": [
       "https://arxiv.org/abs/2508.08645"
     ],
@@ -112663,7 +112956,7 @@
   },
   {
     "title": "P-CAFE: Personalized Cost-Aware Incremental Feature Selection For Electronic Health Records",
-    "title_es": "P-CAFE: Personalized Cost-Aware Incremental Feature Selection For Electronic Health Records",
+    "title_es": "P-CAFE: Selección incremental de características personalizada y consciente de los costes para historiales médicos electrónicos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08646"
     ],
@@ -112680,7 +112973,7 @@
   },
   {
     "title": "LLaMA-Based Models for Aspect-Based Sentiment Analysis",
-    "title_es": "LLaMA-Based Models for Aspect-Based Sentiment Analysis",
+    "title_es": "Modelos basados en LLaMA para el análisis de sentimientos basado en aspectos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08649"
     ],
@@ -112697,7 +112990,7 @@
   },
   {
     "title": "UWB at WASSA-2024 Shared Task 2: Cross-lingual Emotion Detection",
-    "title_es": "UWB at WASSA-2024 Shared Task 2: Cross-lingual Emotion Detection",
+    "title_es": "UWB en la tarea compartida 2 de WASSA-2024: Detección de emociones interlingüística",
     "source_urls": [
       "https://arxiv.org/abs/2508.08650"
     ],
@@ -112714,7 +113007,7 @@
   },
   {
     "title": "Prompt-Based Approach for Czech Sentiment Analysis",
-    "title_es": "Prompt-Based Approach for Czech Sentiment Analysis",
+    "title_es": "Enfoque basado en «prompts» para el análisis de sentimientos en checo",
     "source_urls": [
       "https://arxiv.org/abs/2508.08651"
     ],
@@ -112731,7 +113024,7 @@
   },
   {
     "title": "Prompt-and-Check: Using Large Language Models to Evaluate Communication Protocol Compliance in Simulation-Based Training",
-    "title_es": "Prompt-and-Check: Using Large Language Models to Evaluate Communication Protocol Compliance in Simulation-Based Training",
+    "title_es": "Solicitar y comprobar: uso de grandes modelos lingüísticos para evaluar el cumplimiento del protocolo de comunicación en la formación basada en simulaciones",
     "source_urls": [
       "https://arxiv.org/abs/2508.08652"
     ],
@@ -112748,7 +113041,7 @@
   },
   {
     "title": "LLM driven Text-to-Table Generation through Sub-Tasks Guidance and Iterative Refinement",
-    "title_es": "LLM driven Text-to-Table Generation through Sub-Tasks Guidance and Iterative Refinement",
+    "title_es": "Generación de texto a tabla impulsada por LLM mediante orientación de subtareas y perfeccionamiento iterativo",
     "source_urls": [
       "https://arxiv.org/abs/2508.08653"
     ],
@@ -112765,7 +113058,7 @@
   },
   {
     "title": "Hypervisor-based Double Extortion Ransomware Detection Method Using Kitsune Network Features",
-    "title_es": "Hypervisor-based Double Extortion Ransomware Detection Method Using Kitsune Network Features",
+    "title_es": "Método de detección de «ransomware» de doble extorsión basado en hipervisores mediante las funciones de Kitsune Network",
     "source_urls": [
       "https://arxiv.org/abs/2508.08655"
     ],
@@ -112782,7 +113075,7 @@
   },
   {
     "title": "Evasive Ransomware Attacks Using Low-level Behavioral Adversarial Examples",
-    "title_es": "Evasive Ransomware Attacks Using Low-level Behavioral Adversarial Examples",
+    "title_es": "Ataques de «ransomware» evasivos mediante ejemplos adversariales de comportamiento de bajo nivel",
     "source_urls": [
       "https://arxiv.org/abs/2508.08656"
     ],
@@ -112799,7 +113092,7 @@
   },
   {
     "title": "$\\text{M}^{2}$LLM: Multi-view Molecular Representation Learning with Large Language Models",
-    "title_es": "$\\text{M}^{2}$LLM: Multi-view Molecular Representation Learning with Large Language Models",
+    "title_es": "$\\text{M}^{2}$LLM: Aprendizaje de la representación molecular multivista con grandes modelos lingüísticos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08657"
     ],
@@ -112816,7 +113109,7 @@
   },
   {
     "title": "Hybrid Node-Destroyer Model with Large Neighborhood Search for Solving the Capacitated Vehicle Routing Problem",
-    "title_es": "Hybrid Node-Destroyer Model with Large Neighborhood Search for Solving the Capacitated Vehicle Routing Problem",
+    "title_es": "Modelo híbrido de destrucción de nodos con búsqueda de vecindarios amplios para resolver el problema de ruteo de vehículos con capacidad limitada",
     "source_urls": [
       "https://arxiv.org/abs/2508.08659"
     ],
@@ -112833,7 +113126,7 @@
   },
   {
     "title": "Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation",
-    "title_es": "Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation",
+    "title_es": "Adaptación de dominios unificada y basada en la semántica para la segmentación de imágenes médicas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08660"
     ],
@@ -112850,7 +113143,7 @@
   },
   {
     "title": "Hallucinations in Code Change to Natural Language Generation: Prevalence and Evaluation of Detection Metrics",
-    "title_es": "Hallucinations in Code Change to Natural Language Generation: Prevalence and Evaluation of Detection Metrics",
+    "title_es": "Alucinaciones en el cambio de código a generación de lenguaje natural: prevalencia y evaluación de las métricas de detección",
     "source_urls": [
       "https://arxiv.org/abs/2508.08661"
     ],
@@ -112867,7 +113160,7 @@
   },
   {
     "title": "Aryabhata: An exam-focused language model for JEE Math",
-    "title_es": "Aryabhata: An exam-focused language model for JEE Math",
+    "title_es": "Aryabhata: un modelo lingüístico centrado en los exámenes para las Matemáticas del JEE",
     "source_urls": [
       "https://arxiv.org/abs/2508.08665"
     ],
@@ -112884,7 +113177,7 @@
   },
   {
     "title": "Learning Generalizable and Efficient Image Watermarking via Hierarchical Two-Stage Optimization",
-    "title_es": "Learning Generalizable and Efficient Image Watermarking via Hierarchical Two-Stage Optimization",
+    "title_es": "Aprendizaje de marcas de agua en imágenes generalizables y eficientes mediante optimización jerárquica en dos etapas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08667"
     ],
@@ -112901,7 +113194,7 @@
   },
   {
     "title": "Convergent Q-Learning for Infinite-Horizon General-Sum Markov Games through Behavioral Economics",
-    "title_es": "Convergent Q-Learning for Infinite-Horizon General-Sum Markov Games through Behavioral Economics",
+    "title_es": "Q-Learning convergente para juegos de Markov de suma general de horizonte infinito a través de la economía del comportamiento",
     "source_urls": [
       "https://arxiv.org/abs/2508.08669"
     ],
@@ -112918,7 +113211,7 @@
   },
   {
     "title": "Imposing AI: Deceptive design patterns against sustainability",
-    "title_es": "Imposing AI: Deceptive design patterns against sustainability",
+    "title_es": "Imposición de la IA: patrones de diseño engañosos contra la sostenibilidad",
     "source_urls": [
       "https://arxiv.org/abs/2508.08672"
     ],
@@ -112935,7 +113228,7 @@
   },
   {
     "title": "Multi-level Collaborative Distillation Meets Global Workspace Model: A Unified Framework for OCIL",
-    "title_es": "Multi-level Collaborative Distillation Meets Global Workspace Model: A Unified Framework for OCIL",
+    "title_es": "La destilación colaborativa multinivel se une al modelo de espacio de trabajo global: un marco unificado para OCIL",
     "source_urls": [
       "https://arxiv.org/abs/2508.08677"
     ],
@@ -112952,7 +113245,7 @@
   },
   {
     "title": "Exploring Large Language Model Agents for Piloting Social Experiments",
-    "title_es": "Exploring Large Language Model Agents for Piloting Social Experiments",
+    "title_es": "Exploración de agentes de grandes modelos lingüísticos para la realización de experimentos sociales piloto",
     "source_urls": [
       "https://arxiv.org/abs/2508.08678"
     ],
@@ -112969,7 +113262,7 @@
   },
   {
     "title": "MMIF-AMIN: Adaptive Loss-Driven Multi-Scale Invertible Dense Network for Multimodal Medical Image Fusion",
-    "title_es": "MMIF-AMIN: Adaptive Loss-Driven Multi-Scale Invertible Dense Network for Multimodal Medical Image Fusion",
+    "title_es": "MMIF-AMIN: Red densa invertible multiescala adaptativa basada en pérdidas para la fusión de imágenes médicas multimodales",
     "source_urls": [
       "https://arxiv.org/abs/2508.08679"
     ],
@@ -112986,7 +113279,7 @@
   },
   {
     "title": "TopXGen: Topic-Diverse Parallel Data Generation for Low-Resource Machine Translation",
-    "title_es": "TopXGen: Topic-Diverse Parallel Data Generation for Low-Resource Machine Translation",
+    "title_es": "TopXGen: generación de datos paralelos de temas diversos para la traducción automática con pocos recursos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08680"
     ],
@@ -113003,7 +113296,7 @@
   },
   {
     "title": "How to Resolve Envy by Adding Goods",
-    "title_es": "How to Resolve Envy by Adding Goods",
+    "title_es": "Cómo resolver la envidia añadiendo bienes",
     "source_urls": [
       "https://arxiv.org/abs/2508.08682"
     ],
@@ -113020,7 +113313,7 @@
   },
   {
     "title": "Efficient Function Approximation Under Heteroskedastic Noise",
-    "title_es": "Efficient Function Approximation Under Heteroskedastic Noise",
+    "title_es": "Aproximación eficiente de funciones en condiciones de ruido heterocedástico",
     "source_urls": [
       "https://arxiv.org/abs/2508.08683"
     ],
@@ -113037,7 +113330,7 @@
   },
   {
     "title": "Out of the Box, into the Clinic? Evaluating State-of-the-Art ASR for Clinical Applications for Older Adults",
-    "title_es": "Out of the Box, into the Clinic? Evaluating State-of-the-Art ASR for Clinical Applications for Older Adults",
+    "title_es": "¿De la teoría a la práctica clínica? Evaluación del reconocimiento automático del habla (ASR) de última generación para aplicaciones clínicas destinadas a personas mayores",
     "source_urls": [
       "https://arxiv.org/abs/2508.08684"
     ],
@@ -113054,7 +113347,7 @@
   },
   {
     "title": "PADReg: Physics-Aware Deformable Registration Guided by Contact Force for Ultrasound Sequences",
-    "title_es": "PADReg: Physics-Aware Deformable Registration Guided by Contact Force for Ultrasound Sequences",
+    "title_es": "PADReg: Registro deformable sensible a la física guiado por la fuerza de contacto para secuencias de ultrasonidos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08685"
     ],
@@ -113071,7 +113364,7 @@
   },
   {
     "title": "Expert-Guided Diffusion Planner for Auto-bidding",
-    "title_es": "Expert-Guided Diffusion Planner for Auto-bidding",
+    "title_es": "Planificador de difusión guiado por expertos para pujas automáticas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08687"
     ],
@@ -113088,7 +113381,7 @@
   },
   {
     "title": "STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision",
-    "title_es": "STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision",
+    "title_es": "STELAR-VISION: Aprendizaje eficiente consciente de la topología propia para un razonamiento alineado en visión",
     "source_urls": [
       "https://arxiv.org/abs/2508.08688"
     ],
@@ -113105,7 +113398,7 @@
   },
   {
     "title": "ZS-Puffin: Design, Modeling and Implementation of an Unmanned Aerial-Aquatic Vehicle with Amphibious Wings",
-    "title_es": "ZS-Puffin: Design, Modeling and Implementation of an Unmanned Aerial-Aquatic Vehicle with Amphibious Wings",
+    "title_es": "ZS-Puffin: Diseño, modelado e implementación de un vehículo aéreo-acuático no tripulado con alas anfibias",
     "source_urls": [
       "https://arxiv.org/abs/2508.08690"
     ],
@@ -113122,7 +113415,7 @@
   },
   {
     "title": "ROD: RGB-Only Fast and Efficient Off-road Freespace Detection",
-    "title_es": "ROD: RGB-Only Fast and Efficient Off-road Freespace Detection",
+    "title_es": "ROD: Detección rápida y eficiente de espacios libres fuera de la carretera solo con RGB",
     "source_urls": [
       "https://arxiv.org/abs/2508.08697"
     ],
@@ -113139,7 +113432,7 @@
   },
   {
     "title": "Subjective and Objective Quality Assessment of Banding Artifacts on Compressed Videos",
-    "title_es": "Subjective and Objective Quality Assessment of Banding Artifacts on Compressed Videos",
+    "title_es": "Evaluación subjetiva y objetiva de la calidad de los artefactos de bandas en vídeos comprimidos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08700"
     ],
@@ -113156,7 +113449,7 @@
   },
   {
     "title": "SafeFix: Targeted Model Repair via Controlled Image Generation",
-    "title_es": "SafeFix: Targeted Model Repair via Controlled Image Generation",
+    "title_es": "SafeFix: Reparación de modelos dirigida mediante generación controlada de imágenes",
     "source_urls": [
       "https://arxiv.org/abs/2508.08701"
     ],
@@ -113173,7 +113466,7 @@
   },
   {
     "title": "Adaptive Confidence-Wise Loss for Improved Lens Structure Segmentation in AS-OCT",
-    "title_es": "Adaptive Confidence-Wise Loss for Improved Lens Structure Segmentation in AS-OCT",
+    "title_es": "Pérdida adaptativa basada en la confianza para mejorar la segmentación de la estructura del cristalino en la AS-OCT",
     "source_urls": [
       "https://arxiv.org/abs/2508.08705"
     ],
@@ -113190,7 +113483,7 @@
   },
   {
     "title": "OmniVTLA: Vision-Tactile-Language-Action Model with Semantic-Aligned Tactile Sensing",
-    "title_es": "OmniVTLA: Vision-Tactile-Language-Action Model with Semantic-Aligned Tactile Sensing",
+    "title_es": "OmniVTLA: Modelo visión-táctil-lenguaje-acción con detección táctil alineada semánticamente",
     "source_urls": [
       "https://arxiv.org/abs/2508.08706"
     ],
@@ -113207,7 +113500,7 @@
   },
   {
     "title": "Towards Safe Imitation Learning via Potential Field-Guided Flow Matching",
-    "title_es": "Towards Safe Imitation Learning via Potential Field-Guided Flow Matching",
+    "title_es": "Hacia un aprendizaje por imitación seguro mediante el «flow matching» guiado por campos potenciales",
     "source_urls": [
       "https://arxiv.org/abs/2508.08707"
     ],
@@ -113224,7 +113517,7 @@
   },
   {
     "title": "CRADLE: Conversational RTL Design Space Exploration with LLM-based Multi-Agent Systems",
-    "title_es": "CRADLE: Conversational RTL Design Space Exploration with LLM-based Multi-Agent Systems",
+    "title_es": "CRADLE: Exploración del espacio de diseño RTL conversacional con sistemas multiagente basados en LLM",
     "source_urls": [
       "https://arxiv.org/abs/2508.08709"
     ],
@@ -113241,7 +113534,7 @@
   },
   {
     "title": "A Survey on Parallel Text Generation: From Parallel Decoding to Diffusion Language Models",
-    "title_es": "A Survey on Parallel Text Generation: From Parallel Decoding to Diffusion Language Models",
+    "title_es": "Un estudio sobre la generación de textos paralelos: de la decodificación paralela a los modelos de lenguaje de difusión",
     "source_urls": [
       "https://arxiv.org/abs/2508.08712"
     ],
@@ -113258,7 +113551,7 @@
   },
   {
     "title": "Eat your own KR: a KR-based approach to index Semantic Web Endpoints and Knowledge Graphs",
-    "title_es": "Eat your own KR: a KR-based approach to index Semantic Web Endpoints and Knowledge Graphs",
+    "title_es": "Coma su propia RC: un enfoque basado en la RC para indexar puntos finales de la Web Semántica y grafos de conocimiento",
     "source_urls": [
       "https://arxiv.org/abs/2508.08713"
     ],
@@ -113275,7 +113568,7 @@
   },
   {
     "title": "Generative Modeling for Robust Deep Reinforcement Learning on the Traveling Salesman Problem",
-    "title_es": "Generative Modeling for Robust Deep Reinforcement Learning on the Traveling Salesman Problem",
+    "title_es": "Modelado generativo para un aprendizaje por refuerzo profundo robusto en el problema del viajante de comercio",
     "source_urls": [
       "https://arxiv.org/abs/2508.08718"
     ],
@@ -113292,7 +113585,7 @@
   },
   {
     "title": "IROTE: Human-like Traits Elicitation of Large Language Model via In-Context Self-Reflective Optimization",
-    "title_es": "IROTE: Human-like Traits Elicitation of Large Language Model via In-Context Self-Reflective Optimization",
+    "title_es": "IROTE: Obtención de rasgos similares a los humanos en un modelo lingüístico grande mediante la optimización autorreflexiva en contexto",
     "source_urls": [
       "https://arxiv.org/abs/2508.08719"
     ],
@@ -113309,7 +113602,7 @@
   },
   {
     "title": "Architecture and FPGA Implementation of Digital Time-to-Digital Converter for Sensing Applications",
-    "title_es": "Architecture and FPGA Implementation of Digital Time-to-Digital Converter for Sensing Applications",
+    "title_es": "Arquitectura e implementación en FPGA de un convertidor tiempo-digital para aplicaciones de detección",
     "source_urls": [
       "https://arxiv.org/abs/2508.08725"
     ],
@@ -113326,7 +113619,7 @@
   },
   {
     "title": "Simulating Generative Social Agents via Theory-Informed Workflow Design",
-    "title_es": "Simulating Generative Social Agents via Theory-Informed Workflow Design",
+    "title_es": "Simulación de agentes sociales generativos mediante el diseño de flujos de trabajo basados en teorías",
     "source_urls": [
       "https://arxiv.org/abs/2508.08726"
     ],
@@ -113343,7 +113636,7 @@
   },
   {
     "title": "Magical: Medical Lay Language Generation via Semantic Invariance and Layperson-tailored Adaptation",
-    "title_es": "Magical: Medical Lay Language Generation via Semantic Invariance and Layperson-tailored Adaptation",
+    "title_es": "Magical: generación de lenguaje médico en términos sencillos mediante la invariancia semántica y la adaptación pensada para personas sin conocimientos médicos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08730"
     ],
@@ -113360,7 +113653,7 @@
   },
   {
     "title": "Caption: Generating Informative Content Labels for Image Buttons Using Next-Screen Context",
-    "title_es": "Caption: Generating Informative Content Labels for Image Buttons Using Next-Screen Context",
+    "title_es": "Pie de foto: Generación de etiquetas de contenido informativo para botones de imagen utilizando el contexto de la pantalla siguiente",
     "source_urls": [
       "https://arxiv.org/abs/2508.08731"
     ],
@@ -113377,7 +113670,7 @@
   },
   {
     "title": "Elucidating Rectified Flow with Deterministic Sampler: Polynomial Discretization Complexity for Multi and One-step Models",
-    "title_es": "Elucidating Rectified Flow with Deterministic Sampler: Polynomial Discretization Complexity for Multi and One-step Models",
+    "title_es": "Aclaración del flujo rectificado con muestreador determinista: complejidad de la discretización polinómica para modelos de varios pasos y de un solo paso",
     "source_urls": [
       "https://arxiv.org/abs/2508.08735"
     ],
@@ -113394,7 +113687,7 @@
   },
   {
     "title": "Optimum 1-Step Majority-Logic Decoding of Binary Reed-Muller Codes",
-    "title_es": "Optimum 1-Step Majority-Logic Decoding of Binary Reed-Muller Codes",
+    "title_es": "Decodificación óptima de lógica mayoritaria en un paso de códigos binarios de Reed-Muller",
     "source_urls": [
       "https://arxiv.org/abs/2508.08736"
     ],
@@ -113411,7 +113704,7 @@
   },
   {
     "title": "From Data to Insight: Using Contextual Scenarios to Teach Critical Thinking in Data Visualisation",
-    "title_es": "From Data to Insight: Using Contextual Scenarios to Teach Critical Thinking in Data Visualisation",
+    "title_es": "De los datos a la información: uso de escenarios contextuales para enseñar el pensamiento crítico en la visualización de datos",
     "source_urls": [
       "https://arxiv.org/abs/2508.08737"
     ],
@@ -113428,7 +113721,7 @@
   },
   {
     "title": "Dead Zone of Accountability: Why Social Claims in Machine Learning Research Should Be Articulated and Defended",
-    "title_es": "Dead Zone of Accountability: Why Social Claims in Machine Learning Research Should Be Articulated and Defended",
+    "title_es": "Zona muerta de la responsabilidad: por qué deben articularse y defenderse las reivindicaciones sociales en la investigación sobre aprendizaje automático",
     "source_urls": [
       "https://arxiv.org/abs/2508.08739"
     ],
@@ -113445,7 +113738,7 @@
   },
   {
     "title": "Two for One, One for All: Deterministic LDC-based Robust Computation in Congested Clique",
-    "title_es": "Two for One, One for All: Deterministic LDC-based Robust Computation in Congested Clique",
+    "title_es": "Dos por uno, uno para todos: computación robusta determinista basada en LDC en clica congestionada",
     "source_urls": [
       "https://arxiv.org/abs/2508.08740"
     ],
@@ -113462,7 +113755,7 @@
   },
   {
     "title": "SciRerankBench: Benchmarking Rerankers Towards Scientific Retrieval-Augmented Generated LLMs",
-    "title_es": "SciRerankBench: Benchmarking Rerankers Towards Scientific Retrieval-Augmented Generated LLMs",
+    "title_es": "SciRerankBench: evaluación comparativa de los rerankers para los LLM generados con recuperación científica aumentada",
     "source_urls": [
       "https://arxiv.org/abs/2508.08742"
     ],
@@ -113479,7 +113772,7 @@
   },
   {
     "title": "Boosting Action-Information via a Variational Bottleneck on Unlabelled Robot Videos",
-    "title_es": "Boosting Action-Information via a Variational Bottleneck on Unlabelled Robot Videos",
+    "title_es": "Mejora de la información sobre acciones mediante un cuello de botella variacional en vídeos de robots sin etiquetar",
     "source_urls": [
       "https://arxiv.org/abs/2508.08743"
     ],
@@ -113496,7 +113789,7 @@
   },
   {
     "title": "Scalable Graph Indexing using GPUs for Approximate Nearest Neighbor Search",
-    "title_es": "Scalable Graph Indexing using GPUs for Approximate Nearest Neighbor Search",
+    "title_es": "Indexación de grafos escalable mediante GPU para la búsqueda aproximada del vecino más cercano",
     "source_urls": [
       "https://arxiv.org/abs/2508.08744"
     ],
@@ -113513,7 +113806,7 @@
   },
   {
     "title": "Comprehensive Comparison Network: a framework for locality-aware, routes-comparable and interpretable route recommendation",
-    "title_es": "Comprehensive Comparison Network: a framework for locality-aware, routes-comparable and interpretable route recommendation",
+    "title_es": "Red de comparación integral: un marco para la recomendación de rutas que tenga en cuenta la localidad, permita comparar rutas y sea interpretable",
     "source_urls": [
       "https://arxiv.org/abs/2508.08745"
     ],
@@ -113530,7 +113823,7 @@
   },
   {
     "title": "Interpretable Reward Model via Sparse Autoencoder",
-    "title_es": "Interpretable Reward Model via Sparse Autoencoder",
+    "title_es": "Modelo de recompensa interpretable mediante un autocodificador disperso",
     "source_urls": [
       "https://arxiv.org/abs/2508.08746"
     ],
@@ -113547,7 +113840,7 @@
   },
   {
     "title": "Visual Prompting for Robotic Manipulation with Annotation-Guided Pick-and-Place Using ACT",
-    "title_es": "Visual Prompting for Robotic Manipulation with Annotation-Guided Pick-and-Place Using ACT",
+    "title_es": "Indicaciones visuales para la manipulación robótica con recogida y colocación guiadas por anotaciones mediante ACT",
     "source_urls": [
       "https://arxiv.org/abs/2508.08748"
     ],
@@ -113564,7 +113857,7 @@
   },
   {
     "title": "Approximate DBSCAN under Differential Privacy",
-    "title_es": "Approximate DBSCAN under Differential Privacy",
+    "title_es": "DBSCAN aproximado con privacidad diferencial",
     "source_urls": [
       "https://arxiv.org/abs/2508.08749"
     ],
@@ -113581,7 +113874,7 @@
   },
   {
     "title": "Exploring Palette based Color Guidance in Diffusion Models",
-    "title_es": "Exploring Palette based Color Guidance in Diffusion Models",
+    "title_es": "Exploración de la orientación cromática basada en paletas en los modelos de difusión",
     "source_urls": [
       "https://arxiv.org/abs/2508.08754"
     ],
@@ -113598,7 +113891,7 @@
   },
   {
     "title": "Solving Approximation Tasks with Greedy Deep Kernel Methods",
-    "title_es": "Solving Approximation Tasks with Greedy Deep Kernel Methods",
+    "title_es": "Resolución de tareas de aproximación con métodos de kernel profundo codicioso",
     "source_urls": [
       "https://arxiv.org/abs/2508.08759"
     ],
@@ -113615,7 +113908,7 @@
   },
   {
     "title": "DevNous: An LLM-Based Multi-Agent System for Grounding IT Project Management in Unstructured Conversation",
-    "title_es": "DevNous: An LLM-Based Multi-Agent System for Grounding IT Project Management in Unstructured Conversation",
+    "title_es": "DevNous: un sistema multiagente basado en LLM para fundamentar la gestión de proyectos informáticos en conversaciones no estructuradas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08761"
     ],
@@ -113632,7 +113925,7 @@
   },
   {
     "title": "CARES: Collaborative Agentic Reasoning for Error Detection in Surgery",
-    "title_es": "CARES: Collaborative Agentic Reasoning for Error Detection in Surgery",
+    "title_es": "CARES: Razonamiento agente colaborativo para la detección de errores en cirugía",
     "source_urls": [
       "https://arxiv.org/abs/2508.08764"
     ],
@@ -113649,7 +113942,7 @@
   },
   {
     "title": "Bridging the Gap: A Framework for Real-World Video Deepfake Detection via Social Network Compression Emulation",
-    "title_es": "Bridging the Gap: A Framework for Real-World Video Deepfake Detection via Social Network Compression Emulation",
+    "title_es": "Cerrar la brecha: un marco para la detección de «deepfakes» de vídeo en el mundo real mediante la emulación de la compresión de las redes sociales",
     "source_urls": [
       "https://arxiv.org/abs/2508.08765"
     ],
@@ -113666,7 +113959,7 @@
   },
   {
     "title": "Robot can reduce superior's dominance in group discussions with human social hierarchy",
-    "title_es": "Robot can reduce superior's dominance in group discussions with human social hierarchy",
+    "title_es": "Un robot puede reducir el dominio de los superiores en los debates de grupo con jerarquía social humana",
     "source_urls": [
       "https://arxiv.org/abs/2508.08767"
     ],
@@ -113683,7 +113976,7 @@
   },
   {
     "title": "Differentiated Information Mining: A Semi-supervised Learning Framework for GNNs",
-    "title_es": "Differentiated Information Mining: A Semi-supervised Learning Framework for GNNs",
+    "title_es": "Minería de información diferenciada: un marco de aprendizaje semisupervisado para las GNN",
     "source_urls": [
       "https://arxiv.org/abs/2508.08769"
     ],
@@ -113700,7 +113993,7 @@
   },
   {
     "title": "Optimal Boost Design for Auto-bidding Mechanism with Publisher Quality Constraints",
-    "title_es": "Optimal Boost Design for Auto-bidding Mechanism with Publisher Quality Constraints",
+    "title_es": "Diseño de impulso óptimo para el mecanismo de pujas automáticas con restricciones de calidad del editor",
     "source_urls": [
       "https://arxiv.org/abs/2508.08772"
     ],
@@ -113717,7 +114010,7 @@
   },
   {
     "title": "Designing Memory-Augmented AR Agents for Spatiotemporal Reasoning in Personalized Task Assistance",
-    "title_es": "Designing Memory-Augmented AR Agents for Spatiotemporal Reasoning in Personalized Task Assistance",
+    "title_es": "Diseño de agentes de RA con memoria aumentada para el razonamiento espaciotemporal en la asistencia personalizada en tareas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08774"
     ],
@@ -113734,7 +114027,7 @@
   },
   {
     "title": "SonicRadiation: A Hybrid Numerical Solution for Sound Radiation without Ghost Cells",
-    "title_es": "SonicRadiation: A Hybrid Numerical Solution for Sound Radiation without Ghost Cells",
+    "title_es": "SonicRadiation: una solución numérica híbrida para la radiación sonora sin celdas fantasma",
     "source_urls": [
       "https://arxiv.org/abs/2508.08775"
     ],
@@ -113751,7 +114044,7 @@
   },
   {
     "title": "Evaluating Podcast Recommendations with Profile-Aware LLM-as-a-Judge",
-    "title_es": "Evaluating Podcast Recommendations with Profile-Aware LLM-as-a-Judge",
+    "title_es": "Evaluación de recomendaciones de pódcasts con un LLM-as-a-Judge que tiene en cuenta el perfil",
     "source_urls": [
       "https://arxiv.org/abs/2508.08777"
     ],
@@ -113768,7 +114061,7 @@
   },
   {
     "title": "SHREC 2025: Retrieval of Optimal Objects for Multi-modal Enhanced Language and Spatial Assistance (ROOMELSA)",
-    "title_es": "SHREC 2025: Retrieval of Optimal Objects for Multi-modal Enhanced Language and Spatial Assistance (ROOMELSA)",
+    "title_es": "SHREC 2025: Recuperación de objetos óptimos para la asistencia lingüística y espacial multimodal mejorada (ROOMELSA)",
     "source_urls": [
       "https://arxiv.org/abs/2508.08781"
     ],
@@ -113785,7 +114078,7 @@
   },
   {
     "title": "DiffPose-Animal: A Language-Conditioned Diffusion Framework for Animal Pose Estimation",
-    "title_es": "DiffPose-Animal: A Language-Conditioned Diffusion Framework for Animal Pose Estimation",
+    "title_es": "DiffPose-Animal: Un marco de difusión condicionado por el lenguaje para la estimación de la postura de los animales",
     "source_urls": [
       "https://arxiv.org/abs/2508.08783"
     ],
@@ -113802,7 +114095,7 @@
   },
   {
     "title": "Privacy-protected Retrieval-Augmented Generation for Knowledge Graph Question Answering",
-    "title_es": "Privacy-protected Retrieval-Augmented Generation for Knowledge Graph Question Answering",
+    "title_es": "Generación aumentada por recuperación con protección de la privacidad para responder a preguntas sobre grafos de conocimiento",
     "source_urls": [
       "https://arxiv.org/abs/2508.08785"
     ],
@@ -113819,7 +114112,7 @@
   },
   {
     "title": "Never Compromise to Vulnerabilities: A Comprehensive Survey on AI Governance",
-    "title_es": "Never Compromise to Vulnerabilities: A Comprehensive Survey on AI Governance",
+    "title_es": "No ceda nunca ante las vulnerabilidades: una encuesta exhaustiva sobre la gobernanza de la IA",
     "source_urls": [
       "https://arxiv.org/abs/2508.08789"
     ],
@@ -113836,7 +114129,7 @@
   },
   {
     "title": "Feedback-Driven Tool-Use Improvements in Large Language Models via Automated Build Environments",
-    "title_es": "Feedback-Driven Tool-Use Improvements in Large Language Models via Automated Build Environments",
+    "title_es": "Mejoras en el uso de herramientas basadas en comentarios en modelos lingüísticos grandes mediante entornos de compilación automatizados",
     "source_urls": [
       "https://arxiv.org/abs/2508.08791"
     ],
@@ -113853,7 +114146,7 @@
   },
   {
     "title": "Region-Adaptive Video Sharpening via Rate-Perception Optimization",
-    "title_es": "Region-Adaptive Video Sharpening via Rate-Perception Optimization",
+    "title_es": "Nitidez de vídeo adaptativa a la región mediante la optimización de la percepción de la velocidad",
     "source_urls": [
       "https://arxiv.org/abs/2508.08794"
     ],
@@ -113870,7 +114163,7 @@
   },
   {
     "title": "A Dual-Axis Taxonomy of Knowledge Editing for LLMs: From Mechanisms to Functions",
-    "title_es": "A Dual-Axis Taxonomy of Knowledge Editing for LLMs: From Mechanisms to Functions",
+    "title_es": "Una taxonomía biaxial de la edición de conocimientos para los LLM: de los mecanismos a las funciones",
     "source_urls": [
       "https://arxiv.org/abs/2508.08795"
     ],
@@ -113887,7 +114180,7 @@
   },
   {
     "title": "MonoPartNeRF:Human Reconstruction from Monocular Video via Part-Based Neural Radiance Fields",
-    "title_es": "MonoPartNeRF:Human Reconstruction from Monocular Video via Part-Based Neural Radiance Fields",
+    "title_es": "MonoPartNeRF: Reconstrucción humana a partir de vídeos monoculares mediante campos de radiancia neuronal basados en partes",
     "source_urls": [
       "https://arxiv.org/abs/2508.08798"
     ],
@@ -113904,7 +114197,7 @@
   },
   {
     "title": "Fault Tolerant Multi-Agent Learning with Adversarial Budget Constraints",
-    "title_es": "Fault Tolerant Multi-Agent Learning with Adversarial Budget Constraints",
+    "title_es": "Aprendizaje multiagente tolerante a fallos con restricciones presupuestarias adversas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08800"
     ],
@@ -113921,7 +114214,7 @@
   },
   {
     "title": "TechOps: Technical Documentation Templates for the AI Act",
-    "title_es": "TechOps: Technical Documentation Templates for the AI Act",
+    "title_es": "TechOps: Plantillas de documentación técnica para la Ley de IA",
     "source_urls": [
       "https://arxiv.org/abs/2508.08804"
     ],
@@ -113938,7 +114231,7 @@
   },
   {
     "title": "Opening Musical Creativity? Embedded Ideologies in Generative-AI Music Systems",
-    "title_es": "Opening Musical Creativity? Embedded Ideologies in Generative-AI Music Systems",
+    "title_es": "¿Abrir la creatividad musical? Ideologías implícitas en los sistemas musicales de IA generativa",
     "source_urls": [
       "https://arxiv.org/abs/2508.08805"
     ],
@@ -113955,7 +114248,7 @@
   },
   {
     "title": "Effective and Efficient Attributed Hypergraph Embedding on Nodes and Hyperedges",
-    "title_es": "Effective and Efficient Attributed Hypergraph Embedding on Nodes and Hyperedges",
+    "title_es": "Incrustación de hipergrafos atribuidos eficaz y eficiente en nodos e hiperaristas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08807"
     ],
@@ -113972,7 +114265,7 @@
   },
   {
     "title": "Identity-Preserving Aging and De-Aging of Faces in the StyleGAN Latent Space",
-    "title_es": "Identity-Preserving Aging and De-Aging of Faces in the StyleGAN Latent Space",
+    "title_es": "Envejecimiento y rejuvenecimiento de rostros preservando la identidad en el espacio latente de StyleGAN",
     "source_urls": [
       "https://arxiv.org/abs/2508.08808"
     ],
@@ -113989,7 +114282,7 @@
   },
   {
     "title": "Not in My Backyard! Temporal Voting Over Public Chores",
-    "title_es": "Not in My Backyard! Temporal Voting Over Public Chores",
+    "title_es": "¡En mi barrio, no! Votación temporal sobre tareas públicas",
     "source_urls": [
       "https://arxiv.org/abs/2508.08810"
     ],
@@ -114006,7 +114299,7 @@
   },
   {
     "title": "Revisiting Efficient Semantic Segmentation: Learning Offsets for Better Spatial and Class Feature Alignment",
-    "title_es": "Revisiting Efficient Semantic Segmentation: Learning Offsets for Better Spatial and Class Feature Alignment",
+    "title_es": "Revisión de la segmentación semántica eficiente: aprendizaje de desplazamientos para una mejor alineación espacial y de características de clase",
     "source_urls": [
       "https://arxiv.org/abs/2508.08811"
     ],
@@ -114023,7 +114316,7 @@
   },
   {
     "title": "TARA: Token-Aware LoRA for Composable Personalization in Diffusion Models",
-    "title_es": "TARA: Token-Aware LoRA for Composable Personalization in Diffusion Models",
+    "title_es": "TARA: LoRA con reconocimiento de «tokens» para una personalización componible en modelos de difusión",
     "source_urls": [
       "https://arxiv.org/abs/2508.08812"
     ],
@@ -169066,23 +169359,6 @@
     ]
   },
   {
-    "title": "A free fermions in disguise model with claws, by Kohei Fukai, István Vona, Balázs Pozsgay",
-    "title_es": "A free fermions in disguise model with claws, by Kohei Fukai, István Vona, Balázs Pozsgay",
-    "source_urls": [
-      "https://scipost.org/scipostphys.21.1.011"
-    ],
-    "url": "https://scipost.org/scipostphys.21.1.011",
-    "source": "SciPost Publications",
-    "published": "",
-    "date": "",
-    "category": "noticia",
-    "tags": [
-      "free",
-      "fermions",
-      "disguise"
-    ]
-  },
-  {
     "title": "Galaxy NGC 474: Shells and Star Streams",
     "title_es": "Galaxy NGC 474: Shells and Star Streams",
     "source_urls": [
@@ -169269,23 +169545,6 @@
     ]
   },
   {
-    "title": "Spectral bifurcation and anomalous supercurrent in dissipative topological insulator-based Josephson junctions, by Ardamon Sten, Paramita Dutta, Sudeep Kumar Ghosh",
-    "title_es": "Spectral bifurcation and anomalous supercurrent in dissipative topological insulator-based Josephson junctions, by Ardamon Sten, Paramita Dutta, Sudeep Kumar Ghosh",
-    "source_urls": [
-      "https://scipost.org/scipostphyscore.9.3.043"
-    ],
-    "url": "https://scipost.org/scipostphyscore.9.3.043",
-    "source": "SciPost Publications",
-    "published": "",
-    "date": "",
-    "category": "noticia",
-    "tags": [
-      "spectral",
-      "bifurcation",
-      "anomalous"
-    ]
-  },
-  {
     "title": "The Large Magellanic Cloud",
     "title_es": "The Large Magellanic Cloud",
     "source_urls": [
@@ -169303,23 +169562,6 @@
     ]
   },
   {
-    "title": "Gapless phases in (2+1)d with non-invertible symmetries, by Lakshya Bhardwaj, Yuhan Gai, Sheng-Jie Huang, Kansei Inamura, Sakura Schäfer-Nameki, Apoorv Tiwari, Alison Warman",
-    "title_es": "Gapless phases in (2+1)d with non-invertible symmetries, by Lakshya Bhardwaj, Yuhan Gai, Sheng-Jie Huang, Kansei Inamura, Sakura Schäfer-Nameki, Apoorv Tiwari, Alison Warman",
-    "source_urls": [
-      "https://scipost.org/scipostphys.21.1.019"
-    ],
-    "url": "https://scipost.org/scipostphys.21.1.019",
-    "source": "SciPost Publications",
-    "published": "",
-    "date": "",
-    "category": "noticia",
-    "tags": [
-      "gapless",
-      "phases",
-      "21d"
-    ]
-  },
-  {
     "title": "RCW 86: Historical Supernova Remnant",
     "title_es": "RCW 86: Historical Supernova Remnant",
     "source_urls": [
@@ -169334,23 +169576,6 @@
       "rcw",
       "historical",
       "supernova"
-    ]
-  },
-  {
-    "title": "A reverse black hole information problem, by Jan de Boer, Jildou Hollander, Andrew Rolph",
-    "title_es": "A reverse black hole information problem, by Jan de Boer, Jildou Hollander, Andrew Rolph",
-    "source_urls": [
-      "https://scipost.org/scipostphys.21.1.020"
-    ],
-    "url": "https://scipost.org/scipostphys.21.1.020",
-    "source": "SciPost Publications",
-    "published": "",
-    "date": "",
-    "category": "noticia",
-    "tags": [
-      "reverse",
-      "black",
-      "hole"
     ]
   },
   {
@@ -169384,23 +169609,6 @@
       "simulation",
       "tng50",
       "galaxy"
-    ]
-  },
-  {
-    "title": "Fay identities for polylogarithms on higher-genus Riemann surfaces, by Eric D&#x27;Hoker, Oliver Schlotterer",
-    "title_es": "Fay identities for polylogarithms on higher-genus Riemann surfaces, by Eric D&#x27;Hoker, Oliver Schlotterer",
-    "source_urls": [
-      "https://scipost.org/scipostphys.21.1.021"
-    ],
-    "url": "https://scipost.org/scipostphys.21.1.021",
-    "source": "SciPost Publications",
-    "published": "",
-    "date": "",
-    "category": "noticia",
-    "tags": [
-      "fay",
-      "identities",
-      "polylogarithms"
     ]
   },
   {
