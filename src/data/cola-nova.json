@@ -183,5 +183,53 @@
       "fecha": "2026-12-24",
       "reel": "https://www.instagram.com/reel/DhVMUTWTBy1/"
     }
+  },
+  {
+    "slug": "arbol-navidad-quimica",
+    "titulo": "Tu árbol de Navidad es un laboratorio químico",
+    "categoria": "Química",
+    "resumen": "Especial de Navidad: los árboles naturales desprenden compuestos volátiles. Un estudio de un abeto de Douglas midió cómo cambiaban sus emisiones de monoterpenos durante 17 días.",
+    "parrafos": [
+      "El característico aroma de las coníferas se debe en parte a compuestos orgánicos volátiles (COV). Entre ellos se encuentran los monoterpenos, hidrocarburos de fórmula general C₁₀H₁₆ que contribuyen al olor de estos árboles. Uno de los compuestos detectados en el experimento fue el limoneno, también asociado a aromas cítricos.",
+      "Poppendieck, Robertson y Link (2024), investigadores del Instituto Nacional de Estándares y Tecnología de Estados Unidos (NIST), estudiaron durante 17 días un abeto de Douglas recién cortado en una cámara experimental de 31,5 m³ a 22 °C. Cuantificaron las emisiones de monoterpenos mediante espectrometría de masas con transferencia de protones (PTR-MS).",
+      "La tasa de emisión de monoterpenos alcanzó un máximo de 12,4 mg/h el primer día y descendió hasta aproximadamente 1 mg/h el tercero: una reducción cercana al 92 % respecto al máximo inicial.",
+      "El experimento se realizó con un único árbol en condiciones controladas. Por tanto, las cifras no se pueden generalizar a todas las coníferas ni a todos los árboles de Navidad. Tampoco se midió la intensidad del aroma percibido por las personas, por lo que no cabe afirmar que el olor disminuyera en ese mismo porcentaje.",
+      "Las imágenes presentan ilustraciones y una recreación didáctica del experimento. Las partículas del vídeo son una representación conceptual de las moléculas que no se ven a simple vista. ¡Feliz Navidad de parte de NOVA y FuturoCientífico!"
+    ],
+    "fuente": "https://doi.org/10.1016/j.indenv.2023.100002",
+    "fuentes": [
+      {
+        "texto": "Poppendieck, D., Robertson, R. y Link, M. F. (2024). Jingle bells, what are those smells? Indoor VOC emissions from a live Christmas tree. Indoor Environments, 1, 100002.",
+        "url": "https://doi.org/10.1016/j.indenv.2023.100002"
+      }
+    ],
+    "imagen": "/nova/infografias/arbol-navidad-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/arbol-navidad-lamina-1.webp",
+        "alt": "Un árbol de Navidad natural con una ampliación de sus agujas. Las ramas liberan moléculas volátiles que contribuyen a su aroma. Ilustración divulgativa.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/arbol-navidad-lamina-2.webp",
+        "alt": "Monoterpenos de fórmula C10H16, compuestos volátiles que contribuyen al aroma de las coníferas. En el experimento se detectó limoneno.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/arbol-navidad-lamina-3.webp",
+        "alt": "Recreación de la cámara experimental con un abeto de Douglas, estudiado durante 17 días. Tasa de emisión de monoterpenos: 12,4 mg/h en el pico del primer día y 1 mg/h el tercer día, aproximadamente un 92 % menos. El estudio incluyó un solo árbol.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "video": "/nova/videos/arbol-navidad-nova.mp4",
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhX3gtTDU4T/",
+      "fecha": "2026-12-25",
+      "reel": "https://www.instagram.com/reel/DhX5D-jNhbf/"
+    }
   }
 ]
