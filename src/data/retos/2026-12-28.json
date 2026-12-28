@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-28",
+  "titulo": "Renos y aromas: ciencia de Navidad",
+  "fecha": "2026-12-28",
+  "descripcion": "Diez preguntas nuevas sobre el tapetum de los renos y las emisiones de un árbol de Navidad estudiado en laboratorio.",
+  "preguntas": [
+    {
+      "id": "nova-04-01",
+      "pregunta": "¿Qué tejido cambia de reflejo con las estaciones en los renos?",
+      "opciones": [
+        "El iris",
+        "El tapetum lucidum",
+        "La córnea",
+        "El cristalino"
+      ],
+      "correcta": 1,
+      "explicacion": "El tapetum lucidum es una capa reflectante detrás de la retina; no es el iris.",
+      "ficha": "/nova/renos-superpoder-visual",
+      "fuente": "https://doi.org/10.1098/rspb.2013.2451"
+    },
+    {
+      "id": "nova-04-02",
+      "pregunta": "¿Qué reflejo presenta el tapetum del reno en verano y en invierno?",
+      "opciones": [
+        "Azul y dorado",
+        "Blanco y negro",
+        "Rojo y verde",
+        "Dorado y azul"
+      ],
+      "correcta": 3,
+      "explicacion": "Las muestras de verano reflejaban luz dorada y las de invierno azul.",
+      "ficha": "/nova/renos-superpoder-visual",
+      "fuente": "https://doi.org/10.1098/rspb.2013.2451"
+    },
+    {
+      "id": "nova-04-03",
+      "pregunta": "¿Qué separación disminuyó en las muestras de invierno?",
+      "opciones": [
+        "La separación entre fibrillas de colágeno",
+        "La distancia entre iris y córnea",
+        "La distancia entre retina y cristalino",
+        "La separación entre ambos ojos"
+      ],
+      "correcta": 0,
+      "explicacion": "La separación media entre fibrillas del tapetum pasó de 43,1 a 26 nanómetros en los grupos comparados.",
+      "ficha": "/nova/renos-superpoder-visual",
+      "fuente": "https://doi.org/10.1098/rspb.2013.2451"
+    },
+    {
+      "id": "nova-04-04",
+      "pregunta": "¿Qué técnica permitió medir la separación de las fibrillas del tapetum?",
+      "opciones": [
+        "Ecografía",
+        "Fotografía macroscópica",
+        "Microscopía electrónica",
+        "Resonancia magnética"
+      ],
+      "correcta": 2,
+      "explicacion": "El equipo midió las distancias nanométricas mediante imágenes de microscopía electrónica.",
+      "ficha": "/nova/renos-superpoder-visual",
+      "fuente": "https://doi.org/10.1098/rspb.2013.2451"
+    },
+    {
+      "id": "nova-04-05",
+      "pregunta": "¿Qué muestras se compararon en el análisis microscópico de los renos?",
+      "opciones": [
+        "El mismo ojo en ocho meses",
+        "Ojos de cuatro animales de cada estación",
+        "Cuatro especies distintas",
+        "Ojos de dos renos y dos alces"
+      ],
+      "correcta": 1,
+      "explicacion": "Se comparó un ojo de cada uno de cuatro animales de verano y cuatro de invierno; no se siguió al mismo reno entre estaciones.",
+      "ficha": "/nova/renos-superpoder-visual",
+      "fuente": "https://doi.org/10.1098/rspb.2013.2451"
+    },
+    {
+      "id": "nova-04-06",
+      "pregunta": "¿Durante cuánto tiempo se estudiaron las emisiones del abeto de Douglas?",
+      "opciones": [
+        "3 días",
+        "7 días",
+        "17 días",
+        "30 días"
+      ],
+      "correcta": 2,
+      "explicacion": "Se midieron los compuestos volátiles durante 17 días en una cámara controlada.",
+      "ficha": "/nova/arbol-navidad-quimica",
+      "fuente": "https://doi.org/10.1016/j.indenv.2023.100002"
+    },
+    {
+      "id": "nova-04-07",
+      "pregunta": "¿Qué técnica se utilizó para caracterizar los compuestos volátiles del árbol?",
+      "opciones": [
+        "Espectrometría de masas con transferencia de protones",
+        "Microscopía electrónica",
+        "Secuenciación de ADN",
+        "Difracción de rayos X"
+      ],
+      "correcta": 0,
+      "explicacion": "El equipo utilizó PTR-MS para caracterizar las emisiones del abeto.",
+      "ficha": "/nova/arbol-navidad-quimica",
+      "fuente": "https://doi.org/10.1016/j.indenv.2023.100002"
+    },
+    {
+      "id": "nova-04-08",
+      "pregunta": "¿Qué ocurrió con la tasa de emisión de monoterpenos entre el primer y el tercer día?",
+      "opciones": [
+        "Subió de 1 a 12,4 mg/h",
+        "Permaneció en 12,4 mg/h",
+        "Descendió hasta cero",
+        "Bajó de un máximo de 12,4 a aproximadamente 1 mg/h"
+      ],
+      "correcta": 3,
+      "explicacion": "La tasa cayó aproximadamente un 92 % respecto al máximo inicial; esa cifra describe emisiones, no intensidad percibida del olor.",
+      "ficha": "/nova/arbol-navidad-quimica",
+      "fuente": "https://doi.org/10.1016/j.indenv.2023.100002"
+    },
+    {
+      "id": "nova-04-09",
+      "pregunta": "¿Cuántos árboles incluyó el experimento de emisiones descrito?",
+      "opciones": [
+        "Diecisiete",
+        "Uno",
+        "Treinta y uno",
+        "Cincuenta y dos"
+      ],
+      "correcta": 1,
+      "explicacion": "El experimento se realizó con un único abeto de Douglas. No representa por sí solo todos los árboles o especies.",
+      "ficha": "/nova/arbol-navidad-quimica",
+      "fuente": "https://doi.org/10.1016/j.indenv.2023.100002"
+    },
+    {
+      "id": "nova-04-10",
+      "pregunta": "¿Qué midió directamente el estudio del árbol de Navidad?",
+      "opciones": [
+        "La intensidad del aroma valorada por personas",
+        "La duración del olor en todos los hogares",
+        "Las emisiones de compuestos volátiles en una cámara",
+        "La preferencia por aromas cítricos"
+      ],
+      "correcta": 2,
+      "explicacion": "Se midieron emisiones químicas en condiciones controladas, no la intensidad del aroma percibido por personas.",
+      "ficha": "/nova/arbol-navidad-quimica",
+      "fuente": "https://doi.org/10.1016/j.indenv.2023.100002"
+    }
+  ]
+}
