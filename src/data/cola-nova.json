@@ -231,5 +231,44 @@
       "fecha": "2026-12-25",
       "reel": "https://www.instagram.com/reel/DhX5D-jNhbf/"
     }
+  },
+  {
+    "slug": "gen-de-la-inocencia",
+    "titulo": "¿Existe el gen de la inocencia?",
+    "categoria": "Genética",
+    "resumen": "Especial Santos Inocentes: un estudio de más de 33.000 donantes daneses investigó la genética de la confianza social, no la inocencia ni la facilidad para caer en bromas.",
+    "parrafos": [
+      "Un estudio de asociación genómica (GWAS) publicado en Scientific Reports en 2024 analizó la confianza social autodeclarada de 33.882 donantes de sangre daneses. Los investigadores estimaron una heredabilidad basada en variantes de un solo nucleótido de aproximadamente el 6 % (intervalo de confianza del 95 %: 2,1–9,9 %). Esta cifra se refiere a la variabilidad de la confianza en la población estudiada; no mide cuánto de la personalidad de un individuo viene determinado por su ADN.",
+      "En la muestra inicial de 25.819 personas se identificó una asociación con rs12776883, situada en una región reguladora intrónica de PLPP4, en el cromosoma 10. Sin embargo, la asociación no pudo replicarse en una muestra independiente de 8.063 donantes. El resultado no demuestra que PLPP4 cause diferencias de confianza ni que sea un gen de la inocencia.",
+      "El análisis combinado también detectó otra variante, rs71543507, en una región reguladora intergénica. Estos hallazgos son puntos de partida para nuevas investigaciones, no pruebas de que una variante determine el comportamiento.",
+      "El estudio no evaluó la credulidad ni si las personas caen en inocentadas. Por eso no permite concluir que la inocencia se herede ni cuantificar la influencia genética sobre ella. La confianza interpersonal es un rasgo complejo y no equivale a ser inocente. Las láminas son ilustraciones divulgativas; la cifra de la tercera debe interpretarse exclusivamente en el contexto de la confianza social."
+    ],
+    "fuente": "https://doi.org/10.1038/s41598-024-51636-0",
+    "imagen": "/nova/infografias/inocencia-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/inocencia-lamina-1.webp",
+        "alt": "¿Existe el gen de la inocencia? Especial Santos Inocentes. Caer en una inocentada no es lo mismo que confiar en los demás.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/inocencia-lamina-2.webp",
+        "alt": "Estudio de confianza social en 33.882 donantes daneses. Variante rs12776883 en PLPP4 asociada con confianza social en la muestra inicial; no se replicó en una muestra independiente.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/inocencia-lamina-3.webp",
+        "alt": "NOVA resume la diferencia entre genética de la confianza social e inocencia. La investigación no permite determinar si la inocencia se hereda.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhfJiGYpCgB/",
+      "fecha": "2026-12-28"
+    }
   }
 ]
