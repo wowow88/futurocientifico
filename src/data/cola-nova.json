@@ -270,5 +270,54 @@
       "url": "https://www.instagram.com/p/DhfJiGYpCgB/",
       "fecha": "2026-12-28"
     }
+  },
+  {
+    "slug": "quimica-fuegos-artificiales",
+    "titulo": "El cielo también es una tabla periódica",
+    "categoria": "Química",
+    "resumen": "Especial de Nochevieja: la química y la física explican los colores de los fuegos artificiales, desde la emisión de luz de las especies excitadas hasta la incandescencia.",
+    "parrafos": [
+      "Cuando los fuegos artificiales iluminan el cielo, estamos viendo cómo la energía se transforma en luz. El calor liberado durante la combustión puede excitar átomos y moléculas. Al pasar a estados de menor energía, pueden emitir fotones cuya energía depende de la diferencia entre esos niveles; las emisiones visibles producen colores característicos.",
+      "Entre las asociaciones habituales se encuentran especies químicas que contienen estroncio (Sr, rojo), calcio (Ca, naranja), sodio (Na, amarillo), bario (Ba, verde) y cobre (Cu, azul). Los símbolos de las láminas identifican los elementos, no implican que se empleen necesariamente en estado elemental. El color real depende de las especies presentes y de las condiciones de emisión.",
+      "El magnesio (Mg) puede producir una luz blanca intensa al arder. En ese brillo también interviene la incandescencia, es decir, la radiación emitida por materia a alta temperatura. No es el mismo mecanismo que una transición electrónica con una energía característica.",
+      "El esquema de la segunda lámina es una representación didáctica de los niveles energéticos; no describe órbitas literales de los electrones ni significa que un color observado tenga que corresponder a una sola longitud de onda. El magnesio metálico es un elemento, no un compuesto. Esta explicación recoge principios científicos conocidos, no un descubrimiento reciente.",
+      "Esta Nochevieja, cuando mires al cielo, recuerda que detrás de cada destello hay ciencia."
+    ],
+    "fuente": "https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/articlesbytopic/oxidationandreduction/chemmatters-oct2010-fireworks.pdf",
+    "fuentes": [
+      {
+        "texto": "American Chemical Society — ChemMatters (octubre de 2010): emisión luminosa, incandescencia y colores.",
+        "url": "https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/articlesbytopic/oxidationandreduction/chemmatters-oct2010-fireworks.pdf"
+      },
+      {
+        "texto": "U.S. Geological Survey (2020) — What minerals produce the colors in fireworks?",
+        "url": "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks"
+      },
+      {
+        "texto": "National Museums Scotland — What's in a firework? Minerals that bang: elementos y colores.",
+        "url": "https://www.nms.ac.uk/discover-catalogue/whats-in-a-firework-minerals-that-bang"
+      }
+    ],
+    "imagen": "/nova/infografias/fuegos-artificiales-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/fuegos-artificiales-lamina-1.webp",
+        "alt": "El cielo también es una tabla periódica. Portada con fuegos artificiales multicolores y los símbolos Sr, Ca, Na, Ba, Cu y Mg.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/fuegos-artificiales-lamina-2.webp",
+        "alt": "Esquema didáctico de excitación y emisión de un fotón; colores asociados con especies que contienen estroncio, calcio, sodio, bario y cobre. Magnesio: luz blanca intensa, con contribución de la incandescencia.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "divulgacion": true,
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/Dhh8A2AikH2/",
+      "fecha": "2026-12-29"
+    }
   }
 ]
