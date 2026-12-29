@@ -33,7 +33,7 @@ const ficha = '/nova/' + pieza.slug;
     </div>
 
     <section class="max-w-3xl space-y-4" aria-labelledby="sobre-estudio">
-      <h2 id="sobre-estudio" class="text-2xl font-bold">Qué mostró el estudio</h2>
+      <h2 id="sobre-estudio" class="text-2xl font-bold">{pieza.divulgacion ? 'La ciencia detrás del fenómeno' : 'Qué mostró el estudio'}</h2>
       {pieza.parrafos.map(parrafo => <p>{parrafo}</p>)}
     </section>
 
@@ -63,6 +63,7 @@ const ficha = '/nova/' + pieza.slug;
         </ul>
       )}
       <FuentesNova {ficha} fuente={pieza.fuente}
+        textoFuente={pieza.divulgacion ? 'Leer la fuente original' : undefined}
         textoInstagram={pieza.instagram?.reel ? 'Ver el carrusel en Instagram' : undefined} />
     </section>
   </article>

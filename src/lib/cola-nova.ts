@@ -9,6 +9,7 @@ interface Pieza {
   fuente: string;
   fuentes?: { texto: string; url: string }[];
   video?: string;
+  divulgacion?: boolean;
   imagen: string;
   laminas: { src: string; alt: string; ancho: number; alto: number }[];
   instagram?: { url: string; fecha: string; reel?: string };
