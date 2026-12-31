@@ -319,5 +319,56 @@
       "url": "https://www.instagram.com/p/Dhh8A2AikH2/",
       "fecha": "2026-12-29"
     }
+  },
+  {
+    "slug": "cuanto-dura-realmente-un-ano",
+    "titulo": "¿Cuánto dura realmente un año?",
+    "categoria": "Astronomía",
+    "resumen": "Los años trópico, sidéreo y anomalístico miden ciclos distintos de la Tierra. Descubre sus duraciones y por qué el calendario gregoriano necesita años bisiestos.",
+    "parrafos": [
+      "Esta Nochevieja celebramos la llegada de 2027, pero un cambio de fecha es una convención humana. La duración de un año astronómico depende de la referencia elegida para medir el movimiento de la Tierra alrededor del Sol.",
+      "El año trópico medio dura aproximadamente 365 días, 5 horas, 48 minutos y 45 segundos. Se relaciona con el ciclo de las estaciones y se define mediante el incremento de 360 grados de la longitud eclíptica del Sol, medida respecto al equinoccio móvil.",
+      "El año sidéreo medio dura aproximadamente 365 días, 6 horas, 9 minutos y 10 segundos: mide una revolución terrestre respecto a un sistema de referencia fijo, como el de las estrellas lejanas. La precesión de los equinoccios explica que sea algo más largo que el año trópico.",
+      "El año anomalístico medio dura aproximadamente 365 días, 6 horas, 13 minutos y 53 segundos. Es el intervalo entre dos pasos consecutivos por el perihelio, el punto de la órbita terrestre más próximo al Sol. Estas cifras son valores medios aproximados; los intervalos reales pueden variar.",
+      "Para mantener el calendario civil cerca del ciclo de las estaciones, se añade un día a febrero en los años bisiestos. En el calendario gregoriano son bisiestos los años divisibles por 4, excepto los divisibles por 100 que no sean también divisibles por 400. Por tanto, 2028 sí será bisiesto y 2100 no.",
+      "Sin correcciones bisiestas, un calendario de 365 días acumularía cerca de 24 días de desfase en un siglo. El calendario gregoriano añade 97 días bisiestos cada 400 años, con una duración media de 365,2425 días: aproximadamente 27 segundos más que el año trópico medio. No es una sincronización perfecta, sino una aproximación extraordinariamente cercana.",
+      "La Tierra seguirá girando. Nosotros seguiremos descubriendo. ¡Feliz 2027!"
+    ],
+    "fuente": "https://www.ign.es/web/resources/acercaDe/libDigPub/Anuario2022.pdf#page=124",
+    "fuentes": [
+      {
+        "texto": "Instituto Geográfico Nacional — Anuario del Observatorio Astronómico 2022, datos solares y duración de los años.",
+        "url": "https://www.ign.es/web/resources/acercaDe/libDigPub/Anuario2022.pdf#page=124"
+      },
+      {
+        "texto": "United States Naval Observatory — Astronomical Almanac Glossary: definiciones de los años trópico, sidéreo y anomalístico.",
+        "url": "https://aa.usno.navy.mil/faq/asa_glossary"
+      },
+      {
+        "texto": "United States Naval Observatory — Leap Years: regla gregoriana y desfase estacional.",
+        "url": "https://aa.usno.navy.mil/faq/leap_years"
+      }
+    ],
+    "imagen": "/nova/infografias/anio-astronomico-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/anio-astronomico-lamina-1.webp",
+        "alt": "¿Cuánto dura realmente un año? Comparación de las duraciones medias del año trópico, sidéreo y anomalístico.",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/anio-astronomico-lamina-2.webp",
+        "alt": "La Tierra no entiende de calendarios: febrero de 2028 tiene 29 días y febrero de 2100 tiene 28. El calendario gregoriano incluye 97 años bisiestos cada 400 años.",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "divulgacion": true,
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhnWu53pAJK/",
+      "fecha": "2026-12-31"
+    }
   }
 ]
