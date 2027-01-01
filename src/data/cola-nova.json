@@ -370,5 +370,74 @@
       "url": "https://www.instagram.com/p/DhnWu53pAJK/",
       "fecha": "2026-12-31"
     }
+  },
+  {
+    "slug": "ciencia-2027-el-futuro-empieza-hoy",
+    "titulo": "2027: El futuro empieza hoy",
+    "categoria": "Ciencia y tecnología",
+    "resumen": "Cinco citas científicas de 2027: un eclipse solar total, Artemis III, PLATO, la edición genética experimental y un nuevo objetivo de la computación cuántica.",
+    "parrafos": [
+      "Comenzamos 2027 con cinco citas que nos invitan a mirar al cielo, explorar otros mundos y preguntarnos hasta dónde pueden llegar la biomedicina y la computación. Algunas tienen una fecha astronómica precisa; otras son proyectos en desarrollo con calendarios que pueden cambiar.",
+      "1. Un eclipse solar total. El 2 de agosto la Luna ocultará por completo el Sol en una franja que incluye zonas del sur peninsular, Ceuta y Melilla. Según el IGN, la totalidad alcanzará los 4 minutos y 48 segundos en Ceuta; en el resto de España será visible parcialmente. El próximo eclipse solar total visible desde España será en 2053. Para observar las fases parciales del eclipse deben utilizarse filtros solares adecuados; nunca se debe mirar directamente al Sol sin protección apropiada.",
+      "2. Artemis III. La NASA prevé enviar a cuatro astronautas a órbita terrestre baja en 2027 para probar operaciones y tecnologías necesarias para futuros alunizajes, como el encuentro y acoplamiento con sistemas de aterrizaje. Esta misión no contempla un alunizaje tripulado.",
+      "3. En busca de otros mundos. La ESA tiene previsto lanzar PLATO en abril de 2027. Sus 26 cámaras ayudarán a detectar y caracterizar exoplanetas, incluidos planetas de tipo terrestre, y a estudiar sus estrellas anfitrionas. El objetivo es conocer mejor la diversidad de sistemas planetarios.",
+      "4. Editar nuestro ADN. VERVE-102 es una terapia experimental basada en la edición de bases que busca inactivar el gen PCSK9 en el hígado para reducir los niveles de colesterol LDL. El estudio de fase 1b NCT06164730 figura con finalización estimada en agosto de 2027. Un artículo original publicado en The New England Journal of Medicine en 2026 recoge resultados iniciales: aún se investiga la seguridad y la respuesta biológica, y no se trata de un tratamiento de eficacia clínica establecida. La fecha corresponde al cierre previsto del estudio, no a una aprobación ni a una publicación garantizada de resultados.",
+      "5. Una nueva frontera cuántica. IBM contempla conectar dos procesadores Nighthawk r3 de 520 cúbits cada uno para construir un sistema de 1.040 cúbits en 2027. Es un objetivo de desarrollo tecnológico, no un logro ya demostrado ni una garantía de computación cuántica tolerante a fallos.",
+      "El futuro no está escrito. Los calendarios de las misiones, los ensayos y los objetivos tecnológicos pueden cambiar. La ciencia nos ayuda a descubrirlo mediante preguntas, investigación y evidencia. ¿Cuál de estas cinco citas esperas con más ilusión?"
+    ],
+    "fuente": "https://astronomia.ign.es/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027",
+    "fuentes": [
+      {
+        "texto": "Instituto Geográfico Nacional (IGN) — Eclipse total de Sol del 2 de agosto de 2027",
+        "url": "https://astronomia.ign.es/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027"
+      },
+      {
+        "texto": "NASA — Artemis III: pruebas de las operaciones para futuros alunizajes",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+      },
+      {
+        "texto": "Agencia Espacial Europea (ESA) — Misión PLATO",
+        "url": "https://www.esa.int/missions/about-us/directorates/science/plato"
+      },
+      {
+        "texto": "ClinicalTrials.gov — Ensayo VERVE-102 (NCT06164730)",
+        "url": "https://clinicaltrials.gov/study/NCT06164730"
+      },
+      {
+        "texto": "The New England Journal of Medicine (2026) — In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMoa2601283"
+      },
+      {
+        "texto": "IBM Quantum — Hoja de ruta presentada en QDC 2026",
+        "url": "https://www.ibm.com/quantum/blog/qdc-2026"
+      }
+    ],
+    "imagen": "/nova/infografias/ciencia-2027-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/ciencia-2027-lamina-1.webp",
+        "alt": "2027: cinco citas con el futuro de la ciencia",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/ciencia-2027-lamina-2.webp",
+        "alt": "Un universo por descubrir: eclipse solar total, Artemis III y PLATO",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/ciencia-2027-lamina-3.webp",
+        "alt": "De nuestro ADN al mundo cuántico: VERVE-102 y computación cuántica",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "divulgacion": true,
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/Dhp-FI1nlay/",
+      "fecha": "2027-01-01"
+    }
   }
 ]
