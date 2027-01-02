@@ -439,5 +439,67 @@
       "url": "https://www.instagram.com/p/Dhp-FI1nlay/",
       "fecha": "2027-01-01"
     }
+  },
+  {
+    "slug": "el-hielo-no-siempre-resbala",
+    "titulo": "El hielo no siempre resbala",
+    "categoria": "Física",
+    "resumen": "¿Por qué resbala el hielo? La temperatura, la movilidad molecular de su superficie y el calentamiento por rozamiento ayudan a explicar un fenómeno cotidiano que sigue siendo objeto de investigación.",
+    "parrafos": [
+      "El hielo extremadamente frío no siempre resulta resbaladizo. En 2018, Weber y colaboradores midieron la fricción de una esfera de acero sobre hielo y observaron que el coeficiente de fricción era de aproximadamente 0,5 a −100 °C y de aproximadamente 0,01 cerca de −7 °C. El coeficiente, que no tiene unidades, expresa la relación entre la fuerza de fricción y la fuerza normal. Los valores corresponden a su montaje experimental, no a todas las superficies ni a una temperatura universal para patinar.",
+      "¿Dónde está el secreto? Incluso por debajo de 0 °C, la superficie del hielo puede presentar moléculas de agua más móviles que las del interior del cristal. Esta película interfacial puede contribuir a lubricar el contacto. Sin embargo, su espesor y sus propiedades dependen de la temperatura, la velocidad, la presión y el material que se desliza sobre el hielo.",
+      "En 2019, Canale y colaboradores midieron las propiedades de la película interfacial durante el deslizamiento y observaron un comportamiento más complejo que el del agua líquida ordinaria. En 2021, Liefferink y colaboradores estudiaron experimentalmente el efecto de la temperatura, la presión y la velocidad. Los trabajos de Baran et al. (2022) y Atila et al. (2025) aportaron, mediante simulación molecular, mecanismos complementarios que ayudan a explicar la lubricación del hielo bajo distintas condiciones.",
+      "El 18 de noviembre de 2026, Bore, Persson y Sveinsson publicaron en Physical Review Letters un estudio que combina simulaciones moleculares de un contacto entre hielo y vidrio con un modelo de calentamiento por fricción. Al aumentar la velocidad de deslizamiento y tener en cuenta el calentamiento local, el modelo predijo una película interfacial unas diez veces más gruesa y una viscosidad aproximadamente cien veces menor. Sus predicciones de fricción concordaron con datos experimentales de hielo y vidrio, pero las dos cifras son resultados del modelo, no mediciones universales ni equivalen a afirmar que la fricción se reduce cien veces.",
+      "La presión puede disminuir la temperatura de fusión del hielo, pero no es una explicación suficiente por sí sola. La importancia relativa de la prefusión superficial, el calentamiento por fricción y otros mecanismos depende de las condiciones del contacto. El efecto de otros materiales, recubrimientos y la nieve sigue siendo objeto de investigación.",
+      "Un fenómeno tan cotidiano sigue planteando preguntas apasionantes a la ciencia. ¿Conocías el secreto molecular del hielo?"
+    ],
+    "fuente": "https://doi.org/10.1103/9wv5-ypdm",
+    "fuentes": [
+      {
+        "texto": "Weber et al. (2018). Molecular Insight into the Slipperiness of Ice. The Journal of Physical Chemistry Letters",
+        "url": "https://doi.org/10.1021/acs.jpclett.8b01188"
+      },
+      {
+        "texto": "Canale et al. (2019). Nanorheology of Interfacial Water during Ice Gliding. Physical Review X",
+        "url": "https://doi.org/10.1103/PhysRevX.9.041025"
+      },
+      {
+        "texto": "Liefferink et al. (2021). Friction on Ice: How Temperature, Pressure, and Speed Control the Slipperiness of Ice. Physical Review X",
+        "url": "https://doi.org/10.1103/PhysRevX.11.011025"
+      },
+      {
+        "texto": "Baran et al. (2022). Ice friction at the nanoscale. PNAS",
+        "url": "https://doi.org/10.1073/pnas.2209545119"
+      },
+      {
+        "texto": "Atila, Sukhomlinov y Müser (2025). Cold Self-Lubrication of Sliding Ice. Physical Review Letters",
+        "url": "https://doi.org/10.1103/1plj-7p4z"
+      },
+      {
+        "texto": "Bore, Persson y Sveinsson (2026). Why Ice Is So Slippery. Physical Review Letters",
+        "url": "https://doi.org/10.1103/9wv5-ypdm"
+      }
+    ],
+    "imagen": "/nova/infografias/hielo-lamina-1.webp",
+    "laminas": [
+      {
+        "src": "/nova/infografias/hielo-lamina-1.webp",
+        "alt": "El hielo no siempre resbala: comparación de la fricción del acero sobre hielo a −100 °C y alrededor de −7 °C",
+        "ancho": 1122,
+        "alto": 1402
+      },
+      {
+        "src": "/nova/infografias/hielo-lamina-2.webp",
+        "alt": "El secreto está en su superficie: película molecular entre hielo y vidrio, calentamiento por fricción y resultados del modelo de 2026",
+        "ancho": 1122,
+        "alto": 1402
+      }
+    ],
+    "divulgacion": true,
+    "aprobada": true,
+    "instagram": {
+      "url": "https://www.instagram.com/p/DhsOdQAnlnR/",
+      "fecha": "2027-01-02"
+    }
   }
 ]
